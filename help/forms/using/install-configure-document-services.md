@@ -24,9 +24,9 @@ role_v2:
     internal-label: User
   - id: ff6a42d2-313e-452e-93a6-792e4fad9ff8
     internal-label: Developer
-source-git-commit: 1b62d0d980c9916d03ed6a14d7e42a4923967243
+source-git-commit: c86e7e4775aa1172534730228f065db573e40e10
 workflow-type: tm+mt
-source-wordcount: '10979'
+source-wordcount: '11577'
 ht-degree: 2%
 ---
 # Installazione e configurazione dei servizi documentali {#installing-and-configuring-document-services}
@@ -225,6 +225,8 @@ Dopo aver installato Acrobat, aprire Microsoft® Word. Nella scheda **Acrobat**,
 
 ### Installare Adobe Acrobat Pro DC
 
+Le procedure descritte in questa sezione descrivono Feature Restricted Licensing (FRL) per **Adobe Acrobat Pro DC**. Per ulteriori informazioni su FRL, vedere la [guida alla distribuzione offline FRL](https://helpx.adobe.com/it/business/enterprise/deploy-apps-updates/manage-feature-restricted-licenses/frl-offline-deployment-guide.html).
+
 #### Prerequisiti
 
 Prima di installare Acrobat, controlla questi requisiti essenziali. Dovresti avere:
@@ -285,6 +287,10 @@ Questi passaggi presuppongono che tu disponga dei privilegi di amministratore ne
 
 Questi passaggi devono essere eseguiti con l&#39;accesso *Amministratore di sistema* a Adobe Admin Console.
 
+>[!NOTE]
+>
+>I pacchetti FRL vengono in genere eseguiti con un ciclo di rinnovo annuale (1 anno) dell’abbonamento. Quando la licenza deve essere rinnovata, creare un nuovo pacchetto FRL, rimuovere la licenza scaduta dal server AEM Forms, quindi distribuire e attivare il nuovo pacchetto. Per i passaggi dettagliati, vedi [Licenza Adobe Acrobat scaduta o disattivata su AEM Forms Server](#troubleshooting).
+
 ###### Passaggio 1: accedere a Adobe Admin Console
 
 1. Apri un browser Web e passa a [Adobe Admin Console](https://adminconsole.adobe.com/)
@@ -294,7 +300,7 @@ Questi passaggi devono essere eseguiti con l&#39;accesso *Amministratore di sist
 ###### Passaggio 2: creare il pacchetto FRL
 
 1. In Admin Console, passa alla scheda &quot;Pacchetti&quot;. Questo è un pacchetto Adobe Admin Console, non un pacchetto AEM.
-1. Selezionare la scheda **Feature Restricted License** e fare clic sul pulsante **Inizia**. Accertarsi di selezionare il tipo di licenza corretto.
+1. Select la scheda **Feature Restricted License** (Licenza limitata per funzionalità) e fare clic sul pulsante **Inizia**. Accertarsi di selezionare il tipo di licenza corretto.
 1. Nella schermata **Crea pacchetto**, configurare le impostazioni del pacchetto:
 
    | Impostazione | Valore consigliato | Note |
@@ -340,7 +346,7 @@ Accedi al server che esegue AEM Forms utilizzando il metodo appropriato. Verific
 1. Aprire il Pannello di controllo Campaign Windows.
 2. Passa a **Impostazioni** e apri **App**.
 3. Individua **Adobe Acrobat** nell&#39;elenco dei programmi installati
-4. Seleziona **Disinstalla** e segui le istruzioni per rimuovere l&#39;applicazione. Se richiesto, riavviare il server
+4. Disinstalla **Select** e segui le istruzioni per rimuovere l&#39;applicazione. Se richiesto, riavviare il server
 5. Verificare che tutte le versioni Classic del programma siano disinstallate. Se necessario, usa lo strumento [Adobe Acrobat Cleaner](https://helpx.adobe.com/acrobat/kb/remove-reader-dc-acrobat-dc.html) per completare la rimozione.
 
 ###### Passaggio 6: Scaricare e installare Adobe Acrobat Pro
@@ -435,6 +441,10 @@ Questi passaggi presuppongono che tu disponga dei privilegi di amministratore ne
 
 Questi passaggi devono essere eseguiti con l&#39;accesso *Amministratore di sistema* a Adobe Admin Console.
 
+>[!NOTE]
+>
+>I pacchetti FRL vengono in genere eseguiti con un ciclo di rinnovo annuale (1 anno) dell’abbonamento. Quando la licenza deve essere rinnovata, creare un nuovo pacchetto FRL, rimuovere la licenza scaduta dal server AEM Forms, quindi distribuire e attivare il nuovo pacchetto. Per i passaggi dettagliati, vedi [Licenza Adobe Acrobat scaduta o disattivata su AEM Forms Server](#troubleshooting).
+
 ###### Passaggio 1: accedere a Adobe Admin Console
 
 1. Apri un browser Web e passa a [Adobe Admin Console](https://adminconsole.adobe.com/)
@@ -444,7 +454,7 @@ Questi passaggi devono essere eseguiti con l&#39;accesso *Amministratore di sist
 ###### Passaggio 2: creare il pacchetto FRL
 
 1. In Admin Console, passa alla scheda &quot;Pacchetti&quot;. Questo è un pacchetto Adobe Admin Console, non un pacchetto AEM.
-1. Selezionare la scheda **Feature Restricted License** e fare clic sul pulsante **Inizia**. Accertarsi di selezionare il tipo di licenza corretto.
+1. Select la scheda **Feature Restricted License** (Licenza limitata per funzionalità) e fare clic sul pulsante **Inizia**. Accertarsi di selezionare il tipo di licenza corretto.
 1. Nella schermata **Crea pacchetto**, configurare le impostazioni del pacchetto:
 
    | Impostazione | Valore consigliato | Note |
@@ -490,7 +500,7 @@ Accedi al server che esegue AEM Forms utilizzando il metodo appropriato. Verific
 1. Aprire il Pannello di controllo Campaign Windows.
 2. Passa a **Impostazioni** e apri **App**.
 3. Individua **Adobe Acrobat** nell&#39;elenco dei programmi installati
-4. Seleziona **Disinstalla** e segui le istruzioni per rimuovere l&#39;applicazione. Se richiesto, riavviare il server
+4. Disinstalla **Select** e segui le istruzioni per rimuovere l&#39;applicazione. Se richiesto, riavviare il server
 5. Verificare che tutte le versioni Classic del programma siano disinstallate. Se necessario, usa lo strumento [Adobe Acrobat Cleaner](https://helpx.adobe.com/acrobat/kb/remove-reader-dc-acrobat-dc.html) per completare la rimozione.
 
 ###### Passaggio 6: Scaricare e installare Adobe Acrobat Pro
@@ -591,6 +601,10 @@ Questi passaggi presuppongono che tu disponga dei privilegi di amministratore ne
 
 Questi passaggi devono essere eseguiti con l&#39;accesso *Amministratore di sistema* a Adobe Admin Console.
 
+>[!NOTE]
+>
+>I pacchetti FRL vengono in genere eseguiti con un ciclo di rinnovo annuale (1 anno) dell’abbonamento. Quando la licenza deve essere rinnovata, creare un nuovo pacchetto FRL, rimuovere la licenza scaduta dal server AEM Forms, quindi distribuire e attivare il nuovo pacchetto. Per i passaggi dettagliati, vedi [Licenza Adobe Acrobat scaduta o disattivata su AEM Forms Server](#troubleshooting).
+
 ###### Passaggio 1: accedere a Adobe Admin Console
 
 1. Apri un browser Web e passa a [Adobe Admin Console](https://adminconsole.adobe.com/)
@@ -600,7 +614,7 @@ Questi passaggi devono essere eseguiti con l&#39;accesso *Amministratore di sist
 ###### Passaggio 2: creare il pacchetto FRL
 
 1. In Admin Console, passa alla scheda &quot;Pacchetti&quot;. Questo è un pacchetto Adobe Admin Console, non un pacchetto AEM.
-1. Selezionare la scheda **Feature Restricted License** e fare clic sul pulsante **Inizia**. Accertarsi di selezionare il tipo di licenza corretto.
+1. Select la scheda **Feature Restricted License** (Licenza limitata per funzionalità) e fare clic sul pulsante **Inizia**. Accertarsi di selezionare il tipo di licenza corretto.
 1. Nella schermata **Crea pacchetto**, configurare le impostazioni del pacchetto:
 
    | Impostazione | Valore consigliato | Note |
@@ -646,7 +660,7 @@ Accedi al server che esegue AEM Forms utilizzando il metodo appropriato. Verific
 1. Aprire il Pannello di controllo Campaign Windows.
 2. Passa a **Impostazioni** e apri **App**.
 3. Individua **Adobe Acrobat** nell&#39;elenco dei programmi installati
-4. Seleziona **Disinstalla** e segui le istruzioni per rimuovere l&#39;applicazione. Se richiesto, riavviare il server
+4. Disinstalla **Select** e segui le istruzioni per rimuovere l&#39;applicazione. Se richiesto, riavviare il server
 5. Verificare che tutte le versioni Classic del programma siano disinstallate. Se necessario, usa lo strumento [Adobe Acrobat Cleaner](https://helpx.adobe.com/acrobat/kb/remove-reader-dc-acrobat-dc.html) per completare la rimozione.
 
 ###### Passaggio 6: Scaricare e installare Adobe Acrobat Pro
@@ -748,6 +762,10 @@ Questi passaggi presuppongono che tu disponga dei privilegi di amministratore ne
 
 Questi passaggi devono essere eseguiti con l&#39;accesso *Amministratore di sistema* a Adobe Admin Console.
 
+>[!NOTE]
+>
+>I pacchetti FRL vengono in genere eseguiti con un ciclo di rinnovo annuale (1 anno) dell’abbonamento. Quando la licenza deve essere rinnovata, creare un nuovo pacchetto FRL, rimuovere la licenza scaduta dal server AEM Forms, quindi distribuire e attivare il nuovo pacchetto. Per i passaggi dettagliati, vedi [Licenza Adobe Acrobat scaduta o disattivata su AEM Forms Server](#troubleshooting).
+
 ###### Passaggio 1: accedere a Adobe Admin Console
 
 1. Apri un browser Web e passa a [Adobe Admin Console](https://adminconsole.adobe.com/)
@@ -757,7 +775,7 @@ Questi passaggi devono essere eseguiti con l&#39;accesso *Amministratore di sist
 ###### Passaggio 2: creare il pacchetto FRL
 
 1. In Admin Console, passa alla scheda &quot;Pacchetti&quot;. Questo è un pacchetto Adobe Admin Console, non un pacchetto AEM.
-1. Selezionare la scheda **Feature Restricted License** e fare clic sul pulsante **Inizia**. Accertarsi di selezionare il tipo di licenza corretto.
+1. Select la scheda **Feature Restricted License** (Licenza limitata per funzionalità) e fare clic sul pulsante **Inizia**. Accertarsi di selezionare il tipo di licenza corretto.
 1. Nella schermata **Crea pacchetto**, configurare le impostazioni del pacchetto:
 
    | Impostazione | Valore consigliato | Note |
@@ -803,7 +821,7 @@ Accedi al server che esegue AEM Forms utilizzando il metodo appropriato. Verific
 1. Aprire il Pannello di controllo Campaign Windows.
 2. Passa a **Impostazioni** e apri **App**.
 3. Individua **Adobe Acrobat** nell&#39;elenco dei programmi installati
-4. Seleziona **Disinstalla** e segui le istruzioni per rimuovere l&#39;applicazione. Se richiesto, riavviare il server
+4. Disinstalla **Select** e segui le istruzioni per rimuovere l&#39;applicazione. Se richiesto, riavviare il server
 5. Verificare che tutte le versioni Classic del programma siano disinstallate. Se necessario, usa lo strumento [Adobe Acrobat Cleaner](https://helpx.adobe.com/acrobat/kb/remove-reader-dc-acrobat-dc.html) per completare la rimozione.
 
 ###### Passaggio 6: Scaricare e installare Adobe Acrobat Pro
@@ -1070,13 +1088,13 @@ Copiare il tipo di carattere Unicode in una delle seguenti directory, a seconda 
 Il pacchetto del componente aggiuntivo AEM Forms è un’applicazione implementata in AEM. Il pacchetto contiene AEM Forms Document Services e altre funzionalità di AEM Forms. Per installare il pacchetto, effettua le seguenti operazioni:
 
 1. Apri [Software Distribution](https://experience.adobe.com/downloads). Per accedere a Software Distribution è necessario disporre di un Adobe ID.
-1. Seleziona **[!UICONTROL Adobe Experience Manager]** disponibile nel menu intestazione.
+1. Select **[!UICONTROL Adobe Experience Manager]** disponibile nel menu di intestazione.
 1. Nella sezione **[!UICONTROL Filtri]**:
-   1. Selezionare **[!UICONTROL Forms]** dall&#39;elenco a discesa **[!UICONTROL Soluzione]**.
-   2. Seleziona la versione e digita per il pacchetto. Puoi anche utilizzare l&#39;opzione **[!UICONTROL Cerca download]** per filtrare i risultati.
-1. Selezionare il nome del pacchetto applicabile al sistema operativo in uso, selezionare **[!UICONTROL Accetta termini EULA]** e selezionare **[!UICONTROL Scarica]**.
+   1. Select **[!UICONTROL Forms]** dall&#39;elenco a discesa **[!UICONTROL Soluzione]**.
+   2. Select versione e tipo del pacchetto. Puoi anche utilizzare l&#39;opzione **[!UICONTROL Cerca download]** per filtrare i risultati.
+1. Select il nome del pacchetto applicabile al sistema operativo in uso, selezionare **[!UICONTROL Accetta i termini EULA]** e selezionare **[!UICONTROL Scarica]**.
 1. Apri [Gestione pacchetti](/help/sites-administering/package-manager.md) e fai clic su **[!UICONTROL Carica pacchetto]** per caricare il pacchetto.
-1. Selezionare il pacchetto e fare clic su **[!UICONTROL Installa]**.
+1. Select il pacchetto e fare clic su **[!UICONTROL Installa]**.
 
    Puoi scaricare il pacchetto anche tramite il collegamento diretto elencato nell&#39;articolo [Versioni di AEM Forms](https://experienceleague.adobe.com/docs/experience-manager-release-information/aem-release-updates/forms-updates/aem-forms-releases.html?lang=it).
 
@@ -1239,7 +1257,7 @@ Per configurare i certificati, effettua le seguenti operazioni:
 1. Accedi all’istanza di AEM Author come amministratore. Vai a **[!UICONTROL Strumenti]** > **[!UICONTROL Sicurezza]** > **[!UICONTROL Utenti]**.
 1. Fai clic sul campo **[!UICONTROL name]** dell&#39;account utente. Viene visualizzata la pagina **[!UICONTROL Modifica impostazioni utente]**. Nell’istanza Autore AEM, i certificati risiedono in un KeyStore. Se in precedenza non è stato creato un KeyStore, fare clic su **[!UICONTROL Crea KeyStore]** e impostare una nuova password per il KeyStore. Se il server contiene già un KeyStore, salta questo passaggio.  Se utilizzi il certificato Reader Extensions di Adobe, la password del file Keystore è sempre la stessa della password della chiave privata.
 1. Nella pagina **[!UICONTROL Modifica impostazioni utente]** selezionare la scheda **[!UICONTROL KeyStore]**. Espandere l&#39;opzione **[!UICONTROL Aggiungi chiave privata dal file dell&#39;archivio chiavi]** e specificare un alias. L’alias viene utilizzato per eseguire l’operazione Reader Extensions.
-1. Per caricare il file del certificato, fare clic su **[!UICONTROL Seleziona file di archivio chiavi]** e caricare un file &lt;nomefile>.pfx.
+1. Per caricare il file del certificato, fare clic su **[!UICONTROL File dell&#39;archivio chiavi di Select]** e caricare un file &lt;nomefile>.pfx.
 
    Aggiungi **[!UICONTROL Password archivio chiavi]**, **[!UICONTROL Password chiave privata]** e **[!UICONTROL Alias chiave privata]** associati al certificato ai rispettivi campi. Fai clic su **[!UICONTROL Invia]**.
 
@@ -1518,6 +1536,54 @@ Prima di eseguire i controlli seguenti, verificare che [Strumento di preparazion
 +++ AEM Forms Server è in un ambiente offline o protetto e Internet non è disponibile per attivare Acrobat.
 
 * Puoi accedere a Internet entro 7 giorni dal primo lancio del prodotto Adobe per completare l’attivazione e la registrazione online oppure puoi utilizzare un dispositivo abilitato per Internet e il numero di serie del prodotto per completare la procedura. Per istruzioni dettagliate, vedere [Attivazione offline](https://exception.licenses.adobe.com/aoes/aoes/v1/t1?locale=en).
+
++++
+
++++ Licenza Adobe Acrobat scaduta o disattivata sul server AEM Forms
+
+Quando la Feature Restricted License (FRL) di Adobe Acrobat sul server AEM Forms scade o è disattivata, PDF Generator non può utilizzare Acrobat PDFMaker per convertire documenti Microsoft® Office. La conversione viene eseguita in OpenOffice e, se OpenOffice non è configurato, non riesce e si verificano i seguenti errori:
+
+*Messaggio di errore del convertitore primario:
+ALC-PDG-010-012-PDFMaker ha segnalato un errore durante la stampa del documento.*
+
+*Messaggio di errore del convertitore di fallback:
+Impossibile convertire in PDF il documento OpenOffice inviato ALC-PDG-011-030. OpenOffice non è installato in questo sistema oppure la variabile di ambiente OpenOffice_PATH non è impostata sul percorso corretto.*
+
+Per risolvere il problema, controllare lo stato della licenza e riattivare la licenza:
+
+1. Accedi al server AEM Forms come amministratore e apri il prompt dei comandi come amministratore.
+1. Passare alla directory in cui è stato estratto il pacchetto FRL. Ad esempio, `C:\AcrobatFRL`.
+1. Eseguire il comando seguente per verificare lo stato della licenza:
+
+   ```cmd
+   adobe-licensing-toolkit.exe -l
+   ```
+
+1. Se la licenza è scaduta, sostituire il pacchetto FRL. I pacchetti FRL vengono in genere eseguiti con un ciclo di rinnovo annuale (1 anno) dell’abbonamento.
+   1. In [Adobe Admin Console](https://adminconsole.adobe.com/) creare e scaricare un nuovo pacchetto FRL. Per informazioni dettagliate, vedere i passaggi da 2 a 7 in [Installare Adobe Acrobat Pro DC](#install-adobe-acrobat-pro-dc).
+   1. Esegui il comando seguente per rimuovere la licenza scaduta:
+
+      ```cmd
+      adobe-licensing-toolkit.exe --precondition --uninstall --all
+      ```
+
+      >[!NOTE]
+      >
+      >Per cancellare tutti i dati di licenza dal server, eseguire `adobe-licensing-toolkit.exe --deactivate --all`.
+
+   1. Estrarre il nuovo pacchetto FRL in una directory sul server e passare a tale directory.
+
+1. Eseguire il comando seguente per attivare la licenza. Sostituisci `ngl-preconditioning-data.json` con il nome esatto, con distinzione tra maiuscole e minuscole, del file JSON nel pacchetto FRL.
+
+   ```cmd
+   adobe-licensing-toolkit.exe -p -i -f ngl-preconditioning-data.json
+   ```
+
+1. Apri Adobe Acrobat e installa tutti gli aggiornamenti disponibili.
+1. Riavviare AEM Forms Server per arrestare tutti i processi Acrobat PDFMaker in esecuzione.
+1. Convertire un documento di Microsoft® Office in PDF per verificare che PDF Generator utilizzi Acrobat per la conversione.
+
+Per ulteriori informazioni sui pacchetti FRL e su Adobe Licensing Toolkit, vedere la [guida alla distribuzione offline FRL](https://helpx.adobe.com/it/business/enterprise/deploy-apps-updates/manage-feature-restricted-licenses/frl-offline-deployment-guide.html).
 
 +++
 
