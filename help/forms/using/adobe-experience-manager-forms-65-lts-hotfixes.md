@@ -21,9 +21,9 @@ role_v2:
     internal-label: Admin
   - id: ff6a42d2-313e-452e-93a6-792e4fad9ff8
     internal-label: Developer
-source-git-commit: 436319b5001c99eb6f12b8f575c0045877bd7eb3
+source-git-commit: 3c24f3a201b510aadb216accab6307a3fcefeb2b
 workflow-type: tm+mt
-source-wordcount: '1137'
+source-wordcount: '1531'
 ht-degree: 2%
 ---
 # Hotfix per Adobe Experience Manager Forms 6.5 LTS{#aem-form-hotfix}
@@ -31,9 +31,11 @@ ht-degree: 2%
 Questo articolo elenca le correzioni critiche implementate per risolvere problemi noti, migliorare la stabilità del sistema e migliorare le prestazioni complessive di AEM Forms 6.5 LTS.
 
 
-Questo articolo si applica ad AEM Forms 6.5 LTS. Per le distribuzioni di AEM 6.5 (non LTS), vedi [Hotfix di Adobe Experience Manager Forms](https://experienceleague.adobe.com/it/docs/experience-manager-65/content/release-notes/aem-forms-hotfix).
+Questo articolo si applica ad AEM Forms 6.5 LTS. Per le distribuzioni di AEM 6.5 (non LTS), vedi [Hotfix di Adobe Experience Manager Forms](https://experienceleague.adobe.com/en/docs/experience-manager-65/content/release-notes/aem-forms-hotfix).
 
 >[!NOTE]
+>
+> Le seguenti indicazioni relative all’hotfix cumulativo si applicano all’hotfix di AEM Forms 6.5 LTS Service Pack 2 JEE.
 >
 > Gli hotfix sono progettati per essere cumulativi e comprendono tutte le correzioni precedenti. Quando applichi l’aggiornamento rapido più recente a una versione, questo non solo risolve il problema più recente, ma incorpora anche tutte le correzioni di bug e i miglioramenti precedenti.
 
@@ -45,6 +47,30 @@ Questo articolo si applica ad AEM Forms 6.5 LTS. Per le distribuzioni di AEM 6.5
     <td><strong>Data</strong></td>
     <td><strong>Collegamento per il download degli hotfix (collegamento per la distribuzione di software AEM)</strong></td>
     <td><strong>Problemi risolti</strong></td>
+  </tr>
+  <tr>
+    <td>
+      <strong>26 novembre 2026</strong><br>
+      <em>Applicabile a:</em> distribuzioni AEM Forms 6.5 LTS Service Pack 3 JEE<br>
+    </td>
+    <td>
+      <ul>
+        <li><a href="https://experience.adobe.com/#/downloads/content/software-distribution/en/aem.html?package=/content/software-distribution/en/details.html/content/dam/aem/public/adobe/packages/cq650/hotfix/aem-6-5-lts-sp3-hotfix-forms-jee/WebSphere/Linux/ADOBE-AEM-FORMS-JEE-HOTFIX-6.5.LTS.3-LINUX-WEBSPHERE.TAR.GZ">Hotfix per AEM Forms 6.5 LTS SP3 su Linux per il server WebSphere JEE</a></li>
+        <li><a href="https://experience.adobe.com/#/downloads/content/software-distribution/en/aem.html?package=/content/software-distribution/en/details.html/content/dam/aem/public/adobe/packages/cq650/hotfix/aem-6-5-lts-sp3-hotfix-forms-jee/WebSphere/Win/ADOBE-AEM-FORMS-JEE-HOTFIX-6.5.LTS.3-WIN-WEBSPHERE.ZIP">Hotfix per AEM Forms 6.5 LTS SP3 su Windows per il server WebSphere JEE</a></li>
+        <li><a href="https://experience.adobe.com/#/downloads/content/software-distribution/en/aem.html?package=/content/software-distribution/en/details.html/content/dam/aem/public/adobe/packages/cq650/hotfix/aem-6-5-lts-sp3-hotfix-forms-jee/JBoss/Linux/ADOBE-AEM-FORMS-JEE-HOTFIX-6.5.LTS.3-LINUX-JBOSS.TAR.GZ">Hotfix per AEM Forms 6.5 LTS SP3 su Linux per il server JEE JBoss</a></li>
+        <li><a href="https://experience.adobe.com/#/downloads/content/software-distribution/en/aem.html?package=/content/software-distribution/en/details.html/content/dam/aem/public/adobe/packages/cq650/hotfix/aem-6-5-lts-sp3-hotfix-forms-jee/JBoss/Win/ADOBE-AEM-FORMS-JEE-HOTFIX-6.5.LTS.3-WIN-JBOSS.ZIP">Hotfix per AEM Forms 6.5 LTS SP3 su Windows per il server JEE JBoss</a></li>
+      </ul>
+      <p>I prerequisiti e le istruzioni di installazione per l’hotfix di JEE SP3 verranno aggiunti dopo la conferma del team di progettazione.</p>
+    </td>
+    <td>
+      <ul>
+        <li><strong>FORMS-30060:</strong> Questo hotfix risolve gli errori di PDF Generator durante la conversione di file PostScript (.ps), .eps e .prn in PDF, causati da un arresto anomalo nel processo di conversione nativo.</li>
+        <li><strong>FORMS-25674:</strong> Questo hotfix risolve un problema che comporta la visualizzazione di una pagina vuota al posto del contenuto della lettera all'apertura delle comunicazioni interattive nell'interfaccia utente dell'agente.</li>
+        <li><strong>FORMS-25563:</strong> Questo hotfix risolve i problemi in cui le bozze di lettere di comunicazione interattiva rimangono bloccate durante il caricamento o visualizzano spazi mancanti e caratteri "x" indesiderati dopo il salvataggio o l'apertura dell'anteprima di stampa.</li>
+      </ul>
+      <p>Questo hotfix risolve diverse vulnerabilità di sicurezza. Per informazioni dettagliate sulle correzioni, consulta il bollettino sulla sicurezza di Adobe.</p>
+      <p>Se disponibile, verrà aggiunto un collegamento al bollettino sulla sicurezza di Adobe.</p>
+    </td>
   </tr>
   <tr>
     <td>
@@ -73,7 +99,7 @@ Questo articolo si applica ad AEM Forms 6.5 LTS. Per le distribuzioni di AEM 6.5
     <ol>
     <li>Apri la console OSGi in <code>http://&lt;host&gt;:&lt;port&gt;/lc/system/console/bundles</code>.</li>
     <li>Fare clic su <strong>Installa/Aggiorna</strong>.</li>
-    <li>Selezionare le caselle di controllo <strong>Avvia bundle</strong> e <strong>Aggiorna pacchetti</strong>.</li>
+    <li>Select le caselle di controllo <strong>Avvia bundle</strong> e <strong>Aggiorna pacchetti</strong>.</li>
     <li>Fare clic su <strong>Scegli file</strong>, quindi caricare il bundle scaricato.</li>
     <li>Attendi che il registro venga settato e che il bundle venga visualizzato come <strong>Attivo</strong>.</li>
     </ol>
@@ -122,6 +148,8 @@ Questo articolo si applica ad AEM Forms 6.5 LTS. Per le distribuzioni di AEM 6.5
 </table>
 
 ## Scaricare e installare un aggiornamento rapido OSGi {#download-install-hotfix}
+
+Questa procedura si applica agli hotfix OSGi. Non è una procedura di installazione per l’hotfix JEE SP3 elencato sopra.
 
 Per scaricare e installare l’Hotfix, effettua le seguenti operazioni:
 
