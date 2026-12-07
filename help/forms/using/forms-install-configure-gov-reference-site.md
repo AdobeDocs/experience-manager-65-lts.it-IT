@@ -101,13 +101,13 @@ Questa sezione contiene informazioni sull’installazione del pacchetto demo.
 ### Dalla distribuzione del software {#from-software-distribution}
 
 1. Apri [Software Distribution](https://experience.adobe.com/downloads). Per accedere a Software Distribution è necessario disporre di un Adobe ID.
-1. Seleziona **[!UICONTROL Adobe Experience Manager]** disponibile nel menu intestazione.
+1. Select **[!UICONTROL Adobe Experience Manager]** disponibile nel menu di intestazione.
 1. Nella sezione **[!UICONTROL Filtri]**:
-   1. Selezionare **[!UICONTROL Forms]** dall&#39;elenco a discesa **[!UICONTROL Soluzione]**.
-   2. Seleziona la versione e digita per il pacchetto. Puoi anche utilizzare l&#39;opzione **[!UICONTROL Cerca download]** per filtrare i risultati.
-1. Seleziona il nome del pacchetto **we-gov-forms.pkg.all-&lt;versione>.zip**, seleziona **[!UICONTROL Accetta i termini EULA]**, quindi seleziona **[!UICONTROL Scarica]**.
+   1. Select **[!UICONTROL Forms]** dall&#39;elenco a discesa **[!UICONTROL Soluzione]**.
+   2. Select versione e tipo del pacchetto. Puoi anche utilizzare l&#39;opzione **[!UICONTROL Cerca download]** per filtrare i risultati.
+1. Select il nome del pacchetto **we-gov-forms.pkg.all-&lt;versione>.zip**, selezionare **[!UICONTROL Accetta termini EULA]**, quindi selezionare **[!UICONTROL Scarica]**.
 1. Apri [Gestione pacchetti](/help/sites-administering/package-manager.md) e fai clic su **[!UICONTROL Carica pacchetto]** per caricare il pacchetto.
-1. Selezionare il pacchetto e fare clic su **[!UICONTROL Installa]**.
+1. Select il pacchetto e fare clic su **[!UICONTROL Installa]**.
 
    ![pacchetto moduli governativi](assets/wegov_forms_package.jpg)
 
@@ -118,7 +118,7 @@ Questa sezione contiene informazioni sull’installazione del pacchetto demo.
 
 1. Scarica e individua il file **we-gov-forms.pkg.all-&lt;versione>.zip**.
 1. Passa a *https://&lt;aemserver>:&lt;porta>/crx/packmgr/index.jsp*.
-1. Seleziona l’opzione &quot;Carica pacchetto&quot;.
+1. Select l’opzione &quot;Carica pacchetto&quot;.
 
    ![Opzione caricamento pacchetto](assets/upload_package.jpg)
 
@@ -137,7 +137,7 @@ Per installare la nuova versione del pacchetto, segui i passaggi definiti nelle 
 
 1. Passa a *https://&lt;aemserver>:&lt;porta>/crx/packmgr/index.jsp*
 1. Individua il file **we-gov-forms.pkg.all-&lt;versione>.zip** precedente.
-1. Selezionare l&#39;opzione **Altro**.
+1. Select l&#39;opzione **Altro**.
 1. Dall&#39;elenco a discesa, selezionare l&#39;opzione **Disinstalla**.
 
    ![Disinstalla pacchetto WeGov](assets/uninstall_wegov_forms_package.jpg)
@@ -154,10 +154,10 @@ Questa sezione contiene dettagli e istruzioni sulla configurazione post-distribu
 1. Accedi come amministratore per eseguire le operazioni seguenti.
 1. Scorri verso il basso fino alla fine della pagina per caricare tutti i gruppi di utenti.
 1. Cerca **workflow**.
-1. Seleziona il gruppo **utenti flusso di lavoro** e fai clic su **Proprietà**.
+1. Select il gruppo **workflow-users** e fare clic su **Proprietà**.
 1. Passare alla scheda Membri.
-1. Nel campo **Seleziona utente o gruppo** digitare `wegov`.
-1. Seleziona dall&#39;elenco a discesa **Utenti Forms We.Gov**.
+1. Nel campo **Utente o gruppo Select**, digitare `wegov`.
+1. Select dall&#39;elenco a discesa **Utenti Forms We.Gov**.
 
    ![Modifica delle impostazioni del gruppo per gli utenti del flusso di lavoro](assets/edit_group_settings.jpg)
 
@@ -231,7 +231,7 @@ Questa sezione contiene dettagli e istruzioni sulla configurazione di Adobe Sign
    >Per evitare problemi di configurazione, assicurati che l’URL utilizzato per accedere al server AEM corrisponda a quello configurato nell’URI di reindirizzamento OAuth di Adobe Sign.
    >Ad esempio, *https://&lt;aemserver>:&lt;porta>/mnt/overlay/adobesign/cloudservices/adobesign/properties.html*
 
-1. Seleziona la configurazione **We.gov Adobe Sign**.
+1. Select la configurazione di **We.gov Adobe Sign**.
 1. Fare clic su **Proprietà**.
 1. Passare alla scheda Impostazioni.
 1. Immetti l’URL OAuth. Ad esempio, `https://secure.na1.echosign.com/public/oauth` (solo a scopo illustrativo).
@@ -256,7 +256,7 @@ Questa sezione contiene dettagli e istruzioni sulla configurazione di MS® Dynam
 
    1. Assicurati di accedere al server utilizzando lo stesso URL di reindirizzamento configurato nella registrazione dell’applicazione MS® Dynamics.
 
-1. Selezionare la configurazione &quot;Microsoft® Dynamics OData Cloud Service&quot;.
+1. Select la configurazione &quot;Microsoft® Dynamics OData Cloud Service&quot;.
 1. Fare clic su **Proprietà**.
 
    ![Proprietà per Microsoft OData Cloud Service](assets/properties_odata_cloud_service.jpg)
@@ -299,7 +299,7 @@ I passaggi descritti in questa sezione sono inclusi per individuare l’ID clien
    1. Assicurati di conservare una copia della chiave; non sarà più possibile visualizzarla in un secondo momento in Azure o AEM.
 
 1. Per individuare l’URL della risorsa o l’URL principale del servizio, passa al dashboard dell’istanza di MS® Dynamics.
-1. Nella barra di navigazione superiore, fai clic su **Vendite** o sul tipo di istanza personale, quindi su **Seleziona impostazioni**.
+1. Nella barra di navigazione superiore, fai clic su **Vendite** o sul tipo di istanza personale, quindi su **Impostazioni Select**.
 1. Nella parte inferiore destra, fai clic su **Personalizzazioni** e **Risorse per sviluppatori**.
 1. Trova l’URL principale del servizio. Ad esempio,
 
@@ -317,7 +317,7 @@ Una volta completata la configurazione cloud, potrebbe essere utile testare il m
 
    *https://&lt;aemserver>:&lt;port>/aem/forms.html/content/dam/formsanddocuments-fdm/we-gov*
 
-1. Selezionare **We.gov Microsoft® Dynamics CRM FDM** e selezionare **Proprietà**.
+1. Select il **We.gov Microsoft® Dynamics CRM FDM** e selezionare **Proprietà**.
 
    ![Proprietà di Dynamics CRM FDM](assets/properties_dynamics_crm.jpg)
 
@@ -348,7 +348,7 @@ Una volta completata la configurazione cloud, potrebbe essere utile testare il m
 
 1. Passa a *https://&lt;aemserver>:&lt;port>/aem/forms.html/content/dam/formsanddocuments-fdm/we-gov*
 
-1. Selezionare l&#39;FDM **di registrazione** We.gov e selezionare **Proprietà**.
+1. Select l&#39;FDM **della registrazione** We.gov e seleziona **Proprietà**.
 
    ![Proprietà di Dynamics CRM FDM](assets/aftia-enrollment-fdm.jpg)
 
@@ -386,7 +386,7 @@ Questo pacchetto è preconfigurato per la connessione ad Adobe Analytics. I pass
 
 1. Passa a *https://&lt;aemserver>:&lt;porta>/libs/cq/core/content/tools/cloudservices.html*
 1. Individua la sezione Adobe Analytics e seleziona il collegamento &quot;Mostra configurazioni&quot;.
-1. Seleziona la configurazione &quot;We.Gov Adobe Analytics (Analytics Configuration)&quot;.
+1. Select la configurazione &quot;We.Gov Adobe Analytics (Analytics Configuration)&quot;.
 
    ![Configurazione servizio cloud Analytics](assets/analytics_config.jpg)
 
@@ -402,13 +402,13 @@ Individua le credenziali utente di un account Adobe Analytics che l’amministra
 
 1. Passa al portale Adobe Experience Cloud.
 Accedi con le credenziali di amministratore
-1. Seleziona l’icona Adobe Analytics nel dashboard principale.
+1. Select l’icona Adobe Analytics nella dashboard principale.
    ![Accesso rapido](assets/aftia-quick-access.jpg)
 1. Passa alla scheda Amministratore e seleziona l’elemento Gestione utente (legacy).
    ![Rapporti](assets/aftia-reports.jpg)
-1. Selezionare la scheda **Utenti**.
+1. Select la scheda **Utenti**.
    ![Gestione utente](assets/aftia-user-management.jpg)
-1. Seleziona l’utente desiderato dall’elenco degli utenti.
+1. Select l’utente desiderato dall’elenco degli utenti.
 1. Scorri fino alla parte inferiore della pagina e le informazioni di autenticazione degli utenti vengono visualizzate nella parte inferiore della pagina.
    ![Gestisci accesso](assets/aftia-admin-user-access.jpg)
 1. Il nome utente e le informazioni sul segreto condiviso vengono visualizzati sul lato destro della casella delle autorizzazioni.
@@ -426,7 +426,7 @@ Gli amministratori possono fornire agli utenti le autorizzazioni di AEM Analytic
 
    Si trova nella pagina principale della pagina di amministrazione.
 
-1. Seleziona Accesso completo come amministratore di Analytics.
+1. Accesso completo come amministratore di Select Analytics.
 
 1. Aggiungi un utente al profilo.
 
@@ -449,8 +449,8 @@ Gli amministratori possono fornire agli utenti le autorizzazioni di AEM Analytic
 >Se installi il pacchetto `we-gov-forms.ui.analytics-<version>.zip`, i dati di AEM Forms Analytics sono disponibili offline o senza una configurazione di Adobe Analytics Cloud. I dati di AEM Sites richiedono una configurazione cloud attiva.
 
 1. Passa a *https://&lt;aemserver>:&lt;porta>/sites.html/content*
-1. Selezionare il **sito AEM Forms We.Gov** per visualizzare le pagine del sito.
-1. Selezionare una delle pagine del sito (ad esempio Home) e scegliere **Analytics &amp; Recommendations**.
+1. Select il **sito Web AEM Forms** per visualizzare le pagine del sito.
+1. Select una delle pagine del sito (ad esempio Home) e scegliere **Analytics &amp; Recommendations**.
 
    ![Analisi e raccomandazioni](assets/analytics_recommendations.jpg)
 
@@ -481,7 +481,7 @@ Gli amministratori possono fornire agli utenti le autorizzazioni di AEM Analytic
 
    *https://&lt;aemserver>:&lt;porta>/aem/forms.html/content/dam/formsanddocuments/adobe-gov-forms*
 
-1. Seleziona il modulo adattivo &quot;Applicazione di iscrizione per benefici per la salute&quot; e seleziona l’opzione &quot;Rapporto di Analytics&quot;.
+1. Select il modulo adattivo &quot;Applicazione di iscrizione per benefici per la salute&quot; e seleziona l’opzione &quot;Rapporto Analytics&quot;.
 
    ![Rapporto Analytics](assets/analytics_report.jpg)
 
@@ -532,7 +532,7 @@ Se non contatti l’amministratore di sistema, assicurati di avere la possibilit
 
 1. Fare clic su **Crea integrazione**.
 
-1. Selezionare **Accedi a un&#39;API**.
+1. Select **Accedi a un&#39;API**.
 
 1. Assicurati di essere nel gruppo corretto (elenco a discesa in alto a destra).
 
@@ -544,7 +544,7 @@ Se non contatti l’amministratore di sistema, assicurati di avere la possibilit
 
 1. Utilizzando la chiave pubblica di cui alla sezione 2.1, inseriscila all’interno dell’integrazione della chiave.
 
-1. Seleziona un profilo per la conversione automatica dei moduli.
+1. Select un profilo per la conversione automatica dei moduli.
 
    ![Crea nuova integrazione](assets/aftia-create-new-integration.jpg)
 
@@ -580,7 +580,7 @@ Una volta completata la configurazione IMS, puoi procedere con la revisione dell
 
 1. Fai clic su Adobe Experience Manager nell’angolo in alto a sinistra della schermata > Strumenti > Cloud Services > Configurazione conversazione Forms automatizzata.
 
-1. Seleziona la cartella di configurazione in cui desideri inserire la configurazione.
+1. Select la cartella di configurazione in cui desideri inserire la configurazione.
 
 1. Fai clic su Crea.
 
@@ -610,7 +610,7 @@ Una volta completata la configurazione IMS, puoi procedere con la creazione dell
 
 1. Fai clic su Adobe Experience Manager nell’angolo in alto a sinistra della schermata > Strumenti > Cloud Services > Configurazione conversazione Forms automatizzata.
 
-1. Seleziona la cartella di configurazione in cui desideri inserire la configurazione.
+1. Select la cartella di configurazione in cui desideri inserire la configurazione.
 
 1. Fai clic su **Crea**.
 
@@ -640,7 +640,7 @@ Una volta configurata la configurazione, gli utenti possono testarla caricando u
 
 1. Fai clic su **Forms** > **Forms e documenti** > **AEM Forms We.gov Forms** > **AFC**.
 
-1. Seleziona il PDF dell&#39;applicazione di registrazione We.Gov.
+1. Select l&#39;applicazione di registrazione We.Gov PDF.
 
 1. Fai clic su **Avvia conversione automatica** nell&#39;angolo in alto a destra.
 
@@ -656,7 +656,7 @@ Una volta configurata la configurazione, gli utenti possono testarla caricando u
 
    ![Impostazioni di conversione avanzate](assets/aftia-conversion-settings-2.jpg)
 
-1. Seleziona avvia conversione dopo aver configurato tutte le opzioni che desideri utilizzare.
+1. Select avvia la conversione dopo aver configurato tutte le opzioni che desideri utilizzare.
 
 1. All’inizio del processo di conversione, gli utenti visualizzano quanto segue:
 
