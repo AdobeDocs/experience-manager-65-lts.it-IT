@@ -21,9 +21,9 @@ role_v2:
     internal-label: Admin
   - id: ff6a42d2-313e-452e-93a6-792e4fad9ff8
     internal-label: Developer
-source-git-commit: 3c24f3a201b510aadb216accab6307a3fcefeb2b
+source-git-commit: 4567a05a92313308b8277329e8dd89e99bc96ff0
 workflow-type: tm+mt
-source-wordcount: '1531'
+source-wordcount: '1520'
 ht-degree: 2%
 ---
 # Hotfix per Adobe Experience Manager Forms 6.5 LTS{#aem-form-hotfix}
@@ -54,13 +54,13 @@ Questo articolo si applica ad AEM Forms 6.5 LTS. Per le distribuzioni di AEM 6.5
       <em>Applicabile a:</em> distribuzioni AEM Forms 6.5 LTS Service Pack 3 JEE<br>
     </td>
     <td>
+      <p><strong>AEM Forms su JEE</strong></p>
       <ul>
         <li><a href="https://experience.adobe.com/#/downloads/content/software-distribution/en/aem.html?package=/content/software-distribution/en/details.html/content/dam/aem/public/adobe/packages/cq650/hotfix/aem-6-5-lts-sp3-hotfix-forms-jee/WebSphere/Linux/ADOBE-AEM-FORMS-JEE-HOTFIX-6.5.LTS.3-LINUX-WEBSPHERE.TAR.GZ">Hotfix per AEM Forms 6.5 LTS SP3 su Linux per il server WebSphere JEE</a></li>
         <li><a href="https://experience.adobe.com/#/downloads/content/software-distribution/en/aem.html?package=/content/software-distribution/en/details.html/content/dam/aem/public/adobe/packages/cq650/hotfix/aem-6-5-lts-sp3-hotfix-forms-jee/WebSphere/Win/ADOBE-AEM-FORMS-JEE-HOTFIX-6.5.LTS.3-WIN-WEBSPHERE.ZIP">Hotfix per AEM Forms 6.5 LTS SP3 su Windows per il server WebSphere JEE</a></li>
         <li><a href="https://experience.adobe.com/#/downloads/content/software-distribution/en/aem.html?package=/content/software-distribution/en/details.html/content/dam/aem/public/adobe/packages/cq650/hotfix/aem-6-5-lts-sp3-hotfix-forms-jee/JBoss/Linux/ADOBE-AEM-FORMS-JEE-HOTFIX-6.5.LTS.3-LINUX-JBOSS.TAR.GZ">Hotfix per AEM Forms 6.5 LTS SP3 su Linux per il server JEE JBoss</a></li>
         <li><a href="https://experience.adobe.com/#/downloads/content/software-distribution/en/aem.html?package=/content/software-distribution/en/details.html/content/dam/aem/public/adobe/packages/cq650/hotfix/aem-6-5-lts-sp3-hotfix-forms-jee/JBoss/Win/ADOBE-AEM-FORMS-JEE-HOTFIX-6.5.LTS.3-WIN-JBOSS.ZIP">Hotfix per AEM Forms 6.5 LTS SP3 su Windows per il server JEE JBoss</a></li>
       </ul>
-      <p>I prerequisiti e le istruzioni di installazione per l’hotfix di JEE SP3 verranno aggiunti dopo la conferma del team di progettazione.</p>
     </td>
     <td>
       <ul>
