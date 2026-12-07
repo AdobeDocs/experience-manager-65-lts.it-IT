@@ -1,17 +1,15 @@
 ---
-title: Estensione di  [!DNL Adobe Experience Manager] 6.5 LTS tramite Adobe Developer App Builder.
-description: Estensione di  [!DNL Adobe Experience Manager] 6.5 LTS tramite Adobe Developer App Builder.
+title: Estensione di [!DNL Adobe Experience Manager] 6.5 LTS tramite Adobe Developer App Builder.
+description: Estensione di [!DNL Adobe Experience Manager] 6.5 LTS tramite Adobe Developer App Builder.
 solution: Experience Manager, Experience Manager Sites
 feature: Developing
 role: Developer
 exl-id: f9b3df58-c94b-4143-aeec-85ff031bac2e
 source-git-commit: 248e8aacff2d4971cdf485e892963d79f5b35fd7
 workflow-type: tm+mt
-source-wordcount: '521'
+source-wordcount: '576'
 ht-degree: 0%
-
 ---
-
 # Estensione di [!DNL Adobe Experience Manager] tramite Adobe Developer App Builder {#extend-using-app-builder}
 
 ## Cos’è App Builder per AEM {#project-appbuilder}
@@ -64,4 +62,4 @@ App Builder fornisce video e documentazione per gli sviluppatori, incluse guide 
 
 Sei pronto a iniziare a sviluppare? Sono disponibili numerose applicazioni di esempio per aiutarti a passare rapidamente all’azione:
 
-* [Laboratori di codice App Builder sul sito Web Adobe Developer](https://developer.adobe.com/app-builder/docs/resources/)
+* [App Builder Code Labs sul sito web Adobe Developer](https://developer.adobe.com/app-builder/docs/resources/)
