@@ -21,9 +21,9 @@ role_v2:
     internal-label: Admin
   - id: ff6a42d2-313e-452e-93a6-792e4fad9ff8
     internal-label: Developer
-source-git-commit: 4567a05a92313308b8277329e8dd89e99bc96ff0
+source-git-commit: 6a7f5a315c4fd9951376b7b777b22a7e18d892f5
 workflow-type: tm+mt
-source-wordcount: '1520'
+source-wordcount: '1503'
 ht-degree: 2%
 ---
 # Hotfix per Adobe Experience Manager Forms 6.5 LTS{#aem-form-hotfix}
@@ -31,11 +31,9 @@ ht-degree: 2%
 Questo articolo elenca le correzioni critiche implementate per risolvere problemi noti, migliorare la stabilità del sistema e migliorare le prestazioni complessive di AEM Forms 6.5 LTS.
 
 
-Questo articolo si applica ad AEM Forms 6.5 LTS. Per le distribuzioni di AEM 6.5 (non LTS), vedi [Hotfix di Adobe Experience Manager Forms](https://experienceleague.adobe.com/it/docs/experience-manager-65/content/release-notes/aem-forms-hotfix).
+Questo articolo si applica ad AEM Forms 6.5 LTS. Per le distribuzioni di AEM 6.5 (non LTS), vedi [Hotfix di Adobe Experience Manager Forms](https://experienceleague.adobe.com/en/docs/experience-manager-65/content/release-notes/aem-forms-hotfix).
 
 >[!NOTE]
->
-> Le seguenti indicazioni relative all’hotfix cumulativo si applicano all’hotfix di AEM Forms 6.5 LTS Service Pack 2 JEE.
 >
 > Gli hotfix sono progettati per essere cumulativi e comprendono tutte le correzioni precedenti. Quando applichi l’aggiornamento rapido più recente a una versione, questo non solo risolve il problema più recente, ma incorpora anche tutte le correzioni di bug e i miglioramenti precedenti.
 
