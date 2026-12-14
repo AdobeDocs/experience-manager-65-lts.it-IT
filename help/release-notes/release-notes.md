@@ -22,9 +22,9 @@ role_v2:
     internal-label: Admin
   - id: ff6a42d2-313e-452e-93a6-792e4fad9ff8
     internal-label: Developer
-source-git-commit: 5bc7e1ae18a7ee667241c2c82b55d3f32e71ce41
+source-git-commit: d6b2ed099ad237e14b752bb14d781c2376588324
 workflow-type: tm+mt
-source-wordcount: '7863'
+source-wordcount: '7862'
 ht-degree: 20%
 ---
 
@@ -118,7 +118,7 @@ Per l&#39;elenco completo, vedere [Problemi risolti in 6.5 LTS, Service Pack 3](
 * La navigazione tramite tastiera ora ignora i controlli nascosti nella barra degli strumenti Demografia compressa. Gli utenti possono spostarsi nell’Anteprima layout senza incontrare opzioni della barra degli strumenti non disponibili. (SITES-25304)
 * Le etichette di testo nella barra degli strumenti Demografia ora soddisfano i requisiti di contrasto minimo durante l’anteprima del layout. Gli utenti possono leggere più chiaramente etichette come Consigliato sullo sfondo della barra degli strumenti. (SITES-25307)
 * La barra degli strumenti Demografia ora visualizza gli indicatori di focus dei pulsanti con un contrasto sufficiente. Gli utenti possono identificare il controllo Commerce, Persona o Device attivo durante la navigazione da tastiera. (SITES-25308)
-* La barra degli strumenti Modifica layout utilizza un indicatore di stato attivo raggruppato per il selettore di dispositivi. La struttura include i controlli **Seleziona dispositivo** e **Ruota dispositivo** correlati come parte del comportamento previsto della barra degli strumenti. (SITES-25283)
+* La barra degli strumenti Modifica layout utilizza un indicatore di stato attivo raggruppato per il selettore di dispositivi. La struttura include i controlli correlati **Dispositivo Select** e **Ruota dispositivo** come parte del comportamento previsto della barra degli strumenti. (SITES-25283)
 * La barra degli strumenti Modifica layout non troncerà più l&#39;etichetta **iPhone 8 Plus** quando gli utenti selezioneranno un altro dispositivo. Il nome completo del dispositivo rimane visibile in tutti gli stati dei pulsanti. (SITES-25284)
 * Il righello Modifica layout ora fornisce contesto di misurazione agli assistenti vocali. Gli utenti sentono un’etichetta descrittiva e il formato di misurazione invece di una serie di numeri inspiegabile. (SITES-25287)
 * La barra degli strumenti Modifica layout evidenzia il pulsante **Desktop** quando è attiva la visualizzazione desktop. L&#39;indicatore visivo rende chiara la selezione del dispositivo corrente. (SITES-25290)
@@ -135,7 +135,7 @@ Per l&#39;elenco completo, vedere [Problemi risolti in 6.5 LTS, Service Pack 3](
 * I titoli dei componenti ora rimangono visibili quando gli utenti aumentano la spaziatura del testo. I titoli lunghi vanno a capo invece di essere troncati o sovrapposti a contenuti vicini. (SITES-25219)
 * Il pulsante **Modifica** della barra laterale di Assets ora indica che verrà aperta una nuova scheda del browser. I suggerimenti visivi e di lettura dello schermo preparano gli utenti prima della navigazione. (SITES-25220)
 * La modalità Annotazione consente ora di attivare la tastiera sulla barra degli strumenti delle annotazioni quando questa si apre. Gli utenti che utilizzano la tastiera e l&#39;utilità di lettura dello schermo possono spostarsi tra i controlli in una sequenza logica senza spostarsi all&#39;indietro dal pulsante **Chiudi**. (SITES-24996)
-* I pulsanti di selezione per i campi Percorso e Tag non utilizzano più un&#39;icona di casella di controllo. L&#39;icona aggiornata mostra che il controllo apre una finestra di dialogo di selezione anziché modificare uno stato selezionato. (SITES-25210)
+* I pulsanti di Select per i campi Percorso e Tag non utilizzano più un’icona di casella di controllo. L&#39;icona aggiornata mostra che il controllo apre una finestra di dialogo di selezione anziché modificare uno stato selezionato. (SITES-25210)
 * Il campo Filtro nel pannello Componenti della barra laterale ora dispone di un’etichetta accessibile valida. Gli assistenti vocali annunciano lo scopo del campo invece di fare affidamento su un’icona o su un testo segnaposto. (SITES-25212)
 * La barra laterale di Assets ora nasconde le miniature decorative agli assistenti vocali. Gli utenti non sentono più il nome della risorsa due volte quando navigano nella griglia delle risorse. (SITES-25213)
 * I pulsanti a soffietto nella barra Filtri ora visualizzano gli indicatori di messa a fuoco con un contrasto sufficiente. Gli utenti di tastiera possono tenere traccia dello stato attivo durante la navigazione nelle categorie dei filtri. (SITES-24986)
@@ -150,14 +150,14 @@ Per l&#39;elenco completo, vedere [Problemi risolti in 6.5 LTS, Service Pack 3](
 * Il testo sul pulsante Elimina ora offre un contrasto sufficiente rispetto allo sfondo rosso. Gli utenti possono identificare l’azione più facilmente prima di confermarne l’eliminazione. (SITES-24772)
 * Le schede Canvas non espongono più collegamenti immagine e intestazione separati che conducono alla stessa destinazione. Un singolo collegamento riduce le interruzioni della tastiera duplicate e gli annunci ripetuti degli assistenti vocali. (SITES-24947)
 * Nella Vista a elenco viene ora visualizzato il pulsante di spostamento manuale con maggiore visibilità. Le dimensioni, lo spessore e il contrasto aggiornati dell&#39;icona facilitano l&#39;individuazione e l&#39;utilizzo del controllo. (SITES-24951)
-* I pulsanti di intestazione ora forniscono nomi accessibili concisi: Ricerca, App, Guida, Casella in entrata e Utente. Gli assistenti vocali non annunciano più termini ridondanti come &quot;cliccabile&quot; o &quot;grafico&quot; durante la navigazione da tastiera. (SITES-24715)
+* I pulsanti di intestazione ora forniscono nomi accessibili concisi: Ricerca, App, Guida, Casella in entrata e Account. Gli assistenti vocali non annunciano più termini ridondanti come &quot;cliccabile&quot; o &quot;grafico&quot; durante la navigazione da tastiera. (SITES-24715)
 * I collegamenti in Navigazione app ora presentano un’enfasi visiva maggiore. L&#39;aumento delle dimensioni e del peso del testo migliora la leggibilità per gli utenti ipovedenti o con differenze nella visione dei colori. (SITES-24723)
 * I collegamenti della casella in entrata ora utilizzano il markup di elenco semantico. Gli assistenti vocali possono identificare i collegamenti come un gruppo correlato, annunciare il conteggio degli elementi e supportare una navigazione più efficiente. (SITES-24730)
 * Nella finestra di dialogo Preferenze utente, i controlli di suggerimento ora espongono nomi descrittivi accessibili. Gli assistenti vocali annunciano lo scopo di ogni controllo invece di dire &quot;vuoto&quot; prima di leggere il contenuto della descrizione. (SITES-24732)
 * Ogni punto di riferimento della barra dei filtri ora include un’etichetta accessibile univoca. Gli assistenti vocali possono distinguere la Barra dei filtri dalle altre aree della pagina e identificarla durante la navigazione. (SITES-24686)
 * Le finestre di dialogo dell&#39;editor ora separano i pulsanti Guida in linea e Attiva/Disattiva schermo intero dall&#39;elemento intestazione. Gli assistenti vocali identificano accuratamente questi controlli interattivi e non li annunciano più come intestazioni. (SITES-24696)
 * Il pulsante Rapporto CSV ora avvisa gli utenti prima di aprire una nuova scheda del browser. La relativa etichetta accessibile comunica il comportamento agli utenti di utilità di lettura dello schermo e tastiera prima dell’attivazione. (SITES-24704)
-* La Barra dei filtri ora carica le etichette per Ricerche salvate e Seleziona directory di ricerca in modo coerente. Il pulsante Filtri non inserisce più elementi etichetta durante le interazioni con lo stato attivo, la tastiera o il mouse. (SITES-24706)
+* La Barra dei filtri ora carica le etichette per le Ricerche salvate e la Directory di ricerca di Select in modo coerente. Il pulsante Filtri non inserisce più elementi etichetta durante le interazioni con lo stato attivo, la tastiera o il mouse. (SITES-24706)
 * I pulsanti Chiudi e Rimuovi posizione ora forniscono destinazioni touch più grandi. Gli utenti possono attivare entrambi i controlli in modo più affidabile senza selezionare elementi adiacenti. (SITES-24530)
 * Il pulsante Remove Location (Rimuovi posizione) e il relativo indicatore di messa a fuoco ora soddisfano i requisiti di contrasto minimo. Un contrasto più elevato consente agli utenti di identificare il controllo e tenere traccia della messa a fuoco della tastiera. (SITES-24531)
 * Gli iframe dell’editor ora includono titoli descrittivi nell’area di lavoro, barre laterali, finestre di dialogo dei componenti e anteprima del layout. Gli assistenti vocali possono identificare ogni fotogramma quando lo stato attivo entra. (SITES-24650)
@@ -485,7 +485,7 @@ I progetti di traduzione ora mantengono un conteggio accurato dello stato durant
 #### Interfaccia utente{#foundation-ui-65-lts-sp3}
 
 * L&#39;etichetta Paese viene ora visualizzata nella lingua dell&#39;interfaccia selezionata. Le interfacce localizzate non visualizzano più l&#39;etichetta inglese. (NPR-43883)
-* Selezionando una pagina di pari livello ora si attiva **Select** nei selettori di percorsi compositi con più campi. Gli autori possono confermare il nuovo percorso senza ingrandire la finestra del browser o ripetere la selezione. (GRANITE-69323)
+* Selezionando una pagina di pari livello ora viene attivato **Select** nei selettori di percorsi compositi con più campi. Gli autori possono confermare il nuovo percorso senza ingrandire la finestra del browser o ripetere la selezione. (GRANITE-69323)
 
 
 <!-- #### WCM{#foundation-wcm-65-lts-sp3} -->
@@ -553,7 +553,7 @@ Consulta anche [Aggiornare la versione Uber Jar Uber di AEM](/help/sites-deployi
 Applicabile a: clienti AEM 6.5 LTS (On-Premise) che installano Service Pack 3 (SP3). SP3 viene fornito come file JAR Quickstart.
 
 **Importanza di questa procedura di aggiornamento**
-SP2 per AEM 6.5 LTS viene fornito come file Quickstart JAR anziché come file ZIP da installare tramite il gestore di pacchetti. I clienti on-premise eseguono l’aggiornamento sostituendo il file JAR Quickstart, estraendolo e riavviandolo. Questo metodo è conforme alla procedura di aggiornamento standard di Adobe.
+SP2 per AEM 6.5 LTS viene fornito come file Quickstart JAR anziché come file ZIP da installare tramite il gestore di pacchetti. I clienti on-premise eseguono l’aggiornamento sostituendo il file JAR Quickstart, disimballandolo e riavviandolo. Questo metodo è conforme alla procedura di aggiornamento standard di Adobe.
 
 
 **Flusso di aggiornamento consigliato (authoring o pubblicazione)**
@@ -676,7 +676,7 @@ La compattazione online può danneggiare l&#39;archivio JCR con un `SegmentNotFo
 
 1. Installa [hotfix](https://experience.adobe.com/#/downloads/content/software-distribution/en/aem.html?package=/content/software-distribution/en/details.html/content/dam/aem/public/adobe/packages/cq660/hotfixes/granite-74457/cq-6.5.lts.3-hotfix-GRANITE-74457-1.0.zip) da Software Distribution. Include un bundle `oak-segment-tar` di basso livello, quindi l&#39;istanza viene riavviata dopo l&#39;installazione. Pianificare i tempi di inattività.
 1. Impostare la proprietà di sistema `oak.segment.cleanup.skipDanglingFutureReclaim=true` all&#39;avvio di AEM. Questo flag è necessario all’avvio di AEM, non durante l’esecuzione della compattazione offline.
-1. Per qualsiasi operazione di `oak-run`, utilizzare il file jar [&#128279;](https://experience.adobe.com/#/downloads/content/software-distribution/en/aem.html?package=/content/software-distribution/en/details.html/content/dam/aem/public/adobe/packages/cq660/hotfixes/granite-74457/oak-run-2.4.1-B002.jar) corrispondente di `oak-run` 2.4.1-B002 da Software Distribution.
+1. Per qualsiasi operazione di `oak-run`, utilizzare il file jar ](https://experience.adobe.com/#/downloads/content/software-distribution/en/aem.html?package=/content/software-distribution/en/details.html/content/dam/aem/public/adobe/packages/cq660/hotfixes/granite-74457/oak-run-2.4.1-B002.jar) corrispondente di [`oak-run` 2.4.1-B002 da Software Distribution.
 
 ### AEM Forms
 
@@ -708,7 +708,7 @@ Per utilizzare le funzionalità seguenti, installare il pacchetto `cq-dam-cfm-in
 Scarica il pacchetto di indice [cq-dam-cfm-indices](https://experience.adobe.com/#/downloads/content/software-distribution/en/aem.html?package=%2Fcontent%2Fsoftware-distribution%2Fen%2Fdetails.html%2Fcontent%2Fdam%2Faem%2Fpublic%2Fcq-dam-cfm-indices-1.1.5.zip) dal portale di distribuzione software di Adobe.
 
 
-&#x200B;###
+###
 
 ### Errore di connessione di Dispatcher con la funzione solo SSL (risolto in AEM 6.5 LTS SP1 e versioni successive){#ssl-only-feature}
 
