@@ -24,9 +24,9 @@ role_v2:
     internal-label: User
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
     internal-label: Admin
-source-git-commit: 2e690827bfa8f3d8227860de4efb802758ae0095
+source-git-commit: 8f38dabfdc3c644afe8d445d9179addb557d3595
 workflow-type: tm+mt
-source-wordcount: '666'
+source-wordcount: '663'
 ht-degree: 0%
 ---
 # Accessibilità in [!DNL Dynamic Media] {#working-with-three-d-assets-dm}
@@ -64,14 +64,14 @@ Gli elementi dell&#39;interfaccia utente [!DNL Dynamic Media] funzionano con tec
 
 ## Supporto dell&#39;accessibilità della tastiera in [!DNL Dynamic Media] visualizzatori {#keyboard-accessibility-for-dm-viewers}
 
-Tutti i componenti predefiniti dei visualizzatori [!DNL Dynamic Media] supportano l&#39;accessibilità da tastiera per i clienti.
+Tutti i componenti visualizzatori [!DNL Dynamic Media] standard supportano l&#39;accessibilità da tastiera per i clienti.
 
-Consulta [Accesso facilitato alla tastiera e navigazione](https://experienceleague.adobe.com/docs/dynamic-media-developer-resources/library/c-keyboard-accessibility.html?lang=it) nella Guida di riferimento dei visualizzatori Dynamic Media.
+Consulta [Accesso facilitato alla tastiera e navigazione](https://experienceleague.adobe.com/docs/dynamic-media-developer-resources/library/c-keyboard-accessibility.html) nella Guida di riferimento dei visualizzatori Dynamic Media.
 
 ## Supporto per la tecnologia di supporto in [!DNL Dynamic Media] visualizzatori {#assistive-technology-support-for-dm-viewers}
 
 Tutti i componenti visualizzatore [!DNL Dynamic Media] supportano i ruoli e gli attributi ARIA (Accessible Rich Internet Applications) per migliorare l&#39;integrazione con tecnologie per l&#39;accessibilità, come gli assistenti vocali.
-Consulta l&#39;argomento della Guida **Supporto per la tecnologia assistiva** in tutti gli argomenti relativi alla personalizzazione dei visualizzatori nella Guida di riferimento per visualizzatori Dynamic Media. Ad esempio, consulta [Supporto per la tecnologia per l&#39;accesso facilitato](https://experienceleague.adobe.com/docs/dynamic-media-developer-resources/library/viewers-aem-assets-dmc/video/r-html5-video-viewer-20-assistive.html?lang=it) per il visualizzatore di video o [Supporto per la tecnologia per l&#39;accesso facilitato](https://experienceleague.adobe.com/docs/dynamic-media-developer-resources/library/viewers-for-aem-assets-only/interactive-images/c-html5-aem-interactive-image-assistive.html?lang=it#viewers-for-aem-assets-only) per il visualizzatore di immagini interattivo.
+Consulta l&#39;argomento della Guida **Supporto per la tecnologia assistiva** in tutti gli argomenti relativi alla personalizzazione dei visualizzatori nella Guida di riferimento per visualizzatori Dynamic Media. Ad esempio, consulta [Supporto per la tecnologia per l&#39;accesso facilitato](https://experienceleague.adobe.com/docs/dynamic-media-developer-resources/library/viewers-aem-assets-dmc/video/r-html5-video-viewer-20-assistive.html) per il visualizzatore di video o [Supporto per la tecnologia per l&#39;accesso facilitato](https://experienceleague.adobe.com/docs/dynamic-media-developer-resources/library/viewers-for-aem-assets-only/interactive-images/c-html5-aem-interactive-image-assistive.html#viewers-for-aem-assets-only) per il visualizzatore di immagini interattivo.
 
 ## Supporto per sottotitoli codificati in Dynamic Media {#closed-caption-support}
 
@@ -81,5 +81,5 @@ Vedi [Video in Dynamic Media: aggiungi sottotitoli al video](/help/assets/video.
 
 >[!MORELIKETHIS]
 >
->* [Accessibilità per le soluzioni Adobe](https://www.adobe.com/it/accessibility.html)
+>* [Accessibilità per le soluzioni Adobe](https://www.adobe.com/accessibility.html)
 >* [Accessibilità in [!DNL Experience Manager Assets]](/help/assets/accessibility.md)
