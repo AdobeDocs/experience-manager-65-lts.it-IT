@@ -54,7 +54,7 @@ Select [Space Station 360](https://s7d1.scene7.com/s7viewers/html5/Video360Viewe
 
 Adobe Premiere Pro consente di visualizzare e modificare le riprese a 360/VR. Ad esempio, è possibile aggiungere logo, testo, effetti o transizioni.
 
-Vedi [Modifica video 360/VR](https://helpx.adobe.com/premiere/desktop/edit-projects/edit-vr-content/vr-editing-in-premiere.html).
+Vedi [Modifica video 360/VR](https://helpx.adobe.com/it/premiere/desktop/edit-projects/edit-vr-content/vr-editing-in-premiere.html).
 
 ## Carica le risorse da utilizzare con il visualizzatore video 360 {#uploading-assets-for-use-with-the-video-viewer}
 
