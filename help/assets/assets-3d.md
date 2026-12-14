@@ -24,9 +24,9 @@ role_v2:
     internal-label: User
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
     internal-label: Admin
-source-git-commit: 2e690827bfa8f3d8227860de4efb802758ae0095
+source-git-commit: cb91d24c8751611a089f6624379a50c555914f61
 workflow-type: tm+mt
-source-wordcount: '2419'
+source-wordcount: '2410'
 ht-degree: 2%
 ---
 # Utilizzare risorse 3D in Dynamic Media {#working-with-three-d-assets-dm}
@@ -62,15 +62,15 @@ Vedi anche [Formati 3D supportati](/help/assets/assets-formats.md).
 
 ## Guida introduttiva: risorse 3D in Dynamic Media {#quick-start-three-d}
 
-La seguente descrizione dettagliata del flusso di lavoro è progettata per aiutarti a iniziare rapidamente a utilizzare risorse 3D in modalità Dynamic Media - Scene7.
+La seguente descrizione dettagliata del flusso di lavoro è progettata per aiutarti a iniziare a lavorare con risorse 3D in modalità Dynamic Media—Scene7.
 
 >[!IMPORTANT]
 >
->Le risorse 3D non sono supportate in modalità Dynamic Media - Hybrid.
+>Le risorse 3D non sono supportate in Dynamic Media - Modalità ibrida.
 
-Prima di lavorare con risorse 3D in Dynamic Media, assicurati che il tuo amministratore Experience Manager abbia già abilitato e configurato i servizi cloud per elementi multimediali dinamici in modalità Dynamic Media - Scene7.
+Prima di lavorare con risorse 3D in Dynamic Media, accertati che l’amministratore di Experience Manager abbia già abilitato e configurato i servizi cloud per elementi multimediali dinamici in modalità Dynamic Media—Scene7.
 
-Consulta [ConfigurE Dynamic Media Cloud Services](/help/assets/config-dms7.md#configuring-dynamic-media-cloud-services) in Configurazione di Dynamic Media - Modalità Scene7 e [Risoluzione dei problemi di Dynamic Media - Modalità Scene7](/help/assets/troubleshoot-dms7.md).
+Consulta [Configurare Dynamic Media Cloud Services](/help/assets/config-dms7.md#configuring-dynamic-media-cloud-services) in Configurazione di Dynamic Media—Modalità Scene7 e [Risolvere i problemi di Dynamic Media—Modalità Scene7](/help/assets/troubleshoot-dms7.md).
 
 1. **Carica risorse 3D**
 
@@ -87,7 +87,7 @@ Consulta [ConfigurE Dynamic Media Cloud Services](/help/assets/config-dms7.md#co
 
    * Visualizzare risorse 3D
 
-     * [Visualizzazione e interazione con risorse 3D](#viewing-three-d-assets).
+     * [Visualizzare e interagire con risorse 3D](#viewing-three-d-assets).
      * [Gestisci predefinito visualizzatore dimensionale](/help/assets/managing-viewer-presets.md).
 
    * Utilizzare i metadati delle risorse 3D
@@ -104,19 +104,19 @@ Consulta [ConfigurE Dynamic Media Cloud Services](/help/assets/config-dms7.md#co
 
 Questa sezione descrive come visualizzare e interagire con le risorse 3D in due modi diversi: dalla pagina dei dettagli delle risorse e dal componente 3D Media di Experience Manager Sites.
 
-Il visualizzatore 3D interattivo include, tra le altre cose, una raccolta di controlli interattivi della fotocamera che consentono di ruotare, ingrandire ed eseguire la panoramica della risorsa 3D.
+Il visualizzatore 3D interattivo include una raccolta di controlli interattivi per la fotocamera che consentono di ruotare, ingrandire ed eseguire il panning della risorsa 3D.
 
-Il tempo necessario per aprire una risorsa 3D nella visualizzazione della pagina Dettagli risorsa dipende da diversi fattori. Questi fattori includono ad esempio:
+Il tempo necessario per aprire una risorsa 3D nella visualizzazione della pagina Dettagli risorsa dipende da diversi fattori. Questi fattori includono:
 
 * Larghezza di banda al server.
-* Latenze al server
+* Latenze al server.
 * Complessità dell’immagine.
 
-Inoltre, le funzionalità del computer client, ad esempio una workstation, un notebook o un dispositivo touch mobile, sono anch&#39;esse importanti da considerare quando si manipola la fotocamera in modo interattivo. Un sistema ragionevolmente potente con buone capacità grafiche può rendere l&#39;esperienza di visualizzazione 3D interattiva più fluida e più favorevole.
+Inoltre, le funzionalità del computer client, ad esempio una workstation, un portatile o un dispositivo touch mobile, sono importanti da considerare quando si manipola la fotocamera in modo interattivo. Un sistema ragionevolmente potente con buone capacità grafiche può rendere l&#39;esperienza di visualizzazione 3D interattiva più efficiente ed efficace.
 
 >[!TIP]
 >
->Potete aprire il predefinito visualizzatore dimensionale nell&#39;Editor predefiniti visualizzatore per esercitarvi a navigare in una risorsa 3D senza dover prima caricare alcun file 3D. Il predefinito visualizzatore dimensionale dispone di una risorsa 3D incorporata con cui interagire.
+>Per esercitarvi a navigare in una risorsa 3D senza dover prima caricare alcun file 3D, potete aprire il predefinito visualizzatore dimensionale nell&#39;Editor predefiniti visualizzatore. Il predefinito visualizzatore dimensionale dispone di una risorsa 3D incorporata con cui interagire.
 >
 >Consulta [Gestire i predefiniti visualizzatore](/help/assets/managing-viewer-presets.md).
 
@@ -133,7 +133,7 @@ Vedi anche [Anteprima delle risorse tramite l&#39;interfaccia software](/help/as
 1. Da Experience Manager, nella pagina **[!UICONTROL Navigazione]**, passa a **[!UICONTROL Assets]** > **[!UICONTROL File]**.
 1. Dall&#39;elenco a discesa **[!UICONTROL Visualizza]** nell&#39;angolo superiore destro della pagina selezionare **[!UICONTROL Vista a schede]**.
 1. Passa a una risorsa 3D che desideri visualizzare.
-1. Seleziona la scheda della risorsa 3D.
+1. Select la scheda della risorsa 3D.
 1. Nella pagina di visualizzazione dei dettagli della risorsa 3D, effettua una delle seguenti operazioni:
 
    | Visualizzazione | Descrizione | Azione del mouse | Azione schermo tattile |
@@ -184,22 +184,22 @@ Dynamic Media include un componente Dynamic Media 3D Media che puoi utilizzare i
 
 * [Aggiungere il componente 3D Media al modello della pagina](#adding-three-d-media-component-to-page-template)
 * [Aggiungere il componente 3D Media a una pagina web](#adding-the-three-d-media-component-to-a-web-page)
-  * [Facoltativo - Configurare il componente 3D Media](#configuring-the-three-d-component)
+  * [Facoltativo: configurare il componente 3D Media](#configuring-the-three-d-component)
 * [Assegnare una risorsa 3D al componente File 3D](#assigning-a-three-d-asset-to-the-component)
 
 ## Aggiungere il componente 3D Media al modello della pagina {#adding-three-d-media-component-to-page-template}
 
 1. Passa a **[!UICONTROL Strumenti]** > **[!UICONTROL Generale]** > **[!UICONTROL Modelli]**.
 1. Passa al modello della pagina in cui desideri abilitare il componente 3D e seleziona il modello.
-1. Seleziona **[!UICONTROL Modifica]** per aprire il modello.
+1. Select **[!UICONTROL Modifica]** per aprire il modello.
 1. Nella parte superiore destra della pagina, nel menu a discesa, selezionare la modalità **[!UICONTROL Struttura]**, se non è già attiva.
 
    ![3d-media-component-structure](/help/assets/assets-dm/3d-media-component-structure.png)
 
-1. Selezionare un&#39;area vuota nell&#39;area **[!UICONTROL Contenitore di layout]**, quindi selezionarla e aprire la relativa barra degli strumenti associata.
+1. Nell&#39;area **[!UICONTROL Contenitore di layout]** è presente un&#39;area vuota che verrà selezionata automaticamente e verrà aperta la relativa barra degli strumenti associata.
 1. Sulla barra degli strumenti, selezionare l&#39;icona **[!UICONTROL Policy]** per aprire **[!UICONTROL Policy Editor]**.
 1. Nella sezione **[!UICONTROL Proprietà]**, nella scheda **[!UICONTROL Componenti consentiti]**, scorri fino a **[!UICONTROL Dynamic Media]**, quindi espandi l&#39;elenco e seleziona **[!UICONTROL 3D Media]**.
-1. Seleziona **[!UICONTROL Fine]** per salvare le modifiche e chiudere **[!UICONTROL Editor criteri]**.
+1. Select **[!UICONTROL Fine]** per salvare le modifiche e chiudere **[!UICONTROL Editor criteri]**.
 
    Ora puoi inserire il componente Dynamic Media 3D Media in tutte le pagine che utilizzano questo modello.
 
@@ -207,12 +207,12 @@ Dynamic Media include un componente Dynamic Media 3D Media che puoi utilizzare i
 
 Se utilizzi Experience Manager come sistema di gestione dei contenuti web, puoi aggiungere risorse 3D alle pagine web tramite il componente Media 3D.
 
-Vedi anche [Aggiungere risorse Dynamic Media alle pagine](/help/assets/adding-dynamic-media-assets-to-pages.md).
+Vedi anche [Aggiungere Dynamic Media Assets alle pagine](/help/assets/adding-dynamic-media-assets-to-pages.md).
 
 **Per aggiungere il componente 3D Media in una pagina Web:**
 
 1. Apri Experience Manager Sites e seleziona la pagina web alla quale desideri aggiungere il componente Dynamic Media 3D Media.
-1. Seleziona l&#39;icona **[!UICONTROL Modifica]** (matita) per aprire la pagina nell&#39;editor pagina. Assicurarsi che la modalità **[!UICONTROL Modifica]** sia selezionata in alto a destra della pagina.
+1. Select l&#39;icona **[!UICONTROL Modifica]** (matita) per aprire la pagina nell&#39;editor pagina. Assicurarsi che la modalità **[!UICONTROL Modifica]** sia selezionata nella parte superiore destra della pagina.
 
    ![3d-media-component-add](/help/assets/assets-dm/3d-media-component-edit.png)
 
@@ -231,7 +231,7 @@ Consulta [Assegnare una risorsa 3D al componente 3D Media](#assigning-a-three-d-
 ### Facoltativo - Configurare il componente 3D Media {#configuring-the-three-d-component}
 
 1. Nell&#39;editor pagina di Experience Manager Sites, selezionare il componente **[!UICONTROL Visualizzatore file multimediali 3D]** precedentemente aggiunto alla pagina.
-1. Seleziona l&#39;icona **[!UICONTROL Configurazione]** (chiave inglese) per aprire la finestra di dialogo Configurazione componente.
+1. Select l&#39;icona **[!UICONTROL Configurazione]** (chiave inglese) che consente di aprire la finestra di dialogo configurazione componente.
 
    ![3d-media-component-config](/help/assets/assets-dm/3d-media-component-config.png)
 
@@ -262,7 +262,7 @@ Consulta [Aggiungere il componente 3D Media a una pagina Web](#adding-the-three-
 
 ## Pubblicare risorse 3D Dynamic Media statiche {#publishing-three-d-assets}
 
-Dynamic Media accetta vari formati di file 3D supportati come *contenuto statico* in Dynamic Media. Il contenuto statico consente di caricare e pubblicare risorse 3D, ma non è supportato il *adattamento di immagini* o variabili associato alla risorsa 3D. Il motivo è che Dynamic Media Imaging Server non riconosce i formati 3D. Di conseguenza, dopo aver pubblicato una risorsa 3D in Dynamic Media, disponi di un URL istantaneo da copiare. L’URL della risorsa 3D segue la consueta struttura URL di Dynamic Media. Tuttavia, a differenza delle risorse di immagini tradizionali in Dynamic Media, nell’URL della risorsa non è possibile modificare alcun parametro.
+Dynamic Media accetta vari formati di file 3D supportati come *contenuto statico* in Dynamic Media. Il contenuto statico consente di caricare e pubblicare risorse 3D, ma non è supportato l&#39;*imaging a variabili* o il riadattamento delle immagini associato alla risorsa 3D. Il motivo è che Dynamic Media Imaging Server non riconosce i formati 3D. Di conseguenza, dopo aver pubblicato una risorsa 3D in Dynamic Media, disponi di un URL istantaneo da copiare. L’URL della risorsa 3D segue la consueta struttura URL di Dynamic Media. Tuttavia, a differenza delle risorse di immagini tradizionali in Dynamic Media, nell’URL della risorsa non è possibile modificare alcun parametro.
 
 Vedi anche [Ottenere un URL per una risorsa statica](/help/assets/linking-urls-to-yourwebapplication.md#obtaining-a-url-for-a-static-asset).
 
@@ -270,7 +270,7 @@ Nella **[!UICONTROL Vista a schede]**, sotto il nome di una risorsa e a sinistra
 
 Se utilizzi Experience Manager come WCM, utilizza questo metodo di pubblicazione per aggiungere le risorse Dynamic Media 3D direttamente sulla pagina web.
 
-Vedi anche [Pubblicare risorse Dynamic Media](publishing-dynamicmedia-assets.md).
+Vedi anche [Pubblicare Dynamic Media Assets](publishing-dynamicmedia-assets.md).
 
 Vedi anche [Pubblica pagine](/help/sites-authoring/publishing-pages.md).
 
@@ -281,19 +281,19 @@ Vedi anche [Pubblica pagine](/help/sites-authoring/publishing-pages.md).
 
    ![3d-asset-quick-publish](/help/assets/assets-dm/3d-asset-quick-publish.png)
 
-1. Seleziona **[!UICONTROL Chiudi]** per uscire dalla finestra di dialogo e tornare alla pagina dei dettagli della risorsa.
+1. Select **[!UICONTROL Chiudi]** per uscire dalla finestra di dialogo e tornare alla pagina dei dettagli della risorsa.
 1. Dall&#39;elenco a discesa a sinistra del nome file della risorsa 3D, selezionare **[!UICONTROL Rappresentazioni]**.
 
    ![3d-asset-renditions](/help/assets/assets-dm/3d-asset-renditions.png)
 
-1. Seleziona **[!UICONTROL originale]**. Quando una risorsa 3D viene pubblicata (o &quot;attivata&quot;), il pulsante **[!UICONTROL URL]** viene visualizzato nell&#39;angolo inferiore sinistro della pagina se sono soddisfatte tutte le seguenti condizioni per le risorse 3D:
+1. Select **[!UICONTROL originale]**. Quando una risorsa 3D viene pubblicata (o &quot;attivata&quot;), il pulsante **[!UICONTROL URL]** viene visualizzato nell&#39;angolo inferiore sinistro della pagina se sono soddisfatte tutte le seguenti condizioni per le risorse 3D:
    * La risorsa 3D è un formato supportato (GLB, OBJ, STL e USDZ).
    * La risorsa 3D è stata acquisita in Dynamic Media Image Production System (IPS).
    * La risorsa 3D viene pubblicata.
 
    ![3d-asset-url](/help/assets/assets-dm/3d-asset-url.png)
 
-1. Seleziona **[!UICONTROL URL]** per visualizzare l&#39;URL di produzione diretto della risorsa 3D che puoi copiare e utilizzare nelle pagine Web.
+1. Select **[!UICONTROL URL]** ti consente di visualizzare l&#39;URL di produzione diretto della risorsa 3D, che puoi copiare e utilizzare su pagine Web.
 
 ### Metodi alternativi per la pubblicazione di risorse Dynamic Media 3D tramite il visualizzatore dimensionale {#alternate-publish-methods}
 
