@@ -2,6 +2,7 @@
 title: Configurare le impostazioni generali di Dynamic Media
 description: Scopri come gestire le impostazioni generali in Dynamic Media. Puoi impostare il nome del server di pubblicazione e il nome del server di origine qui, nonché un’opzione di sovrascrittura dell’immagine. Sono inoltre disponibili opzioni di caricamento predefinite per il mascheramento di contrasto delle immagini e opzioni di caricamento per l’elaborazione dei file PostScript, Adobe Photoshop, PDF e Adobe Illustrator.
 feature: Image Profiles
+contentOwner: Rick Brough
 role: User, Admin
 mini-toc-levels: 4
 solution: Experience Manager, Experience Manager Assets
@@ -22,7 +23,7 @@ role_v2:
     internal-label: User
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
     internal-label: Admin
-source-git-commit: 9838097ade4eecd06a48f6ab318cc4ad1771c33d
+source-git-commit: fd86c6733840de58b5a69d6aa612bb4dc9f3d0af
 workflow-type: tm+mt
 source-wordcount: '2525'
 ht-degree: 0%
@@ -62,7 +63,7 @@ Vedi anche [Facoltativo - Impostazione e configurazione di Dynamic Media - Impos
    * Scheda [Adobe Illustrator](#illustrator-tab)
 
    ![Pagina Impostazioni generali Dynamic Media](/help/assets/assets-dm/dm-general-settings.png)
-   *Pagina Impostazioni generali Dynamic Media, con la scheda **[!UICONTROL Modifica immagine]**&#x200B;selezionata.*<br><br>
+   *Pagina Impostazioni generali Dynamic Media, con la scheda **[!UICONTROL Modifica immagine]**selezionata.*<br><br>
 
 1. Al termine, vicino all&#39;angolo superiore destro della pagina, seleziona **[!UICONTROL Salva]**.
 
@@ -96,7 +97,7 @@ Al momento della creazione dell’account, Adobe Dynamic Media fornisce automati
 
   Controlla la conservazione di qualsiasi definizione di ritaglio manuale esistente.
 
-  Vedi anche `preserveCrop` in [UploadPostJob](https://experienceleague.adobe.com/docs/dynamic-media-developer-resources/image-production-api/data-types/r-upload-post-job.html?lang=it) e [ReprocessAssetsJob](https://experienceleague.adobe.com/docs/dynamic-media-developer-resources/image-production-api/data-types/r-reprocess-assets-job.html?lang=it), entrambi nella Guida di riferimento per visualizzatori Dynamic Media.
+  Vedi anche `preserveCrop` in [UploadPostJob](https://experienceleague.adobe.com/docs/dynamic-media-developer-resources/image-production-api/data-types/r-upload-post-job.html) e [ReprocessAssetsJob](https://experienceleague.adobe.com/docs/dynamic-media-developer-resources/image-production-api/data-types/r-reprocess-assets-job.html), entrambi nella Guida di riferimento per visualizzatori Dynamic Media.
 
 ## Opzioni di caricamento predefinite {#default-upload-options}
 
