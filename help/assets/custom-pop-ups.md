@@ -25,16 +25,16 @@ role_v2:
     internal-label: User
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
     internal-label: Admin
-source-git-commit: 2e690827bfa8f3d8227860de4efb802758ae0095
+source-git-commit: c8936f2320ce62838be7138e05a7fb0713e0b69e
 workflow-type: tm+mt
-source-wordcount: '1279'
+source-wordcount: '1275'
 ht-degree: 1%
 ---
 # Creare pop-up personalizzati utilizzando Quickview {#using-quickviews-to-create-custom-pop-ups}
 
-Il Quickview predefinito viene utilizzato nelle esperienze di e-commerce, mediante le quali viene visualizzato un pop-up con le informazioni di prodotto per stimolare un acquisto. Tuttavia, puoi attivare il contenuto personalizzato da visualizzare nei pop-up. A seconda del visualizzatore, questa funzionalità consente agli utenti di selezionare un punto attivo, un&#39;immagine in miniatura o una mappa immagine per visualizzare informazioni o contenuti correlati.
+Il Quickview predefinito viene utilizzato nelle esperienze di e-commerce, in cui viene visualizzato un pop-up con le informazioni di prodotto per stimolare un acquisto. Per visualizzare contenuto personalizzato nei popup, puoi attivarli. A seconda del visualizzatore, questa funzionalità consente agli utenti di selezionare un punto attivo, un&#39;immagine in miniatura o una mappa immagine per visualizzare informazioni o contenuti correlati.
 
-Quickview è supportato dai seguenti visualizzatori in Dynamic Media:
+I seguenti visualizzatori in Dynamic Media supportano Quickview:
 
 * Immagine interattiva (hotspot cliccabili)
 * Video interattivo (miniature cliccabili durante la riproduzione del video)
@@ -46,7 +46,7 @@ Sebbene le funzionalità di ciascun visualizzatore siano diverse, il processo di
 
 1. Crea una visualizzazione rapida per una risorsa caricata.
 
-   In genere, la creazione di una visualizzazione rapida avviene quando si modifica una risorsa per l’utilizzo con il visualizzatore in uso.
+   In genere, si crea una visualizzazione rapida contemporaneamente alla modifica di una risorsa per l’utilizzo con il visualizzatore in uso.
 
    <table>
     <tbody>
@@ -69,7 +69,7 @@ Sebbene le funzionalità di ciascun visualizzatore siano diverse, il processo di
     </tbody>
    </table>
 
-1. Ottieni il codice da incorporare per integrare il visualizzatore nel tuo sito web.
+1. Per integrare il visualizzatore all&#39;interno del sito web, ottieni il codice di incorporamento del visualizzatore.
 
    <table>
     <tbody>
@@ -163,7 +163,7 @@ Sebbene le funzionalità di ciascun visualizzatore siano diverse, il processo di
 
      * Aggiornare la chiamata `loadQuickView(sku,*var1*,*var2*)` se si aggiungono variabili aggiuntive.
 
-   * Crea una semplice funzione `loadQuickView` () sulla pagina, all&#39;esterno del visualizzatore.
+   * Crea una funzione `loadQuickView`() semplice sulla pagina, all&#39;esterno del visualizzatore.
 
      Ad esempio, il valore SKU viene scritto nella console del browser come segue:
 
@@ -203,7 +203,7 @@ Sebbene le funzionalità di ciascun visualizzatore siano diverse, il processo di
    </div>
    ```
 
-1. Aggiungi una funzione in modo da poter aggiornare il valore SKU nel pop-up; rendi visibile il pop-up sostituendo la semplice funzione creata nel passaggio 5. con le seguenti caratteristiche:
+1. Aggiungi una funzione in modo da poter aggiornare il valore SKU nel pop-up; rendi visibile il pop-up sostituendo la semplice funzione creata nel passaggio 5 con quanto segue:
 
    ```xml
    <script type="text/javascript">

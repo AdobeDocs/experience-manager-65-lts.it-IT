@@ -2,6 +2,7 @@
 title: Configurare Impostazione pubblicazione Dynamic Media per il server immagini
 description: Scopri come configurare Dynamic Media Publish Setup per Image Server per pubblicare le risorse. Puoi anche verificare le risorse prima di renderle pubbliche.
 feature: Image Profiles
+contentOwner: Rick Brough
 role: User, Admin
 mini-toc-levels: 4
 solution: Experience Manager, Experience Manager Assets
@@ -22,28 +23,28 @@ role_v2:
     internal-label: User
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
     internal-label: Admin
-source-git-commit: 2e690827bfa8f3d8227860de4efb802758ae0095
+source-git-commit: 8f60367d2f7650f348733cf31f25add7e39a6362
 workflow-type: tm+mt
-source-wordcount: '3748'
+source-wordcount: '3727'
 ht-degree: 0%
 ---
 # Configurare Impostazione pubblicazione Dynamic Media per il server immagini
 
-Le opzioni di configurazione di Dynamic Media Publish Setup sono disponibili solo se:
+Le opzioni di Impostazione pubblicazione Dynamic Media sono disponibili solo se:
 
 * Stai eseguendo Dynamic Media in modalità Scene7. Vedi [Abilitare Dynamic Media in modalità Scene7](/help/assets/config-dms7.md#enabling-dynamic-media-in-scene-mode).
-* Hai *esistente* **[!UICONTROL configurazione elemento multimediale dinamico]** (in **[!UICONTROL Servizi cloud]**) in Adobe Experience Manager. Consulta [Creare una configurazione Dynamic Media in Cloud Services](/help/assets/config-dms7.md#configuring-dynamic-media-cloud-services).
+* Hai *esistente* **[!UICONTROL Configurazione elemento multimediale dinamico]** in **[!UICONTROL Servizi cloud]** per Adobe Experience Manager. Consulta [Creare una configurazione Dynamic Media in Cloud Services](/help/assets/config-dms7.md#configuring-dynamic-media-cloud-services).
 * Sei un amministratore di sistema di Experience Manager con privilegi di amministratore.
 
-Gli sviluppatori e i programmatori di siti web esperti devono utilizzare Dynamic Media Publish Setup. Adobe Dynamic Media consiglia agli utenti che modificano le impostazioni di pubblicazione di avere familiarità con Adobe Dynamic Media, gli standard e le convenzioni del protocollo HTTP e la tecnologia di imaging di base.
+Gli sviluppatori di siti web e i professionisti della programmazione devono utilizzare Dynamic Media Publish Setup. Adobe Dynamic Media consiglia agli utenti che modificano le impostazioni di pubblicazione di avere familiarità con Adobe Dynamic Media, gli standard e le convenzioni del protocollo HTTP e la tecnologia di imaging di base.
 
 La pagina Impostazione pubblicazione Dynamic Media stabilisce le impostazioni predefinite che determinano il modo in cui le risorse vengono distribuite dai server Adobe Dynamic Media ai siti web o alle applicazioni. Se non viene specificata alcuna impostazione, il server Adobe Dynamic Media distribuisce una risorsa in base a un’impostazione predefinita configurata nella pagina Impostazione pubblicazione Dynamic Media.
 
-Vedi anche [Facoltativo - Impostazione e configurazione di Dynamic Media - Impostazioni modalità Scene7](/help/assets/config-dms7.md#optional-setup-and-configuration-of-dynamic-media-scene7-mode-settings) per altre attività di configurazione facoltative.
+Vedi anche [Facoltativo - Impostazione e configurazione di Dynamic Media - Impostazioni modalità Scene7](/help/assets/config-dms7.md#optional-setup-and-configuration-of-dynamic-media-scene7-mode-settings) per ulteriori attività di configurazione.
 
 >[!NOTE]
 >
->Eseguire l’aggiornamento da Dynamic Media Classic a Dynamic Media su Adobe Experience Manager? Le pagine [Impostazioni generali](/help/assets/dm-general-settings.md) e Impostazione pubblicazione in Dynamic Media sono precompilate con i valori presi dall&#39;account Dynamic Media Classic. Le eccezioni sono tutti i valori elencati nell&#39;area **[!UICONTROL Opzioni di caricamento predefinite]** della pagina Impostazioni generali. Questi valori sono già presenti in Experience Manager. Di conseguenza, qualsiasi modifica apportata in **[!UICONTROL Opzioni di caricamento predefinite]**, in una qualsiasi delle cinque schede, tramite l&#39;interfaccia utente di Experience Manager, si riflette in Dynamic Media, non in Dynamic Media Classic. Tutte le altre impostazioni e i valori della pagina [Impostazioni generali](/help/assets/dm-general-settings.md) e della pagina Impostazione pubblicazione vengono mantenuti tra Dynamic Media Classic e Dynamic Media in Experience Manager.
+>Eseguire l’aggiornamento da Dynamic Media Classic a Dynamic Media su Adobe Experience Manager? Le pagine [Impostazioni generali](/help/assets/dm-general-settings.md) e Impostazione pubblicazione in Dynamic Media sono precompilate con i valori presi dall&#39;account Dynamic Media Classic. Le eccezioni sono tutti i valori elencati nell&#39;area **[!UICONTROL Opzioni di caricamento predefinite]** della pagina Impostazioni generali. Questi valori sono già presenti in Experience Manager. Le modifiche apportate in **[!UICONTROL Opzioni di caricamento predefinite]** nelle cinque schede di Experience Manager si riflettono in Dynamic Media, non in Dynamic Media Classic. Tutte le altre impostazioni e i valori della pagina [Impostazioni generali](/help/assets/dm-general-settings.md) e della pagina Impostazione pubblicazione vengono mantenuti tra Dynamic Media Classic e Dynamic Media in Experience Manager.
 
 **Per configurare il server immagini di installazione pubblicazione Dynamic Media:**
 
@@ -77,7 +78,7 @@ Vedi anche [Facoltativo - Impostazione e configurazione di Dynamic Media - Impos
 
 Se *Test Image Server* è impostato come contesto di pubblicazione, è possibile impostare la seguente impostazione di sicurezza:
 
-**[!UICONTROL Indirizzo client]** - Consente di specificare uno o più indirizzi IP o intervalli di indirizzi IP. Se specificato, le richieste a questo catalogo immagini generate da un client non presente nell&#39;elenco degli indirizzi IP vengono rifiutate. Questa regola si applica sia alla consegna di immagini che a quelle di cui è stato eseguito il rendering.
+**[!UICONTROL Indirizzo client]** - Consente di specificare uno o più indirizzi IP o intervalli di indirizzi IP. Se specificato, le richieste a questo catalogo immagini provenienti da un client che si trova in un indirizzo IP non elencato vengono rifiutate. Questa regola si applica sia alla consegna di immagini che a quelle di cui è stato eseguito il rendering.
 
 ![Scheda Sicurezza &#x200B;](/help/assets/assets-dm/dm-ipallowlist.png)<br>*Scheda Sicurezza che mostra il campo &quot;Consenti&quot; dell&#39;IP.*
 
@@ -157,7 +158,7 @@ Vedi anche il parametro [IccRenderIntent](https://experienceleague.adobe.com/it/
 
 ## Testare le risorse prima di renderle pubbliche {#test-assets-before-making-public}
 
-Il testing sicuro consente di definire un ambiente di test sicuro e di creare una soluzione business-to-business affidabile, basata su un set configurabile di intervalli e indirizzi IP. Questa funzionalità consente di abbinare le implementazioni di Adobe Dynamic Media all’architettura del sistema di gestione dei contenuti e del sistema aziendale.
+Il test sicuro consente di definire un ambiente di test sicuro e di creare una soluzione business-to-business stabile basata su un set configurabile di indirizzi IP e intervalli. Questa funzionalità consente di abbinare le implementazioni di Adobe Dynamic Media all’architettura del sistema di gestione dei contenuti e del sistema aziendale.
 
 Con Test protetti, puoi visualizzare in anteprima la versione di staging del sito web con contenuto non pubblicato.
 
@@ -165,7 +166,7 @@ Se lo desideri, crea un ambiente di staging anziché rendere le risorse disponib
 
 * Visualizza l&#39;anteprima dei siti Web prima del lancio pubblico (sito Web di staging).
 * Distribuisci le risorse che richiedono un accesso limitato, ad esempio gli eCatalog che mostrano i prezzi in un’applicazione web B2B.
-* Utilizza le risorse dietro un firewall come parte di un sistema di gestione delle informazioni sui prodotti, di un&#39;applicazione di assistenza clienti, di un sito di formazione e così via.
+* Utilizza le risorse dietro un firewall come parte di un sistema di gestione delle informazioni sui prodotti, di un&#39;applicazione di assistenza clienti, di un sito di formazione o di sistemi simili.
 
 >[!NOTE]
 >
@@ -173,9 +174,9 @@ Se lo desideri, crea un ambiente di staging anziché rendere le risorse disponib
 
 ### Come funziona il test protetto {#how-test-assets-works}
 
-La maggior parte delle aziende gestisce Internet con un firewall. L’accesso a Internet è possibile attraverso determinate vie e, in genere, attraverso un numero limitato di indirizzi IP pubblici.
+La maggior parte delle aziende protegge le proprie reti Internet con un firewall. L’accesso a Internet è possibile attraverso determinate vie e, in genere, attraverso un numero limitato di indirizzi IP pubblici.
 
-Dalla rete aziendale è possibile individuare l&#39;indirizzo IP pubblico utilizzando siti Web come [https://www.whatismyip.com](https://www.whatismyip.com/) o richiedere queste informazioni all&#39;organizzazione IT aziendale.
+Dalla rete aziendale è possibile determinare l&#39;indirizzo IP pubblico utilizzando siti Web come [https://www.whatismyip.com](https://www.whatismyip.com/) o richiedere queste informazioni all&#39;organizzazione IT aziendale.
 
 Con Secure Testing, Adobe Dynamic Media stabilisce un server immagini dedicato per gli ambienti di staging o le applicazioni interne. Qualsiasi richiesta inviata a questo server controlla l’indirizzo IP di origine. Se la richiesta in ingresso non si trova nell’elenco approvato di indirizzi IP, viene restituita una risposta di errore. L’amministratore della società Adobe Dynamic Media configura l’elenco approvato di indirizzi IP per l’ambiente di test sicuro della propria società.
 
@@ -192,7 +193,7 @@ I servizi di test sicuro supportano attualmente i seguenti tipi di risorse e fun
 * Immagini.
 * Vignette (richieste del server di rendering).
 * I clienti devono richiedere esplicitamente il supporto del server di rendering, che è disponibile.
-* Set, inclusi set di immagini, eCatalog, set di rendering e set di file multimediali.
+* Set, inclusi set di immagini, eCatalog, rendering e file multimediali.
 * Visualizzatori rich media Adobe Dynamic Media standard.
 * Pagine JSP Adobe Dynamic Media OnDemand.
 * Contenuto statico, ad esempio file PDF e video distribuiti progressivamente.
@@ -208,7 +209,7 @@ I seguenti tipi di risorse e funzionalità non sono attualmente supportati:
 
   >[!IMPORTANT]
   >
-  >A partire dal 1° maggio 2023, le risorse UGC in Dynamic Media sono disponibili per l’uso fino a 60 giorni dalla data di caricamento. Dopo 60 giorni, le risorse vengono rimosse.
+  >A partire dal 1° maggio 2023, l’Assets UGC in Dynamic Media rimane disponibile per l’uso 60 giorni dalla data di caricamento. Dopo 60 giorni, le risorse vengono rimosse.
 
   >[!NOTE]
   >
@@ -223,7 +224,7 @@ Per garantire che il servizio di test protetto funzioni come previsto, eseguire 
 1. Contatta l’Assistenza clienti di Adobe e richiedi l’abilitazione di Secure Testing sul tuo account.
 1. In Adobe Experience Manager, seleziona **[!UICONTROL Strumenti]** > **[!UICONTROL Assets]** > **[!UICONTROL Impostazione pubblicazione Dynamic Media]**.
 1. Nell&#39;elenco a discesa **[!UICONTROL Contesto di pubblicazione]** della pagina Image Server selezionare **[!UICONTROL Test Image Server]**.
-1. Selezionare la scheda **[!UICONTROL Protezione]**.
+1. Select la scheda **[!UICONTROL Protezione]**.
 1. Per il filtro **[!UICONTROL Indirizzo client]**, selezionare **[!UICONTROL Aggiungi]**.
 1. Nel campo **[!UICONTROL Indirizzo IP]** digitare un indirizzo IP.
 1. Nel campo **[!UICONTROL Maschera]** digitare una maschera di rete.
@@ -237,7 +238,7 @@ Per garantire che il servizio di test protetto funzioni come previsto, eseguire 
    * Per aggiungere altri indirizzi IP, ripeti i tre passaggi precedenti.
    * Procedi al passaggio successivo.
 
-1. Nell&#39;angolo superiore destro della pagina Server immagini, selezionare **[!UICONTROL Salva]**.
+1. Nell&#39;angolo superiore destro della pagina Image Server, selezionare **[!UICONTROL Salva]**.
 1. Carica le immagini desiderate sul tuo account Adobe Dynamic Media.
 
 <!--    See [Upload files](uploading-files.md#uploading_files). -->
@@ -246,7 +247,7 @@ Per garantire che il servizio di test protetto funzioni come previsto, eseguire 
 
 <!--    See [Publish files](publishing-files.md#publishing_files). -->
 
-1. Determinare il nome del servizio di test protetto scegliendo **[!UICONTROL Strumenti]** > **[!UICONTROL Assets]** > **[!UICONTROL Impostazione generale di Dynamic Media]**.
+1. Determinare il nome del servizio di test protetto scegliendo **[!UICONTROL Strumenti]** > **[!UICONTROL Assets]** > **[!UICONTROL Impostazioni generali di Dynamic Media]**.
 1. Nella pagina **[!UICONTROL Server]**, trovare il nome del server a destra di **[!UICONTROL Nome server pubblicato]**.
 
 Se manca il nome del server o se l’URL del server non funziona, contatta l’Assistenza Adobe.
@@ -264,7 +265,7 @@ Eseguire i test seguenti:
 
 1. Verifica se le risorse sono visibili dalla rete aziendale.
 
-   All’interno della rete aziendale identificata dall’intervallo di indirizzi IP definito in precedenza, nella versione di staging del sito web vengono visualizzate tutte le immagini, contrassegnate per la pubblicazione o meno. Di conseguenza, è possibile eseguire il test senza rendere accidentalmente disponibili le immagini prima dell’approvazione in anteprima o del lancio del prodotto.
+   All’interno della rete aziendale identificata dall’intervallo di indirizzi IP definito in precedenza, nella versione di staging del sito web vengono visualizzate tutte le immagini, contrassegnate per la pubblicazione o meno. Pertanto, puoi eseguire il test senza rendere accidentalmente disponibili le immagini prima dell’approvazione in anteprima o del lancio del prodotto.
 
    Verifica che la versione pubblica del sito mostri le risorse pubblicate come in precedenza avveniva con Adobe Dynamic Media.
 

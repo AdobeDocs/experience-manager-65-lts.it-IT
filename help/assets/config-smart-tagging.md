@@ -21,14 +21,14 @@ subfeature_v2:
 role_v2:
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
     internal-label: Admin
-source-git-commit: 2e690827bfa8f3d8227860de4efb802758ae0095
+source-git-commit: a3bdd3b19b52aa53927e40d5211de434f3cb970b
 workflow-type: tm+mt
-source-wordcount: '1992'
-ht-degree: 21%
+source-wordcount: '1978'
+ht-degree: 19%
 ---
 # Prepara [!DNL Assets] per assegnazione tag avanzati {#configure-asset-tagging-using-the-smart-content-service}
 
-Prima di iniziare a assegnare tag alle risorse utilizzando Smart Content Services, è necessario integrare [!DNL Experience Manager Assets] con Adobe Developer Console per utilizzare Smart Service di [!DNL Adobe AI]. Una volta configurato, il servizio viene addestrato utilizzando alcune immagini e un tag.
+Prima di iniziare a assegnare tag alle risorse tramite Smart Content Services, è necessario integrare [!DNL Experience Manager Assets] con Adobe Developer Console per utilizzare il servizio intelligente di [!DNL Adobe AI]. Una volta configurato, il servizio viene addestrato utilizzando alcune immagini e un tag.
 Prima di utilizzare il Servizio di contenuti avanzati, verifica quanto segue:
 
 * [Integrare con Adobe Developer Console](#integrate-adobe-io).
@@ -37,7 +37,7 @@ Prima di utilizzare il Servizio di contenuti avanzati, verifica quanto segue:
 
 >[!IMPORTANT]
 >
->Consulta [preparare Assets per l&#39;assegnazione tag avanzati](https://experienceleague.adobe.com/it/docs/experience-manager-65/content/assets/administer/config-smart-tagging) per la configurazione di tag avanzati in AEM 6.5.
+>Per la configurazione dei tag avanzati in AEM 6.5, consulta [preparare Assets per l&#39;assegnazione di tag avanzati](https://experienceleague.adobe.com/it/docs/experience-manager-65/content/assets/administer/config-smart-tagging).
 
 **Nuovi utenti**
 
@@ -65,13 +65,13 @@ Per configurare il Servizio di contenuti avanzati, segui questi passaggi di live
 
 Per utilizzare le API del Servizio di contenuti avanzati, creare un&#39;integrazione in Adobe Developer Console per ottenere [!UICONTROL la chiave API] (generata nel campo [!UICONTROL ID CLIENT] dell&#39;integrazione di Adobe Developer Console), [!UICONTROL ID ORGANIZZAZIONE] e [!UICONTROL SEGRETO CLIENT] per [!UICONTROL le impostazioni del Servizio di tag avanzati di Assets] della configurazione cloud in [!DNL Experience Manager].
 
-1. Accedi a [https://developer.adobe.com](https://developer.adobe.com/) in un browser. Selezionare l&#39;account appropriato e verificare che il ruolo organizzazione associato sia **amministratore** di sistema.
+1. Accedi a [https://developer.adobe.com](https://developer.adobe.com/) in un browser. Select l&#39;account appropriato e verificare che il ruolo dell&#39;organizzazione associata sia **amministratore**.
 
 1. Crea un progetto con il nome desiderato. Fai clic su **[!UICONTROL Aggiungi API]**.
 
 1. Nella pagina **[!UICONTROL Aggiungi un’API]**, seleziona **[!UICONTROL Experience Cloud]** e **[!UICONTROL Contenuti avanzati]**. Fai clic su **[!UICONTROL Avanti]**.
 
-1. Selezionare **[!UICONTROL OAuth Server-to-Server]**. Fai clic su **[!UICONTROL Avanti]**.
+1. Server-to-Server OAuth **[!UICONTROL Select]**. Fai clic su **[!UICONTROL Avanti]**.
 Per informazioni dettagliate su come eseguire questa configurazione, consulta la documentazione di Developer Console, a seconda dei requisiti:
 
    * Panoramica:
@@ -84,9 +84,9 @@ Per informazioni dettagliate su come eseguire questa configurazione, consulta la
      * [Migrazione dalle credenziali dell’account di servizio (JWT) alle credenziali server-to-server OAuth](https://developer.adobe.com/developer-console/docs/guides/authentication/ServerToServerAuthentication/migration)
 
 
-1. Nella pagina **[!UICONTROL Seleziona profili di prodotto]**, seleziona **[!UICONTROL Servizi di contenuti avanzati]**. Fai clic su **[!UICONTROL Salva API configurata]**.
+1. Nella pagina **[!UICONTROL Profili di prodotto Select]**, selezionare **[!UICONTROL Servizi di contenuti avanzati]**. Fai clic su **[!UICONTROL Salva API configurata]**.
 
-   In una pagina vengono visualizzate ulteriori informazioni sulla configurazione. Tieni aperta questa pagina per copiare e aggiungere questi valori nelle [!UICONTROL Impostazioni del servizio di assegnazione tag avanzati di Assets] della configurazione cloud in [!DNL Experience Manager] per configurare gli smart tag.
+   In una pagina vengono visualizzate ulteriori informazioni sulla configurazione. Tieni aperta questa pagina per copiare e aggiungere questi valori alla configurazione cloud [!UICONTROL Impostazioni servizio di tag avanzati Assets] in [!DNL Experience Manager] per configurare gli smart tag.
 
    ![Credenziali OAuth in Developer Console](assets/ims-configuration-developer-console.png)
 
@@ -112,7 +112,7 @@ Devi creare la configurazione dell’account tecnico IMS seguendo questi passagg
    | Ambito | Da fornire tramite [console Adobe Developer](https://developer.adobe.com/console/). |
    | ID organizzazione | Da fornire tramite [console Adobe Developer](https://developer.adobe.com/console/). |
 
-1. Selezionare la configurazione creata e fare clic su **[!UICONTROL Verifica stato]**.
+1. Select la configurazione creata e fare clic su **[!UICONTROL Verifica stato]**.
 
 1. Confermare la finestra di dialogo Verifica stato e fare clic su Chiudi una volta che la configurazione è nello stato integro.
 
@@ -173,7 +173,7 @@ I risultati della convalida vengono visualizzati nella stessa finestra di dialog
 
    ![Aggiungere il passaggio Assegna tag avanzati a risorse dopo il passaggio Elabora miniature nel flusso di lavoro Aggiorna risorsa DAM](assets/smart-tag-in-dam-update-asset-workflow.png)
 
-1. Apri le proprietà del passaggio per modificare i dettagli. In **[!UICONTROL Impostazioni avanzate]**, accertati che sia selezionata l’opzione **[!UICONTROL Avanzamento gestore]**.
+1. Per modificare i dettagli, apri le proprietà del passaggio. In **[!UICONTROL Impostazioni avanzate]**, accertati che sia selezionata l’opzione **[!UICONTROL Avanzamento gestore]**.
 
    ![Configurare il flusso di lavoro Aggiorna risorsa DAM e aggiungere il passaggio smart tag](assets/smart-tag-step-properties-workflow1.png)
 
@@ -191,7 +191,7 @@ I risultati della convalida vengono visualizzati nella stessa finestra di dialog
 
 Affinché il Servizio di contenuti avanzati riconosca la tassonomia aziendale, eseguilo su una serie di risorse che includono già tag rilevanti per la tua azienda. Per assegnare tag efficaci alle immagini del tuo marchio, il Servizio di contenuti avanzati richiede che le immagini di formazione siano conformi a determinate linee guida. Dopo l’addestramento, il servizio può applicare la stessa tassonomia a un set di risorse simile.
 
-Puoi addestrare il servizio più volte per migliorarne la capacità di applicare tag rilevanti. Dopo ogni ciclo di formazione, esegui un flusso di lavoro sui tag e verifica che alle risorse siano assegnati i tag appropriati.
+Per migliorarne la capacità di applicare tag rilevanti, puoi addestrare il servizio più volte. Dopo ogni ciclo di formazione, esegui un flusso di lavoro sui tag e verifica che alle risorse siano assegnati i tag appropriati.
 
 Puoi addestrare il Servizio di contenuti avanzati periodicamente o in base ai requisiti.
 
@@ -201,17 +201,17 @@ Puoi addestrare il Servizio di contenuti avanzati periodicamente o in base ai re
 
 ### Linee guida per la formazione {#guidelines-for-training}
 
-Per ottenere risultati ottimali, le immagini del set di apprendimento sono conformi alle seguenti linee guida:
+Per ottenere risultati ottimali, le immagini del set di apprendimento devono essere conformi alle seguenti linee guida:
 
 **Quantity and size (Quantità e dimensioni)**: almeno 30 immagini per tag. Almeno 500 pixel sul lato più lungo.
 
 **Coerenza**: le immagini utilizzate per un tag specifico sono visivamente simili.
 
-Ad esempio, non è consigliabile assegnare a tutte queste immagini il tag `my-party` (per la formazione) perché non sono visivamente simili.
+Ad esempio, si sconsiglia di assegnare a tutte queste immagini il tag `my-gathering` (per la formazione) perché non sono visivamente coerenti.
 
 ![Immagini illustrative che illustrano le linee guida per la formazione](/help/assets/assets/do-not-localize/coherence.png)
 
-**Copertura**: utilizza una varietà sufficiente di immagini nel corso di formazione. L’idea è quella di fornire alcuni esempi, ma ragionevolmente diversi, in modo che Experience Manager impari a concentrarsi sulle cose giuste. Se applichi lo stesso tag a immagini visivamente diverse, includi almeno cinque esempi per ogni tipo.
+**Copertura**: utilizza una varietà sufficiente nelle immagini di formazione. L’obiettivo è quello di fornire alcuni esempi, ma ragionevolmente diversi, in modo che Experience Manager possa imparare a identificare le funzioni rilevanti. Se applichi lo stesso tag a immagini visivamente diverse, includi almeno cinque esempi per ogni tipo.
 
 Ad esempio, per il tag *model-down-pose*, includi più immagini di formazione simili all&#39;immagine evidenziata di seguito affinché il servizio identifichi più accuratamente immagini simili durante l&#39;assegnazione dei tag.
 
@@ -229,7 +229,7 @@ Ad esempio, per il tag *casual-shoe*, la seconda immagine non è un buon candida
 
 >[!NOTE]
 >
->La capacità del Servizio di contenuti avanzati di addestrarsi sui tag e di applicarli ad altre immagini dipende dalla qualità delle immagini utilizzate per la formazione. Per ottenere i migliori risultati, Adobe consiglia di utilizzare immagini visivamente simili per addestrare il servizio per ogni tag.
+>La capacità del Servizio di contenuti avanzati di addestrarsi sui tag e di applicarli ad altre immagini dipende dalla qualità delle immagini di formazione. Per ottenere i migliori risultati, Adobe consiglia di utilizzare immagini visivamente simili per addestrare il servizio per ogni tag.
 
 ### Formazione periodica {#periodic-training}
 
@@ -237,7 +237,7 @@ Puoi abilitare il Servizio di contenuti avanzati per la formazione periodica sul
 
 ![enable_smart_tags](assets/enable_smart_tags.png)
 
-Una volta selezionata questa opzione per una cartella, [!DNL Experience Manager] esegue automaticamente un flusso di lavoro di formazione per addestrare il Servizio di contenuti avanzati sulle risorse della cartella e sui relativi tag. Per impostazione predefinita, il flusso di lavoro di formazione viene eseguito settimanalmente alle 00:30 del sabato.
+Per addestrare il Servizio di contenuti avanzati sulle risorse della cartella e sui relativi tag, [!DNL Experience Manager] esegue automaticamente un flusso di lavoro di formazione una volta selezionata questa opzione per una cartella. Per impostazione predefinita, il flusso di lavoro di formazione viene eseguito settimanalmente alle 00:30 del sabato.
 
 ### Formazione on-demand {#on-demand-training}
 
@@ -258,14 +258,16 @@ Puoi addestrare il Servizio di contenuti avanzati quando necessario dalla consol
 
 Per verificare se il Servizio di contenuti avanzati è stato addestrato sui tag nel set di formazione di risorse, controlla il rapporto sul flusso di lavoro di formazione dalla console Rapporti.
 
+**Per visualizzare i report di formazione:**
+
 1. Nell&#39;interfaccia [!DNL Experience Manager], vai a **[!UICONTROL Strumenti]** > **[!UICONTROL Assets]** > **[!UICONTROL Rapporti]**.
 1. Nella pagina **[!UICONTROL Rapporti risorse]**, fai clic su **[!UICONTROL Crea]**.
-1. Seleziona il report **[!UICONTROL Apprendimento dei tag avanzati]** e fai clic su **[!UICONTROL Avanti]** nella barra degli strumenti.
+1. Select il report **[!UICONTROL Apprendimento dei tag avanzati]**, quindi fare clic su **[!UICONTROL Avanti]** nella barra degli strumenti.
 1. Specifica un titolo e una descrizione per il rapporto. In **[!UICONTROL Pianifica rapporto]**, lascia selezionata l’opzione **[!UICONTROL Now (Ora)]**. Se vuoi pianificare il rapporto per un momento successivo, seleziona **[!UICONTROL Later (Più tardi)]** e specifica una data e un’ora. Quindi fare clic su **[!UICONTROL Crea]** nella barra degli strumenti.
 1. Nella pagina **[!UICONTROL Rapporti su risorse]**, seleziona il rapporto generato. Per visualizzare il report, fare clic su **[!UICONTROL Visualizza]** nella barra degli strumenti.
 1. Esamina i dettagli del rapporto.
 
-   Il rapporto mostra lo stato di formazione per i tag che hai appreso. La presenza del colore verde nella colonna **[!UICONTROL Training Status (Stato formazione)]** indica che per il tag è stato eseguito il training del servizio di contenuti avanzati. Se invece del verde è presente il colore giallo, il training del servizio di contenuti avanzati non è stato completato per un tag specifico. In questo caso, aggiungi altre immagini che contengono il tag in questione ed esegui il flusso di lavoro di formazione per completare il training del servizio per quel tag.
+   Il rapporto mostra lo stato di formazione per i tag che hai appreso. La presenza del colore verde nella colonna **[!UICONTROL Training Status (Stato formazione)]** indica che per il tag è stato eseguito il training del servizio di contenuti avanzati. Il giallo indica che il servizio non è stato addestrato per un tag specifico. Aggiungi altre immagini con il tag ed esegui il flusso di lavoro di formazione per addestrare il servizio sul tag.
 
    Se non trovi i tuoi tag in questo rapporto, esegui nuovamente il flusso di lavoro di formazione per questi tag.
 
@@ -277,7 +279,7 @@ Per verificare se il Servizio di contenuti avanzati è stato addestrato sui tag 
 
   * Incapacità di riconoscere le sottili differenze nelle immagini. Ad esempio, magliette e magliette normali.
   * Impossibilità di identificare i tag in base a modelli/parti minuscole di un’immagine. Ad esempio, i logo sulle magliette.
-  * L&#39;assegnazione tag è supportata nelle impostazioni internazionali in cui è supportato [!DNL Experience Manager].
+  * I tag sono supportati nelle impostazioni internazionali supportate da [!DNL Experience Manager].
 
 * Per cercare le risorse con tag avanzati (regolari o migliorati), utilizza l&#39;Omnisearch [!DNL Assets] (ricerca full-text). Non esiste un predicato di ricerca separato per i tag avanzati.
 
@@ -285,4 +287,4 @@ Per verificare se il Servizio di contenuti avanzati è stato addestrato sui tag 
 >
 >* [Panoramica e formazione dei tag avanzati](enhanced-smart-tags.md)
 >* [Risoluzione dei problemi relativi agli smart tag per le credenziali OAuth](config-oauth.md)
->* [Esercitazione video sugli smart tag](https://experienceleague.adobe.com/docs/experience-manager-learn/assets/metadata/image-smart-tags.html?lang=it)
+>* [Esercitazione video sugli smart tag](https://experienceleague.adobe.com/docs/experience-manager-learn/assets/metadata/image-smart-tags.html)

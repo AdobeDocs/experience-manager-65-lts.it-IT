@@ -2,6 +2,7 @@
 title: Configurare le impostazioni generali di Dynamic Media
 description: Scopri come gestire le impostazioni generali in Dynamic Media. Puoi impostare il nome del server di pubblicazione e il nome del server di origine qui, nonché un’opzione di sovrascrittura dell’immagine. Sono inoltre disponibili opzioni di caricamento predefinite per il mascheramento di contrasto delle immagini e opzioni di caricamento per l’elaborazione dei file PostScript, Adobe Photoshop, PDF e Adobe Illustrator.
 feature: Image Profiles
+contentOwner: Rick Brough
 role: User, Admin
 mini-toc-levels: 4
 solution: Experience Manager, Experience Manager Assets
@@ -22,9 +23,9 @@ role_v2:
     internal-label: User
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
     internal-label: Admin
-source-git-commit: 2e690827bfa8f3d8227860de4efb802758ae0095
+source-git-commit: fd86c6733840de58b5a69d6aa612bb4dc9f3d0af
 workflow-type: tm+mt
-source-wordcount: '2530'
+source-wordcount: '2525'
 ht-degree: 0%
 ---
 # Configurare le impostazioni generali di Dynamic Media
@@ -35,31 +36,31 @@ La configurazione delle **[!UICONTROL impostazioni generali di Dynamic Media]** 
 * Hai *esistente* **[!UICONTROL configurazione elemento multimediale dinamico]** (in **[!UICONTROL Servizi cloud]**). Consulta [Creare una configurazione Dynamic Media in Cloud Services](/help/assets/config-dms7.md#configuring-dynamic-media-cloud-services).
 * Sei un amministratore di sistema di Experience Manager con privilegi di amministratore.
 
-Le impostazioni generali di Dynamic Media sono destinate all’utilizzo da parte di sviluppatori di siti web e programmatori esperti. Adobe Dynamic Media consiglia agli utenti che modificano queste impostazioni di pubblicazione di avere familiarità con Dynamic Media su Adobe Experience Manager e con la tecnologia di imaging di base.
+Le impostazioni generali di Dynamic Media sono destinate all’utilizzo da parte di sviluppatori di siti web e team di programmazione esperti. Adobe Dynamic Media consiglia agli utenti che modificano queste impostazioni di pubblicazione di avere familiarità con Dynamic Media su Adobe Experience Manager e con la tecnologia di imaging di base.
 
 Al momento della creazione dell’account, Adobe Dynamic Media fornisce automaticamente i server assegnati alla tua azienda. Questi server vengono utilizzati per creare stringhe URL per il sito Web e le applicazioni. Queste chiamate URL sono specifiche per il tuo account.
 
-La pagina Impostazione pubblicazione Dynamic Media stabilisce le impostazioni predefinite che determinano il modo in cui le risorse vengono distribuite dai server Adobe Dynamic Media ai siti web o alle applicazioni. Se non viene specificata alcuna impostazione, il server Adobe Dynamic Media distribuisce una risorsa in base a un’impostazione predefinita configurata nella pagina Impostazione pubblicazione Dynamic Media.
+La pagina Impostazione pubblicazione Dynamic Media stabilisce le impostazioni predefinite che determinano il modo in cui le risorse vengono distribuite dai server Adobe Dynamic Media ai siti web o alle applicazioni. Se non viene specificata alcuna impostazione, il server Adobe Dynamic Media distribuisce una risorsa in base all’impostazione predefinita configurata nella pagina Impostazione pubblicazione Dynamic Media.
 
 Vedi anche [Facoltativo - Impostazione e configurazione di Dynamic Media - Impostazioni modalità Scene7](/help/assets/config-dms7.md#optional-setup-and-configuration-of-dynamic-media-scene7-mode-settings) per altre attività di configurazione facoltative.
 
 >[!NOTE]
 >
->Eseguire l’aggiornamento da Dynamic Media Classic a Dynamic Media su Adobe Experience Manager? La pagina Impostazioni generali e la pagina [Impostazione pubblicazione](/help/assets/dm-publish-settings.md) in Dynamic Media sono precompilate con i valori presi dal tuo account Dynamic Media Classic. Le eccezioni sono tutti i valori elencati nell&#39;area **[!UICONTROL Opzioni di caricamento predefinite]** della pagina Impostazioni generali. Questi valori sono già presenti in Experience Manager. Di conseguenza, qualsiasi modifica apportata in **[!UICONTROL Opzioni di caricamento predefinite]**, in una qualsiasi delle cinque schede, tramite l&#39;interfaccia utente di Experience Manager, si riflette in Dynamic Media, non in Dynamic Media Classic. Tutte le altre impostazioni e i valori nella pagina Impostazioni generali e nella pagina [Impostazione pubblicazione](/help/assets/dm-publish-settings.md) sono mantenuti tra Dynamic Media Classic e Dynamic Media in Experience Manager.
+>Eseguire l’aggiornamento da Dynamic Media Classic a Dynamic Media su Adobe Experience Manager? La pagina Impostazioni generali e la pagina [Impostazione pubblicazione](/help/assets/dm-publish-settings.md) in Dynamic Media sono precompilate con i valori presi dal tuo account Dynamic Media Classic. Le eccezioni sono tutti i valori elencati nell&#39;area **[!UICONTROL Opzioni di caricamento predefinite]** della pagina Impostazioni generali. Questi valori sono già presenti in Experience Manager. Di conseguenza, tutte le modifiche apportate in **[!UICONTROL Opzioni di caricamento predefinite]** nelle cinque schede dell&#39;interfaccia utente di Experience Manager vengono riportate in Dynamic Media, anziché in Dynamic Media Classic. Tutte le altre impostazioni e i valori nella pagina Impostazioni generali e nella pagina [Impostazione pubblicazione](/help/assets/dm-publish-settings.md) sono mantenuti tra Dynamic Media Classic e Dynamic Media in Experience Manager.
 
 **Per configurare le impostazioni generali di Dynamic Media:**
 
 1. In modalità Autore Experience Manager, seleziona il logo Experience Manager per accedere alla console di navigazione globale.
 1. Nella barra a sinistra, seleziona l&#39;icona Strumenti, quindi vai a **[!UICONTROL Assets]** > **[!UICONTROL Impostazioni generali di Dynamic Media]**.
-1. Nella pagina Server, imposta **[!UICONTROL Nome server pubblicato]** e **[!UICONTROL Nome server di origine]**, quindi utilizza le cinque schede per configurare le opzioni di caricamento predefinite per la modifica delle immagini e per i file Postscript, Photoshop, PDF e Illustrator.
+1. Nella pagina Server, imposta **[!UICONTROL Nome server pubblicato]** e **[!UICONTROL Nome server di origine]**, quindi utilizza le cinque schede per configurare le opzioni di caricamento predefinite per la modifica delle immagini e per i file Postscript, Adobe Photoshop, PDF e Adobe Illustrator.
 
    * [Server](#server-general-setting)
    * [Carica nell’applicazione](#upload-to-application)
    * Scheda [Modifica immagine](#image-editing-tab)
    * Scheda [PostScript](#postscript-tab)
-   * Scheda [Photoshop](#photoshop-tab)
+   * Scheda [Adobe Photoshop](#photoshop-tab)
    * Scheda [PDF](#pdf-tab)
-   * Scheda [Illustrator](#illustrator-tab)
+   * Scheda [Adobe Illustrator](#illustrator-tab)
 
    ![Pagina Impostazioni generali Dynamic Media](/help/assets/assets-dm/dm-general-settings.png)
    *Pagina Impostazioni generali Dynamic Media, con la scheda **[!UICONTROL Modifica immagine]**&#x200B;selezionata.*<br><br>
@@ -79,7 +80,7 @@ Al momento della creazione dell’account, Adobe Dynamic Media fornisce automati
 
 * **[!UICONTROL Sovrascrivi immagini]**
 
-  Adobe Dynamic Media non consente che due file abbiano lo stesso nome. L’ID Adobe Dynamic Media di ogni elemento (il nome dell’immagine meno l’estensione del nome file) deve essere univoco. A causa di questa regola, **[!UICONTROL Il caricamento nell&#39;applicazione]** ha una sovrascrittura. L&#39;effetto esatto di questa opzione dipende dall&#39;opzione Sovrascrivi immagini selezionata. Queste opzioni specificano come vengono caricate le immagini sostitutive: se sostituiscono le immagini originali o se diventano immagini duplicate. Le immagini duplicate vengono rinominate con `-1`. Ad esempio, `chair.tif` è rinominato `chair-1.tif`. Queste opzioni hanno effetto sulle immagini caricate in una cartella diversa dall’originale o sulle immagini con un’estensione di nome file diversa dall’originale, come JPG, TIF o PNG.
+  Adobe Dynamic Media non consente che due file abbiano lo stesso nome. L’ID Adobe Dynamic Media di ogni elemento (il nome dell’immagine meno l’estensione del nome file) deve essere univoco. A causa di questa regola, **[!UICONTROL Carica nell&#39;applicazione]** include un&#39;opzione di sovrascrittura. L&#39;effetto esatto di questa opzione dipende dall&#39;opzione Sovrascrivi immagini selezionata. Queste opzioni specificano come vengono caricate le immagini sostitutive: se sostituiscono le immagini originali o se diventano immagini duplicate. Le immagini duplicate vengono rinominate con `-1`. Ad esempio, `chair.tif` è rinominato `chair-1.tif`. Queste opzioni hanno effetto sulle immagini caricate in una cartella diversa dall’originale o sulle immagini con un’estensione di nome file diversa dall’originale, come JPG, TIF o PNG.
 
   >[!NOTE]
   >
@@ -104,14 +105,14 @@ Al momento della creazione dell’account, Adobe Dynamic Media fornisce automati
 
 Questo filtro consente di regolare con precisione un effetto filtro di nitidezza sull’immagine ricampionata verso il basso finale. Consente di controllare l&#39;intensità dell&#39;effetto, il raggio dell&#39;effetto (misurato in pixel) e una soglia di contrasto che viene ignorata.
 
-L&#39;effetto Maschera di contrasto utilizza le stesse opzioni del filtro Maschera di contrasto di Photoshop. Contrariamente a quanto suggerisce il nome, Maschera definizione dettagli è un filtro di nitidezza.
+L&#39;effetto Maschera di contrasto utilizza le stesse opzioni del filtro Maschera di contrasto di Adobe Photoshop. Maschera di contrasto è un filtro di nitidezza.
 
 | Opzioni Maschera definizione dettagli | Descrizione |
 | --- | --- |
 | **[!UICONTROL Importo]** | Obbligatorio.<br>Controlla la quantità di contrasto applicata ai pixel del bordo.<br>Consideralo come l&#39;intensità dell&#39;effetto. La differenza principale tra i valori di quantità di Maschera di contrasto in Adobe Dynamic Media e i valori di quantità in Adobe Photoshop è che Photoshop ha un intervallo tra l’1% e il 500%. In Adobe Dynamic Media, invece, l&#39;intervallo di valori è compreso tra `0.0` e `5.0`. In Adobe Dynamic Media, il valore 5.0 è l’equivalente approssimativo del 500% in Photoshop; il valore 0.9 è l’equivalente del 90% e così via. |
 | **[!UICONTROL Raggio]** | Elemento obbligatorio.<br>Controlla il raggio dell&#39;effetto.<br>L&#39;intervallo di valori è compreso tra `0` e `250`. L&#39;effetto viene eseguito su tutti i pixel di un&#39;immagine e si irradia da tutti i pixel in tutte le direzioni. Il raggio è misurato in pixel. Ad esempio, per ottenere un effetto di nitidezza simile per un&#39;immagine da 2000 x 2000 pixel e per un&#39;immagine da 500 x 500 pixel, è necessario impostare un raggio di due pixel sull&#39;immagine da 2000 x 2000 pixel. Quindi impostate un valore di raggio di un pixel sull&#39;immagine da 500 x 500 pixel. Un valore più grande viene utilizzato per un&#39;immagine con più pixel. |
-| **[!UICONTROL Soglia]** | Obbligatorio.<br>Soglia è un intervallo di contrasto che viene ignorato quando si applica il filtro Maschera di contrasto. Questo effetto è importante in modo che non venga introdotto alcun &quot;disturbo&quot; in un&#39;immagine quando si utilizza questo filtro. L&#39;intervallo di valori è compreso tra `0` e `255`, ovvero il numero di passaggi di luminosità in un&#39;immagine in scala di grigio. `0`=nero, `128`=grigio 50% e `255`=bianco.<br>Un valore di soglia di `12` ignora le variazioni lievi della luminosità della tonalità della pelle per evitare di aggiungere rumore, ma aggiunge comunque contrasto ai bordi delle aree in contrasto, ad esempio quelle in cui le ciglia incontrano la pelle.<br>Se hai una foto del volto di qualcuno, la Maschera definizione dettagli influisce sulle parti in contrasto dell&#39;immagine. Ad esempio, dove ciglia e pelle si incontrano per creare un’area di contrasto evidente e la pelle liscia stessa. Anche la pelle più liscia mostra lievi variazioni nei valori di luminosità. Se non utilizzi un valore di soglia, il filtro accentua queste sottili modifiche nei pixel della pelle. A sua volta, si crea un effetto rumoroso e indesiderato, mentre il contrasto sulle ciglia aumenta, aumentando la nitidezza.<br>Per evitare questo problema, viene introdotto un valore di soglia che indica al filtro di ignorare i pixel che non cambiano in modo significativo il contrasto, come lo skin uniforme.<br>Nell&#39;immagine della cerniera mostrata in precedenza, notare la trama accanto alle cerniere. Viene visualizzato disturbo dell&#39;immagine perché i valori di soglia erano troppo bassi per sopprimere il disturbo. |
-| **[!UICONTROL Monocromatico]** | Selezionare questa opzione per applicare una maschera di contrasto alla luminosità (intensità) dell&#39;immagine.<br>Deselezionare questa opzione per applicare una maschera di contrasto a ogni componente di colore separatamente. |
+| **[!UICONTROL Soglia]** | Obbligatorio.<br>Soglia è un intervallo di contrasto che viene ignorato quando si applica il filtro Maschera di contrasto. Questo effetto è importante in modo che non venga introdotto alcun &quot;disturbo&quot; in un&#39;immagine quando si utilizza questo filtro. L&#39;intervallo di valori è compreso tra `0` e `255`, ovvero il numero di passaggi di luminosità in un&#39;immagine in scala di grigio. `0`=nero, `128`=grigio 50% e `255`=bianco.<br>Un valore di soglia di `12` ignora le variazioni lievi della luminosità della tonalità della pelle per evitare di aggiungere rumore, ma aggiunge comunque contrasto ai bordi delle aree in contrasto, ad esempio quelle in cui le ciglia incontrano la pelle.<br>Se si dispone di una foto del volto di un utente, la Maschera definizione dettagli influisce sulle parti in contrasto dell&#39;immagine. Ad esempio, dove ciglia e pelle si incontrano per creare un’area di contrasto evidente e la pelle liscia stessa. Anche la pelle più liscia mostra lievi variazioni nei valori di luminosità. Se non utilizzi un valore di soglia, il filtro accentua queste sottili modifiche nei pixel della pelle. A sua volta, si crea un effetto rumoroso e indesiderato, mentre il contrasto sulle ciglia aumenta, aumentando la nitidezza.<br>Per evitare questo problema, viene introdotto un valore di soglia che indica al filtro di ignorare i pixel che non cambiano in modo significativo il contrasto, come lo skin uniforme.<br>Nell&#39;immagine della cerniera mostrata in precedenza, notare la trama accanto alle cerniere. Viene visualizzato disturbo dell&#39;immagine perché i valori di soglia erano troppo bassi per sopprimere il disturbo. |
+| **[!UICONTROL Monocromatico]** | Select per applicare una maschera di contrasto alla luminosità (intensità) dell&#39;immagine.<br>Deselezionare questa opzione per applicare una maschera di contrasto a ogni componente di colore separatamente. |
 
 Vedi anche [Immagini più nitide in Adobe Dynamic Media e sul server immagini](/help/assets/assets/sharpening_images.pdf).
 
@@ -130,7 +131,7 @@ Quando carichi i file immagine di PostScript (EPS), puoi formattarli in vari mod
 | **[!UICONTROL Risoluzione (pixel/pollici)]** | Determina l&#39;impostazione della risoluzione. Questa impostazione determina il numero di pixel visualizzati per pollice nel file. |
 | **[!UICONTROL Spazio colore]** | · **[!UICONTROL Rileva automaticamente]** - Mantiene lo spazio colore del file.<br>· **[!UICONTROL Forza come RGB]** - Converte in spazio colore RGB.<br>· **[!UICONTROL Forza come CMYK]** - Converte in spazio colore CMYK.<br>· **[!UICONTROL Forza come scala di grigio]** - Converte in spazio colore Gradazioni di grigio. |
 
-### Scheda Photoshop {#photoshop-tab}
+### Scheda Adobe Photoshop {#photoshop-tab}
 
 Potete creare modelli da file Adobe® Photoshop®, gestire i livelli, specificare il nome dei livelli, estrarre il testo e specificare come le immagini vengono ancorate nei modelli.
 
@@ -154,13 +155,13 @@ Potete scegliere di rasterizzare i file, estrarre parole di ricerca e collegamen
 | **[!UICONTROL Risoluzione (pixel/pollici)]** | Determina l&#39;impostazione della risoluzione. Questa impostazione determina il numero di pixel visualizzati per pollice nel file PDF. Il valore predefinito è 150. |
 | **[!UICONTROL Spazio colore]** | · **[!UICONTROL Rileva automaticamente]** - Mantiene lo spazio colore del file PDF.<br>· **[!UICONTROL Forza come RGB]** - Converte in spazio colore RGB.<br>· **[!UICONTROL Forza come CMYK]** - Converte in spazio colore CMYK.<br>· **[!UICONTROL Forza come scala di grigio]** - Converte in spazio colore Gradazioni di grigio. |
 
-### Scheda Illustrator {#illustrator-tab}
+### Scheda Adobe Illustrator {#illustrator-tab}
 
 Potete rasterizzare i file Adobe Illustrator®, mantenere sfondi trasparenti, scegliere una risoluzione e scegliere uno spazio colore.
 
 Puoi utilizzare i file Adobe® Illustrator® (AI) in Adobe Dynamic Media. Adobe Dynamic Media offre comandi per la configurazione di questi file durante il caricamento.
 
-Quando carichi i file immagine di Illustrator (AI), puoi formattarli in vari modi. Potete rasterizzare i file, mantenere lo sfondo trasparente, scegliere una risoluzione e scegliere uno spazio colore. Le opzioni per la formattazione dei file PostScript e Illustrator sono disponibili nella schermata Carica in Opzioni PostScript e Opzioni Illustrator nella casella Opzioni processo di caricamento.
+Quando carichi i file immagine di Adobe Illustrator (AI), puoi formattarli in vari modi. Potete rasterizzare i file, mantenere lo sfondo trasparente, scegliere una risoluzione e scegliere uno spazio colore. Le opzioni per la formattazione dei file PostScript e Adobe Illustrator sono disponibili nella schermata Carica in Opzioni PostScript e Opzioni Adobe Illustrator nella casella Opzioni processo di caricamento.
 
 
 | Opzione Illustrator | Descrizione |
