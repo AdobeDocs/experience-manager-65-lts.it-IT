@@ -27,14 +27,14 @@ role_v2:
     internal-label: User
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
     internal-label: Admin
-source-git-commit: 2e690827bfa8f3d8227860de4efb802758ae0095
+source-git-commit: d74a0ca06e91959f1df22afe233214d51dd18eb0
 workflow-type: tm+mt
-source-wordcount: '429'
-ht-degree: 10%
+source-wordcount: '422'
+ht-degree: 9%
 ---
 # Utilizzare Dynamic Media {#working-with-dynamic-media}
 
-[Dynamic Media](https://business.adobe.com/it/products/experience-manager/assets/dynamic-media.html) consente di fornire risorse di marketing e merchandising visive avanzate su richiesta, scalabili automaticamente per l&#39;utilizzo su siti Web, mobili e social. Grazie a un insieme di risorse di origine primaria, il software genera e distribuisce in tempo reale più varianti di rich content attraverso una rete globale, scalabile e ottimizzata per le prestazioni.
+[Dynamic Media](https://business.adobe.com/products/experience-manager/assets/dynamic-media.html) consente di fornire risorse di marketing e merchandising visive avanzate su richiesta, scalabili automaticamente per l&#39;utilizzo su siti Web, mobili e social. Grazie a un insieme di risorse di origine primaria, il software genera e distribuisce in tempo reale più varianti di rich content attraverso una rete globale, scalabile e ottimizzata per le prestazioni.
 
 Il software fornisce esperienze di visualizzazione interattive, tra cui zoom, 360 gradi rotazione e video. Integra in modo univoco i flussi di lavoro della soluzione Adobe Experience Manager di gestione delle risorse digitali (Assets) per semplificare e semplificare il processo di gestione delle campagne digitali.
 
@@ -46,7 +46,7 @@ Il software fornisce esperienze di visualizzazione interattive, tra cui zoom, 36
 
 ## Operazioni possibili con il software {#what-you-can-do-with-dynamic-media}
 
-Il software consente di gestire le risorse prima di pubblicarle. Le modalità di utilizzo delle risorse in generale sono descritte in dettaglio in [Operazioni con le risorse digitali](manage-assets.md). Gli argomenti generali includono il caricamento, il download, la modifica e la pubblicazione delle risorse, la visualizzazione e la modifica delle proprietà e la ricerca delle risorse.
+Il software consente di gestire le risorse prima di pubblicarle. [Operazioni con le risorse digitali](manage-assets.md) illustra come utilizzare le risorse in generale. Gli argomenti generali includono il caricamento, il download, la modifica e la pubblicazione delle risorse, la visualizzazione e la modifica delle proprietà e la ricerca delle risorse.
 
 Le funzioni disponibili solo in Dynamic Media sono le seguenti:
 
@@ -59,7 +59,7 @@ Le funzioni disponibili solo in Dynamic Media sono le seguenti:
 
 * [Set 360 gradi](spin-sets.md)
 * [Video](video.md)
-* [Distribuire risorse Dynamic Media](delivering-dynamic-media-assets.md)
+* [Distribuire Dynamic Media Assets](delivering-dynamic-media-assets.md)
 * [Gestire le risorse](managing-assets.md)
 * [Creare pop-up personalizzati utilizzando Quickview](custom-pop-ups.md)
 
@@ -71,7 +71,7 @@ Vedi anche [Configurare Dynamic Media](administering-dynamic-media.md).
 
 ## Dynamic Media abilitato e Dynamic Media disabilitato {#dynamic-media-on-versus-dynamic-media-off}
 
-È possibile stabilire se il software è abilitato (acceso) in base alle seguenti caratteristiche:
+Le seguenti caratteristiche indicano se il software è attivato:
 
 * Le rappresentazioni dinamiche sono disponibili quando si scaricano o si visualizzano in anteprima le risorse.
 * Sono disponibili set di immagini, set 360 gradi, set di file multimediali diversi.
@@ -93,13 +93,13 @@ Se il software è abilitato, sono disponibili set di immagini, set 360 gradi e s
 
 ### Rappresentazioni PTIFF {#ptiff-renditions}
 
-Le risorse abilitate per Dynamic Media includono `pyramid.tiffs`.
+Assets abilitato per Dynamic Media include `pyramid.tiff`.
 
 ![chlimage_1-360](assets/chlimage_1-360.png)
 
 ### Modifica visualizzazioni risorse {#asset-views-change}
 
-Se il software è abilitato, è possibile ingrandire e ridurre facendo clic sui pulsanti `+` e `-`. Puoi anche fare clic su per eseguire lo zoom in un’area specifica. Ripristina consente di tornare alla versione originale e di visualizzare l&#39;immagine a schermo intero facendo clic sulle frecce diagonali. Con il software abilitato, si presenta così:
+Se il software è abilitato, è possibile ingrandire e ridurre facendo clic sui pulsanti `+` e `-`. Puoi anche fare clic su per eseguire lo zoom in una determinata area. Ripristina ripristina la versione originale e puoi rendere l’immagine a schermo intero facendo clic sulle frecce diagonali. Con il software abilitato, l&#39;interfaccia viene visualizzata come segue:
 
 ![chlimage_1-361](assets/chlimage_1-361.png)
 

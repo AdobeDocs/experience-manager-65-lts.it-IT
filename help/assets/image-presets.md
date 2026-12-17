@@ -25,14 +25,14 @@ role_v2:
     internal-label: User
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
     internal-label: Admin
-source-git-commit: 2e690827bfa8f3d8227860de4efb802758ae0095
+source-git-commit: d74a0ca06e91959f1df22afe233214d51dd18eb0
 workflow-type: tm+mt
-source-wordcount: '346'
+source-wordcount: '336'
 ht-degree: 4%
 ---
 # Applicare i predefiniti per le immagini Dynamic Media {#applying-image-presets}
 
-I predefiniti per immagini consentono alle risorse di distribuire dinamicamente immagini di diverse dimensioni, in formati diversi o con altre proprietà dell’immagine generate dinamicamente. Potete scegliere un predefinito quando esportate le immagini. Il predefinito riformerà le immagini in base alle specifiche specificate dall&#39;amministratore.
+I predefiniti per immagini consentono alle risorse di distribuire le immagini in modo dinamico in diverse dimensioni, formati o con altre proprietà di immagine generate in modo dinamico. Potete scegliere un predefinito quando esportate le immagini. Il predefinito riformerà le immagini in base alle specifiche impostate dall&#39;amministratore.
 
 Inoltre, puoi scegliere un predefinito immagine reattivo (indicato dal pulsante **[!UICONTROL RESS]** dopo averlo selezionato).
 
@@ -40,7 +40,7 @@ Questa sezione descrive come utilizzare i predefiniti per immagini. [Gli amminis
 
 >[!NOTE]
 >
->L&#39;imaging avanzato funziona con i predefiniti immagine esistenti e utilizza l&#39;intelligenza all&#39;ultimo millisecondo di consegna per ridurre ulteriormente le dimensioni del file immagine in base alla velocità di connessione del browser o della rete. Per ulteriori informazioni, vedere [Smart Imaging](imaging-faq.md).
+>L&#39;imaging avanzato funziona con i predefiniti immagine esistenti e utilizza l&#39;intelligenza durante la distribuzione per ridurre ulteriormente le dimensioni del file immagine in base alla velocità di connessione del browser o della rete. Per ulteriori informazioni, vedere [Smart Imaging](imaging-faq.md).
 
 Potete applicare un predefinito immagine a un&#39;immagine in qualsiasi momento.
 
@@ -62,7 +62,7 @@ Potete applicare un predefinito immagine a un&#39;immagine in qualsiasi momento.
 
 1. Effettua una delle seguenti operazioni:
 
-   * Seleziona una rappresentazione dinamica per visualizzare in anteprima il predefinito immagine.
+   * Select una rappresentazione dinamica per visualizzare in anteprima il predefinito immagine.
    * Per visualizzare il popup, selezionare **[!UICONTROL URL]**, **[!UICONTROL Incorpora]** o **[!UICONTROL RESS]**.
 
    >[!NOTE]

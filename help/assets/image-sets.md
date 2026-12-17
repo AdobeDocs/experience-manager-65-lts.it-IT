@@ -28,16 +28,16 @@ role_v2:
     internal-label: User
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
     internal-label: Admin
-source-git-commit: 2e690827bfa8f3d8227860de4efb802758ae0095
+source-git-commit: d74a0ca06e91959f1df22afe233214d51dd18eb0
 workflow-type: tm+mt
-source-wordcount: '2299'
-ht-degree: 7%
+source-wordcount: '2285'
+ht-degree: 5%
 ---
 # Set di immagini {#image-sets}
 
 I set di immagini offrono agli utenti un&#39;esperienza di visualizzazione integrata, in cui gli utenti possono visualizzare diverse visualizzazioni di un elemento selezionando una miniatura immagine. I set di immagini consentono di presentare viste alternative di un elemento e il visualizzatore offre strumenti di zoom per esaminare da vicino le immagini.
 
-I set di immagini sono indicati da un banner con la parola `IMAGESET`. Inoltre, se il set di immagini è pubblicato, la data di pubblicazione, indicata dall’icona **[!UICONTROL mondo]**, è riportata sul banner insieme all’ultima data di modifica, contrassegnata dall’icona a forma di **[!UICONTROL matita]**.
+Un banner con la parola `IMAGESET` designa i set di immagini. Inoltre, se il set di immagini è pubblicato, la data di pubblicazione, indicata dall&#39;icona **[!UICONTROL Mondo]**, è riportata sul banner insieme all&#39;ultima data di modifica, contrassegnata dall&#39;icona **[!UICONTROL Matita]**.
 
 ![Set di immagini](assets/chlimage_1-339.png)
 
@@ -45,7 +45,7 @@ All&#39;interno del set di immagini, puoi anche creare dei campioni creando un s
 
 Questa applicazione è utile quando si desidera visualizzare un elemento con un colore, un motivo o una finitura diversi. Per creare un set di immagini con campioni di colore, è necessario disporre di un&#39;immagine per ogni colore, motivo o finitura da presentare agli utenti. È inoltre necessario un campione di colore, motivo o finitura per ciascun colore, motivo o finitura.
 
-Si supponga, ad esempio, di voler presentare immagini di maiuscole con distinte di colore diverso, ovvero rosso, verde e blu. In questo caso, sono necessari tre scatti dello stesso tappo. Serve un colpo con un rosso, uno con un verde e uno con un conto blu. È inoltre necessario un campione di colore rosso, verde e blu. I campioni colore fungono da miniature selezionate dagli utenti nel Visualizzatore set di campioni per visualizzare il cappuccio con fattura rossa, verde o blu.
+Si supponga, ad esempio, di voler presentare immagini di maiuscole con distinte di colore diverso, ovvero rosso, verde e blu. In questo caso, sono necessari tre scatti dello stesso tappo. Serve un colpo rosso, uno verde e uno blu. È inoltre necessario un campione di colore rosso, verde e blu. I campioni colore fungono da miniature selezionate dagli utenti nel Visualizzatore set di campioni per visualizzare il cappuccio con fattura rossa, verde o blu.
 
 >[!NOTE]
 >
@@ -68,7 +68,7 @@ Vedi anche [Limitazioni di Dynamic Media](/help/assets/limitations.md).
 
 1. [Carica le immagini di origine primarie per più visualizzazioni](#uploading-assets-in-image-sets).
 
-   Per iniziare, carica le immagini per i set di immagini. Quando scegli le immagini, ricorda che i tuoi clienti possono ingrandire le immagini nel Visualizzatore set di immagini. Assicurati che le immagini siano di almeno 2000 pixel nella dimensione più grande per un dettaglio di zoom ottimale. Dynamic Media può eseguire il rendering di immagini fino a 25 MP (megapixel) ciascuna. Ad esempio, è possibile utilizzare un&#39;immagine 5000 x 5000 MP o qualsiasi altra combinazione di dimensioni fino a 25 MP.
+   Per iniziare, carica le immagini per i set di immagini. Quando scegli le immagini, ricorda che i tuoi clienti possono ingrandire le immagini nel Visualizzatore set di immagini. Assicurati che le immagini siano almeno 2000 pixel nella dimensione più grande per un dettaglio di zoom ottimale. Dynamic Media può eseguire il rendering di immagini fino a 25 MP (megapixel) ciascuna. Ad esempio, utilizzate un&#39;immagine da 5000 x 5000 pixel o qualsiasi altra combinazione di dimensioni fino a 25 MP.
 
    Per un elenco dei formati supportati dai set di immagini, vedere [Dynamic Media - Formati immagine raster supportati](/help/assets/assets-formats.md#supported-raster-image-formats-dynamic-media).
 
@@ -85,7 +85,7 @@ Vedi anche [Limitazioni di Dynamic Media](/help/assets/limitations.md).
    >
    >I set di batch vengono creati dall’IPS (Image Production System) come parte dell’inserimento delle risorse e sono disponibili solo in modalità Dynamic Media - Scene7.
 
-   Consulta [Preparare le risorse del set di immagini per caricare e caricare i file](#uploading-assets-in-image-sets).
+   Consulta [Preparare il set di immagini Assets per caricare e caricare i file](#uploading-assets-in-image-sets).
 
    Vedi [Utilizzare i selettori](/help/assets/working-with-selectors.md).
 
@@ -98,19 +98,19 @@ Vedi anche [Limitazioni di Dynamic Media](/help/assets/limitations.md).
 1. (Facoltativo) [Visualizza un set di immagini](/help/assets/image-sets.md#viewing-image-sets) creato utilizzando predefiniti per set di batch.
 1. [Anteprima set immagini](/help/assets/previewing-assets.md).
 
-   Seleziona il set di immagini e puoi visualizzarlo in anteprima. Seleziona le icone delle miniature per esaminare il set di immagini nel visualizzatore selezionato. Puoi scegliere visualizzatori diversi dal menu **[!UICONTROL Visualizzatori]**, disponibile dal menu a discesa della barra a sinistra.
+   Select il set di immagini e puoi visualizzarlo in anteprima. Select le icone delle miniature per esaminare il set di immagini nel visualizzatore selezionato. Puoi scegliere visualizzatori diversi dal menu **[!UICONTROL Visualizzatori]**, disponibile dal menu a discesa della barra a sinistra.
 
 1. [Pubblicare un set di immagini](/help/assets/publishing-dynamicmedia-assets.md).
 
-   Quando si pubblica un set di immagini, vengono attivati l’URL e il codice di incorporamento. Inoltre, devi [pubblicare un predefinito visualizzatore personalizzato](/help/assets/managing-viewer-presets.md) creato. I predefiniti visualizzatore predefiniti sono già pubblicati.
+   Quando si pubblica un set di immagini, vengono attivati l’URL e il codice di incorporamento. Inoltre, devi [pubblicare un predefinito visualizzatore personalizzato](/help/assets/managing-viewer-presets.md) creato. I predefiniti visualizzatore standard sono già pubblicati.
 
-1. [Collega URL all&#39;applicazione Web](/help/assets/linking-urls-to-yourwebapplication.md) o [Incorpora il visualizzatore di video o immagini](/help/assets/embed-code.md).
+1. [Collega URL all&#39;applicazione Web](/help/assets/linking-urls-to-yourwebapplication.md) o [Incorpora il video o Adobe Image Viewer](/help/assets/embed-code.md).
 
    Experience Manager Assets crea chiamate URL per i set di immagini e li attiva dopo la pubblicazione dei set di immagini. Puoi copiare questi URL quando visualizzi in anteprima le risorse. In alternativa, puoi incorporarli sul tuo sito web.
 
    Seleziona il set di immagini, quindi fai clic su **[!UICONTROL Visualizzatori]** dal menu a discesa della barra a sinistra.
 
-   Consulta [Collegare un set di immagini a una pagina Web](/help/assets/linking-urls-to-yourwebapplication.md) e [Incorporare il visualizzatore di video o immagini](/help/assets/embed-code.md).
+   Consulta [Collegare un set di immagini a una pagina Web](/help/assets/linking-urls-to-yourwebapplication.md) e [Incorporare il video o il Adobe Image Viewer](/help/assets/embed-code.md).
 
 Per modificare i set di immagini, vedere [Modifica set di immagini](#editing-image-sets). Inoltre, puoi visualizzare e modificare [le proprietà del set di immagini](/help/assets/manage-assets.md#editing-properties).
 
@@ -118,13 +118,13 @@ In caso di problemi durante la creazione dei set, consulta Immagini e set in [Ri
 
 ## Caricare risorse nei set di immagini {#uploading-assets-in-image-sets}
 
-Per iniziare, carica le immagini per i set di immagini. Quando scegli le immagini, ricorda che i tuoi clienti possono ingrandire le immagini nel Visualizzatore set di immagini. Verifica che le immagini abbiano una dimensione maggiore che sia di almeno 2000 pixel. I set di immagini supportano molti formati di file immagine, ma si consiglia di utilizzare immagini TIFF, PNG e EPS senza perdita di dati.
+Per iniziare, carica le immagini per i set di immagini. Quando scegli le immagini, ricorda che i tuoi clienti possono ingrandire le immagini nel Visualizzatore set di immagini. Assicurati che le immagini siano almeno 2000 pixel nella dimensione più grande. I set di immagini supportano molti formati di file immagine, ma si consiglia di utilizzare immagini TIFF, PNG e EPS senza perdita di dati.
 
-È possibile caricare immagini per i set di immagini come si fa per [caricare qualsiasi altra risorsa in Assets](/help/assets/manage-assets.md#uploading-assets).
+Carica immagini per i set di immagini mentre [carichi qualsiasi altra risorsa in Assets](/help/assets/manage-assets.md#uploading-assets).
 
 Per un elenco dei formati supportati dai set di immagini, vedere [Dynamic Media - Formati immagine raster supportati](/help/assets/assets-formats.md#supported-raster-image-formats-dynamic-media).
 
-### Prepara risorse set immagini per il caricamento {#preparing-image-set-assets-for-upload}
+### Prepara il set di immagini Assets per il caricamento {#preparing-image-set-assets-for-upload}
 
 Prima di creare i set di immagini, accertatevi che le immagini siano delle dimensioni e del formato corretti.
 
@@ -148,13 +148,13 @@ Puoi creare set di immagini tramite l’interfaccia utente o l’API. Questa sez
 >[!NOTE]
 >
 >È inoltre possibile creare automaticamente i set di immagini tramite [predefiniti set di batch](/help/assets/config-dms7.md#creating-batch-set-presets-to-auto-generate-image-sets-and-spin-sets).
->**Importante:** i set di batch vengono creati dall&#39;IPS (Image Production System) come parte dell&#39;inserimento delle risorse e sono disponibili solo in modalità Dynamic Media - Scene7.
+>**Importante:** IPS (Image Production System) crea set di batch come parte dell&#39;inserimento delle risorse e sono disponibili solo in modalità Dynamic Media - Scene7.
 
 Quando aggiungi risorse al set, queste vengono aggiunte automaticamente in ordine alfanumerico. Puoi riordinare o ordinare manualmente le risorse dopo che sono state aggiunte.
 
 >[!NOTE]
 >
->I set di immagini non sono supportati per le risorse il cui nome file contiene &quot;,&quot; (virgola).
+>I set di immagini non sono supportati per le risorse i cui nomi file contengono una virgola (,).
 
 Quando crei un set di immagini, Adobe consiglia le seguenti best practice e applica i seguenti limiti:
 
@@ -185,9 +185,9 @@ Vedi anche [Limitazioni di Dynamic Media](/help/assets/limitations.md).
 
    * Nella parte centrale della pagina Editor set di immagini, seleziona **[!UICONTROL Tocca per aprire il selettore risorse]**.
 
-   Seleziona le risorse da includere nel set di immagini. Le risorse selezionate dispongono di un’icona a forma di segno di spunta. Al termine, vicino all&#39;angolo superiore destro della pagina, seleziona **[!UICONTROL Seleziona]**.
+   Select le risorse da includere nel set di immagini. Le risorse selezionate dispongono di un’icona a forma di segno di spunta. Al termine, nell&#39;angolo superiore destro della pagina, selezionare **[!UICONTROL Select]**.
 
-   Con il Selettore risorse, puoi cercare le risorse digitando una parola chiave e toccando o facendo clic su **[!UICONTROL Invio]**. Per perfezionare i risultati della ricerca, puoi anche applicare i filtri. Puoi filtrare in base a percorso, raccolta, tipo di file e tag. Selezionare il filtro e quindi l&#39;icona **[!UICONTROL Filtro]** sulla barra degli strumenti. Per modificare la visualizzazione, tocca l’icona Visualizza e fai clic su **[!UICONTROL Vista a colonne]**, **[!UICONTROL Vista a schede]** o **[!UICONTROL Vista a elenco]**.
+   Con il Selettore risorse, puoi cercare le risorse digitando una parola chiave e toccando o facendo clic su **[!UICONTROL Invio]**. Per perfezionare i risultati della ricerca, applica i filtri. Puoi filtrare in base a percorso, raccolta, tipo di file e tag. Select il filtro, quindi selezionare l&#39;icona **[!UICONTROL Filtro]** sulla barra degli strumenti. Per modificare la visualizzazione, tocca l’icona Visualizza e fai clic su **[!UICONTROL Vista a colonne]**, **[!UICONTROL Vista a schede]** o **[!UICONTROL Vista a elenco]**.
 
    Vedi [Utilizzare i selettori](/help/assets/working-with-selectors.md).
 
@@ -219,15 +219,15 @@ Puoi creare set di immagini nell&#39;interfaccia utente o automaticamente utiliz
 
 >[!IMPORTANT]
 >
->I set di batch vengono creati da IPS [Image Production System] come parte dell&#39;inserimento delle risorse e sono disponibili solo in modalità Dynamic Media - Scene7.)
+>IPS [Image Production System] crea set di batch come parte dell&#39;acquisizione delle risorse e sono disponibili solo in modalità Dynamic Media - Scene7.
 
-Tuttavia, i set creati utilizzando predefiniti set di batch, non *not* vengono visualizzati nell&#39;interfaccia utente. È possibile visualizzare questi set in tre modi diversi. Questi metodi sono disponibili anche se avete creato i set di immagini nell&#39;interfaccia utente.
+Tuttavia, i set creati utilizzando predefiniti set di batch non vengono visualizzati *not* nell&#39;interfaccia utente. È possibile visualizzare questi set in tre modi diversi. Questi metodi sono disponibili anche se avete creato i set di immagini nell&#39;interfaccia utente.
 
-* Apri le proprietà di una singola risorsa. Le proprietà indicano i set a cui fa riferimento la risorsa selezionata o un membro di. Se desiderate visualizzare l&#39;intero set, selezionate il nome del set.
+* Apri le proprietà di una singola risorsa. Le proprietà indicano quali set fanno riferimento alla risorsa selezionata in o a un membro di. Select il nome del set se desideri visualizzare l’intero set.
 
   ![6_5_imageset-assetproperties](assets/6_5_imageset-assetproperties2.png)
 
-* Da un’immagine inclusa in un qualsiasi set. Seleziona il menu **[!UICONTROL Set]** per visualizzare i set di cui fa parte la risorsa.
+* Da un’immagine inclusa in un qualsiasi set. Select il menu **[!UICONTROL Set]** per visualizzare i set di cui la risorsa è membro.
 
   ![6_5_imageset-setspulldownmenu](assets/6_5_imageset-setspulldownmenu.png)
 
@@ -256,27 +256,27 @@ Tuttavia, i set creati utilizzando predefiniti set di batch, non *not* vengono v
 1. Effettua una delle seguenti operazioni:
 
    * Passa il puntatore del mouse su una risorsa set di immagini, quindi seleziona **[!UICONTROL Modifica]** (icona a forma di matita).
-   * Passa il puntatore del mouse su una risorsa del set di immagini, seleziona **[!UICONTROL Seleziona]** (icona a forma di segno di spunta), quindi seleziona **[!UICONTROL Modifica]** sulla barra degli strumenti.
-   * Fai clic su una risorsa del set di immagini, quindi seleziona **[!UICONTROL Modifica]** (icona a forma di matita) nella barra degli strumenti.
+   * Passa il puntatore del mouse su una risorsa del set di immagini, seleziona **[!UICONTROL Select]** (icona a forma di segno di spunta), quindi seleziona **[!UICONTROL Modifica]** sulla barra degli strumenti.
+   * Select una risorsa per set di immagini, quindi seleziona **[!UICONTROL Modifica]** (icona a forma di matita) nella barra degli strumenti.
 
 1. Per modificare le immagini nel set di immagini, effettuate una delle seguenti operazioni:
 
    * Per riordinare le risorse, trascina un’immagine in una nuova posizione (seleziona l’icona Riordina per spostare gli elementi).
    * Per ordinare gli elementi in ordine crescente o decrescente, selezionare l&#39;intestazione di colonna.
-   * Per aggiungere una risorsa o aggiornare una risorsa esistente, seleziona **[!UICONTROL Aggiungi risorsa]**. Passa a una risorsa, selezionala, quindi seleziona **[!UICONTROL Seleziona]** nell&#39;angolo superiore destro della pagina.
+   * Per aggiungere una risorsa o aggiornare una risorsa esistente, seleziona **[!UICONTROL Aggiungi risorsa]**. Passa a una risorsa, selezionala, quindi seleziona **[!UICONTROL Select]** nell&#39;angolo superiore destro della pagina.
      >[!NOTE]
      >
      >Se elimini l’immagine utilizzata da Experience Manager per la miniatura sostituendola con un’altra immagine, la risorsa originale viene comunque visualizzata.
    * Per eliminare una risorsa, selezionala e seleziona **[!UICONTROL Elimina risorsa]**.
    * Per applicare un predefinito, seleziona **[!UICONTROL Predefinito]** nell&#39;angolo superiore destro della pagina, quindi seleziona un predefinito visualizzatore.
-   * Per aggiungere o modificare una miniatura, seleziona l’icona della miniatura accanto a destra della risorsa. Passa alla nuova miniatura o risorsa campione, selezionala, quindi seleziona **[!UICONTROL Seleziona]**.
+   * Per aggiungere o modificare una miniatura, seleziona l’icona della miniatura a destra della risorsa. Passa alla nuova miniatura o risorsa campione, selezionala, quindi seleziona **[!UICONTROL Select]**.
    * Per eliminare un intero set di immagini, passare al set, selezionarlo e selezionare **[!UICONTROL Elimina]**.
 
    >[!NOTE]
    >
    >Per modificare le immagini di un set di immagini, passa al set e seleziona **[!UICONTROL Membri set]** nella barra a sinistra, quindi seleziona l&#39;icona a forma di matita su una singola risorsa per aprire la finestra di modifica.
 
-1. Seleziona **[!UICONTROL Salva]** al termine della modifica.
+1. Select **[!UICONTROL Salva]** al termine della modifica.
 
 ## Anteprima di un set di immagini {#previewing-image-sets}
 
