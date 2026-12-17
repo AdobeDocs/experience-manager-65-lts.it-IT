@@ -21,19 +21,19 @@ subfeature_v2:
 role_v2:
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
     internal-label: Admin
-source-git-commit: 2e690827bfa8f3d8227860de4efb802758ae0095
+source-git-commit: 043ddf3fcf54e756bc8985543861619c0ef1a885
 workflow-type: tm+mt
 source-wordcount: '1079'
-ht-degree: 19%
+ht-degree: 17%
 ---
-# Risoluzione dei problemi di tag avanzati per le credenziali OAuth {#oauth-config}
+# Risoluzione dei problemi di smart tag per le credenziali OAuth {#oauth-config}
 
-È necessaria una configurazione di autorizzazione aperta per adottare il consenso all&#39;applicazione [!DNL Adobe Experience Manager] per interagire con Smart Content Services in modo protetto.
+È necessaria una configurazione di autorizzazione aperta per concedere il consenso all&#39;applicazione [!DNL Adobe Experience Manager] per interagire con Smart Content Services in modo protetto.
 
 >[!NOTE]
 >
 > Non puoi creare nuove credenziali JWT da giugno 2024 in poi. Da questo momento in poi, verranno create solo le credenziali server-to-server OAuth.
-> L’integrazione JWT continua a funzionare fino a gennaio 2025 solo per gli utenti AMS e on-premise esistenti.
+> L’integrazione JWT continua a funzionare fino a gennaio 2025 solo per gli utenti AMS (Adobe Managed Services) e on-premise esistenti.
 
 ## Configurazione OAuth per i nuovi utenti AMS {#oauth-config-existing-ams-users}
 
@@ -41,24 +41,24 @@ Per la configurazione dei servizi OAuth per un nuovo utente, consulta [configura
 
 >[!NOTE]
 >
->Se necessario, puoi inviare un ticket di supporto dopo il [processo di supporto](https://experienceleague.adobe.com/it?lang=it&support-tab=home#support).
+>Se necessario, puoi inviare un ticket di supporto dopo il [processo di supporto](https://experienceleague.adobe.com/?lang=it&support-tab=home#support).
 
 ## Configurazione OAuth per gli utenti AMS esistenti {#oauth-config-new-ams-users}
 
-Prima di eseguire uno dei passaggi di questa metodologia, è necessario implementare quanto segue:
+Prima di eseguire uno dei passaggi di questa procedura, è necessario implementare quanto segue:
 
 ### Prerequisiti {#prereqs-config-oauth-onprem}
 
 Una configurazione OAuth richiede i seguenti prerequisiti:
 
-* Crea una nuova integrazione OAuth in [Developer Console](https://developer.adobe.com/console/user/servicesandapis). Utilizza `ClientID`, `ClientSecret`, `OrgID` e altre proprietà nei passaggi seguenti:
-* I seguenti file si trovano in questo percorso `/apps/system/config in crx/de`:
+* Crea una nuova integrazione OAuth in [Developer Console](https://developer.adobe.com/console/user/servicesandapis). Utilizzare `ClientID`, `ClientSecret`, `OrgID` e altre proprietà nei passaggi seguenti.
+* I seguenti file si trovano nel percorso `/apps/system/config` in `crx/de`:
   * `com.**adobe**.granite.auth.oauth.accesstoken.provider.<randomnumbers>.config`
   * `com.adobe.granite.auth.ims.impl.IMSAccessTokenRequestCustomizerImpl.<randomnumber>.config`
 
-### Configurazione OAuth per gli utenti AMS esistenti e On-Prem {#steps-config-oauth-onprem}
+### Configurazione OAuth per gli utenti AMS esistenti e on-premise {#steps-config-oauth-onprem}
 
-I seguenti passaggi possono essere eseguiti dall’amministratore di sistema. Il cliente AMS può contattare il rappresentante Adobe o inviare un ticket di supporto dopo il [processo di supporto](https://experienceleague.adobe.com/it?lang=it&support-tab=home#support).
+L’amministratore di sistema può eseguire i seguenti passaggi. I clienti AMS contattano il rappresentante Adobe o inviano un ticket di supporto dopo il [processo di supporto](https://experienceleague.adobe.com/?lang=it&support-tab=home#support).
 
 1. Aggiungi o aggiorna le seguenti proprietà in `com.adobe.granite.auth.oauth.accesstoken.provider.<randomnumbers>.config`:
 
@@ -71,7 +71,7 @@ I seguenti passaggi possono essere eseguiti dall’amministratore di sistema. Il
    * Aggiorna `auth.access.token.request` a `"https://ims-na1.adobelogin.com/ims/token/v3"`
 1. Rinominare il file in `com.adobe.granite.auth.oauth.accesstoken.provider-<randomnumber>.config`.
 1. Eseguire i passaggi seguenti in `com.adobe.granite.auth.ims.impl.IMSAccessTokenRequestCustomizerImpl.<randomnumber>.config`:
-   * Aggiorna la proprietà auth.ims.client.secret con il segreto client dalla nuova integrazione OAuth.
+   * Aggiornare la proprietà `auth.ims.client.secret` con il segreto client dalla nuova integrazione OAuth.
    * Rinomina il file in `com.adobe.granite.auth.ims.impl.IMSAccessTokenRequestCustomizerImpl-<randomnumber>.config`
 1. Salva tutte le modifiche nella console di sviluppo dell’archivio dei contenuti, ad esempio CRXDE.
 <!--
@@ -140,9 +140,9 @@ Un certificato pubblico ti consente di autenticare il profilo su Adobe Developer
 
    >[!NOTE]
    >
-   >L&#39;URL fornito come [!UICONTROL URL servizio] non è accessibile tramite il browser e genera un errore 404. La configurazione funziona correttamente con lo stesso valore del parametro [!UICONTROL URL servizio]. Per informazioni sullo stato generale del servizio e sulla pianificazione della manutenzione, vedere [https://status.adobe.com/it-it](https://status.adobe.com/it-it).
+   >L&#39;URL fornito come [!UICONTROL URL servizio] non è accessibile tramite il browser e genera un errore 404. La configurazione funziona correttamente con lo stesso valore del parametro [!UICONTROL URL servizio]. Per informazioni sullo stato generale del servizio e sulla pianificazione della manutenzione, vedere [https://status.adobe.com](https://status.adobe.com).
 
-1. Fai clic su **[!UICONTROL Scarica certificato pubblico per integrazione OAuth]** e scarica il file del certificato pubblico `AEM-SmartTags.crt`. Inoltre, non è più necessario caricare questo certificato nella console per sviluppatori di Adobe.
+1. Fai clic su **[!UICONTROL Scarica certificato pubblico per integrazione OAuth]** e scarica il file del certificato pubblico `AEM-SmartTags.crt`. Inoltre, non è più necessario caricare questo certificato in Adobe Developer Console.
 
    ![Una rappresentazione delle impostazioni create per il servizio di assegnazione di tag avanzati](assets/smart-tags-download-public-cert1.png)
 
@@ -152,7 +152,7 @@ Un certificato pubblico ti consente di autenticare il profilo su Adobe Developer
 
 Per utilizzare le API del Servizio di contenuti avanzati, creare un&#39;integrazione in Adobe Developer Console per ottenere [!UICONTROL la chiave API] (generata nel campo [!UICONTROL ID CLIENT] dell&#39;integrazione Adobe Developer Console), [!UICONTROL ID ACCOUNT TECNICO], [!UICONTROL ID ORGANIZZAZIONE] e [!UICONTROL SEGRETO CLIENT] per [!UICONTROL Impostazioni del Servizio di tag avanzati Assets] della configurazione cloud in [!DNL Experience Manager].
 
-1. Accedi a [https://developer.adobe.com/console/](https://developer.adobe.com/console/) in un browser. Seleziona l’account appropriato e verifica che il ruolo aziendale associato sia quello di amministratore di sistema.
+1. Accedi a [https://developer.adobe.com/console/](https://developer.adobe.com/console/) in un browser. Select l’account appropriato e verifica che il ruolo aziendale associato sia Amministratore di sistema.
 
 1. Crea un progetto con il nome desiderato. Fai clic su **[!UICONTROL Aggiungi API]**.
 
@@ -181,7 +181,7 @@ Per utilizzare le API del Servizio di contenuti avanzati, creare un&#39;integraz
 
 Per configurare l&#39;integrazione, utilizzare i valori dei campi [!UICONTROL ID ACCOUNT TECNICO], [!UICONTROL ID ORGANIZZAZIONE], [!UICONTROL SEGRETO CLIENT] e [!UICONTROL ID CLIENT] dell&#39;integrazione Adobe Developer Console. La creazione di una configurazione cloud di tag avanzati consente l&#39;autenticazione delle richieste API dalla distribuzione [!DNL Experience Manager].
 
-1. In [!DNL Experience Manager], passa a **[!UICONTROL Strumenti]** > **[!UICONTROL Cloud Service]** > **[!UICONTROL Servizi cloud precedenti]** per aprire la console [!UICONTROL Servizi cloud].
+1. In [!DNL Experience Manager], passa a **[!UICONTROL Strumenti]** > **[!UICONTROL Servizi cloud]** > **[!UICONTROL Servizi cloud precedenti]** per aprire la console [!UICONTROL Servizi cloud].
 
 1. In **[!UICONTROL Tag avanzati risorse]**, apri la configurazione creata in precedenza. Nella pagina delle impostazioni del servizio, fai clic su **[!UICONTROL Modifica]**.
 
