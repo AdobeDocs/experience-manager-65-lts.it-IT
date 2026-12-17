@@ -23,22 +23,22 @@ role_v2:
     internal-label: User
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
     internal-label: Admin
-source-git-commit: 2e690827bfa8f3d8227860de4efb802758ae0095
+source-git-commit: dd1d037184843dabe9259faf18ece6c02cab80ea
 workflow-type: tm+mt
-source-wordcount: '422'
+source-wordcount: '420'
 ht-degree: 1%
 ---
 # Installare il 18912 del feature pack per la migrazione in blocco delle risorse{#installing-feature-pack-for-bulk-asset-migration}
 
 L&#39;installazione del 18912 del feature pack è *facoltativa*.
 
-Il Feature Pack 18912 consente di acquisire in blocco le risorse direttamente in modalità Dynamic Media - Scene7 su Adobe Experience Manager tramite FTP. Consente inoltre di migrare le risorse da Dynamic Media Classic alla modalità Dynamic Media - Scene7 su Experience Manager. Il feature pack è disponibile da [Adobe Professional Services](https://business.adobe.com/it/customers/consulting-services/main.html).
+Il Feature Pack 18912 consente di acquisire in blocco le risorse direttamente in modalità Dynamic Media - Scene7 su Adobe Experience Manager tramite FTP. Consente inoltre di migrare le risorse da Dynamic Media Classic alla modalità Dynamic Media - Scene7 su Experience Manager. Il feature pack è disponibile da [Adobe Professional Services](https://business.adobe.com/customers/consulting-services/main.html).
 
 >[!IMPORTANT]
 >
 >È possibile utilizzare il feature pack per migrare in blocco le risorse da Dynamic Media Classic alla modalità Scene7 in Experience Manager. È inoltre possibile eseguire la migrazione in massa delle risorse utilizzando la funzione FTP in Dynamic Media Classic. Tuttavia, Adobe *non* consiglia di utilizzare uno di questi metodi a causa della complessità.
 >
->Di conseguenza, questo feature pack per la migrazione è supportato *solo* come parte di un progetto di migrazione se eseguito tramite [Adobe Professional Services](https://business.adobe.com/it/customers/consulting-services/main.html).
+>Di conseguenza, questo feature pack per la migrazione è supportato *solo* come parte di un progetto di migrazione se eseguito tramite [Adobe Professional Services](https://business.adobe.com/customers/consulting-services/main.html).
 
 Prima di installare il feature pack, crea un utente del servizio e fornisci tali informazioni al supporto Adobe.
 
@@ -46,9 +46,9 @@ Vedi anche [Configurare Dynamic Media - Modalità Scene7](/help/assets/config-dm
 
 **Per installare 18912 di feature pack per la migrazione di risorse in blocco:**
 
-1. Nell&#39;istanza di Experience Manager, passa a **[!UICONTROL Strumento]** > **[!UICONTROL Sicurezza]** > **[!UICONTROL Utenti]** e seleziona **[!UICONTROL Crea utente]**. L&#39;utente del servizio deve disporre di *autorizzazioni di lettura/scrittura* per `/content/dam.`
-1. Nei campi **[!UICONTROL ID]** e **[!UICONTROL Password]** immettere un nome utente e una password, ad esempio **Utente FTP**. Questo nome viene visualizzato nella timeline come l’utente che ha creato la risorsa. Quando una risorsa viene caricata da FTP, viene considerata creata quando viene caricata sul server FTP e inviata ad Experience Manager.
-1. Contatta l&#39;[Assistenza clienti Adobe per Experience Manager](https://experienceleague.adobe.com/it?support-solution=General#support) per richiedere l&#39;accesso al 18912 del feature pack per il download. Quando si contatta l’assistenza potrebbe essere necessario disporre delle seguenti informazioni:
+1. Nell&#39;istanza di Experience Manager, passa a **[!UICONTROL Strumenti]** > **[!UICONTROL Sicurezza]** > **[!UICONTROL Utenti]** e seleziona **[!UICONTROL Crea utente]**. L&#39;utente del servizio deve disporre di *autorizzazioni di lettura/scrittura* per `/content/dam.`
+1. Nei campi **[!UICONTROL ID]** e **[!UICONTROL Password]** immettere un nome utente e una password, ad esempio **ftp-user**. Questo nome viene visualizzato nella timeline come l’utente che ha creato la risorsa. Quando una risorsa viene caricata da FTP, viene considerata creata quando viene caricata sul server FTP e inviata ad Experience Manager.
+1. Contatta l&#39;[Assistenza clienti Adobe per Experience Manager](https://experienceleague.adobe.com/it?support-solution=General#support) per richiedere l&#39;accesso al 18912 del feature pack per il download. Quando si contatta l&#39;assistenza sono necessarie le seguenti informazioni:
 
    * Indirizzo IP del server per l’istanza di authoring, incluso il numero di porta (per impostazione predefinita, il numero di porta è 4502).
    * Nome utente e password del servizio Experience Manager del passaggio precedente.
