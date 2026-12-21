@@ -21,17 +21,17 @@ role_v2:
     internal-label: Admin
   - id: ff6a42d2-313e-452e-93a6-792e4fad9ff8
     internal-label: Developer
-source-git-commit: 6a7f5a315c4fd9951376b7b777b22a7e18d892f5
+source-git-commit: cfe388250f48e750d824318580bf22e070b6f589
 workflow-type: tm+mt
-source-wordcount: '1503'
-ht-degree: 2%
+source-wordcount: '1768'
+ht-degree: 1%
 ---
 # Hotfix per Adobe Experience Manager Forms 6.5 LTS{#aem-form-hotfix}
 
 Questo articolo elenca le correzioni critiche implementate per risolvere problemi noti, migliorare la stabilità del sistema e migliorare le prestazioni complessive di AEM Forms 6.5 LTS.
 
 
-Questo articolo si applica ad AEM Forms 6.5 LTS. Per le distribuzioni di AEM 6.5 (non LTS), vedi [Hotfix di Adobe Experience Manager Forms](https://experienceleague.adobe.com/it/docs/experience-manager-65/content/release-notes/aem-forms-hotfix).
+Questo articolo si applica ad AEM Forms 6.5 LTS. Per le distribuzioni di AEM 6.5 (non LTS), vedi [Hotfix di Adobe Experience Manager Forms](https://experienceleague.adobe.com/en/docs/experience-manager-65/content/release-notes/aem-forms-hotfix).
 
 >[!NOTE]
 >
@@ -45,6 +45,29 @@ Questo articolo si applica ad AEM Forms 6.5 LTS. Per le distribuzioni di AEM 6.5
     <td><strong>Data</strong></td>
     <td><strong>Collegamento per il download degli hotfix (collegamento per la distribuzione di software AEM)</strong></td>
     <td><strong>Problemi risolti</strong></td>
+  </tr>
+  <tr>
+    <td>
+      <strong>21 dicembre 2026</strong><br>
+      <em>Applicabile a:</em> distribuzioni OSGi AEM Forms 6.5 LTS Service Pack 3<br>
+    </td>
+    <td>
+      <p><strong>AEM Forms su OSGi</strong></p>
+      <ul>
+        <li><a href="https://experience.adobe.com/#/downloads/content/software-distribution/en/aem.html?package=/content/software-distribution/en/details.html/content/dam/aem/public/adobe/packages/cq650/hotfix/AEM-6-5-LTS-SP3-Hotfix-Forms-Add-on/adobe-aemfd-osx-pkg-6.1.298.zip">Hotfix per AEM Forms 6.5 LTS SP3 su macOS</a></li>
+        <li><a href="https://experience.adobe.com/#/downloads/content/software-distribution/en/aem.html?package=/content/software-distribution/en/details.html/content/dam/aem/public/adobe/packages/cq650/hotfix/AEM-6-5-LTS-SP3-Hotfix-Forms-Add-on/adobe-aemfd-linux-pkg-6.1.298.zip">Hotfix per AEM Forms 6.5 LTS SP3 su Linux</a></li>
+        <li><a href="https://experience.adobe.com/#/downloads/content/software-distribution/en/aem.html?package=/content/software-distribution/en/details.html/content/dam/aem/public/adobe/packages/cq650/hotfix/AEM-6-5-LTS-SP3-Hotfix-Forms-Add-on/adobe-aemfd-win-pkg-6.1.298.zip">Hotfix per AEM Forms 6.5 LTS SP3 su Windows</a></li>
+      </ul>
+    </td>
+    <td>
+      <ul>
+        <li><strong>FORMS-30060:</strong> Questo hotfix risolve gli errori di PDF Generator durante la conversione di file PostScript (.ps), .eps e .prn in PDF, causati da un arresto anomalo nel processo di conversione nativo.</li>
+        <li><strong>FORMS-25674:</strong> Questo hotfix risolve un problema che comporta la visualizzazione di una pagina vuota al posto del contenuto della lettera all'apertura delle comunicazioni interattive nell'interfaccia utente dell'agente.</li>
+        <li><strong>FORMS-25563:</strong> Questo hotfix risolve i problemi in cui le bozze di lettere di comunicazione interattiva rimangono bloccate durante il caricamento o visualizzano spazi mancanti e caratteri "x" indesiderati dopo il salvataggio o l'apertura dell'anteprima di stampa.</li>
+      </ul>
+      <p>Questo hotfix risolve diverse vulnerabilità di sicurezza. Per informazioni dettagliate sulle correzioni, consulta il bollettino sulla sicurezza di Adobe.</p>
+      <p>Se disponibile, verrà aggiunto un collegamento al bollettino sulla sicurezza di Adobe.</p>
+    </td>
   </tr>
   <tr>
     <td>
