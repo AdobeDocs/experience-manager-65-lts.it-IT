@@ -23,10 +23,10 @@ role_v2:
     internal-label: Admin
   - id: ff6a42d2-313e-452e-93a6-792e4fad9ff8
     internal-label: Developer
-source-git-commit: 2e690827bfa8f3d8227860de4efb802758ae0095
+source-git-commit: b26ead64f604d9ff783718de0f2103336d519d89
 workflow-type: tm+mt
 source-wordcount: '1281'
-ht-degree: 75%
+ht-degree: 68%
 ---
 # Come creare applicazioni a pagina singola (SPA) con AEM {#create-spa}
 
@@ -87,7 +87,7 @@ L’editor AEM di SPA consente agli sviluppatori front-end di creare SPA che pos
 
 Essendo più veloce, fluida e simile a un’applicazione nativa, un’applicazione a pagina singola diventa un’esperienza attraente non solo per il visitatore della pagina web, ma anche per gli esperti di marketing e gli sviluppatori a causa della natura del funzionamento delle applicazioni a pagina singola.
 
-Per una descrizione completa delle SPA e del motivo per cui utilizzarle, consulta la sezione [risorse aggiuntive](#additional-resources): troverai i collegamenti a una documentazione più dettagliata.
+Per una descrizione completa delle applicazioni a pagina singola e del motivo per cui utilizzarle, consulta la sezione [risorse aggiuntive](#additional-resources) per collegamenti a documentazione più approfondita.
 
 ## Come AEM gestisce le SPA
 
@@ -98,7 +98,7 @@ Lo sviluppo di applicazioni a pagina singola in AEM presuppone che lo sviluppato
 * **Rendering dinamico** - Tutto il rendering deve essere dinamico.
 * **Routing dinamico** - La SPA è responsabile del routing e AEM lo ascolta ed esegue il recupero in base ad esso. Anche altri routing devono essere dinamici.
 
-Per una descrizione completa di come AEM gestisce le SPA, consulta la sezione [risorse aggiuntive](#additional-resources) per i collegamenti a una documentazione più dettagliata.
+Per una descrizione completa del modo in cui AEM gestisce le applicazioni a pagina singola, consulta la sezione [risorse aggiuntive](#additional-resources) per collegamenti a documentazione più dettagliata.
 
 ## Editor SPA di AEM {#aem-spa-editor}
 
@@ -108,7 +108,7 @@ Per abilitare la modifica delle SPA all’interno di AEM, è necessaria una mapp
 
 Il supporto SPA in AEM introduce un livello JS sottile che interagisce con il codice JS SPA caricato nell’Editor pagina con cui è possibile inviare eventi e attivare la posizione dei controlli di modifica per consentire la modifica nel contesto. Questa funzione si basa sul concetto di endpoint API di Content Services, in quanto il contenuto della SPA deve essere caricato tramite Content Services.
 
-Per una descrizione completa dell’editor di SPA AEM, consulta la sezione [risorse aggiuntive](#additional-resources) per i collegamenti a una documentazione più dettagliata.
+Per una descrizione completa dell&#39;Editor SPA di AEM, consulta la sezione [risorse aggiuntive](#additional-resources) per collegamenti a documentazione più approfondita.
 
 ## Alloggio SPA esistenti {#existing-spas}
 
@@ -118,7 +118,7 @@ Inoltre, apportando solamente alcune piccole modifiche, si può abilitare una ce
 
 Il componente RemotePage consente il rendering di un SPA esterno in AEM.
 
-Per una descrizione completa di come rendere modificabile un SPA esterno in AEM, consulta la sezione [risorse aggiuntive](#additional-resources) per i collegamenti a una documentazione più dettagliata.
+Per una descrizione completa di come rendere modificabile un&#39;applicazione a pagina singola esterna in AEM, consulta la sezione [risorse aggiuntive](#additional-resources) per collegamenti a documentazione più approfondita.
 
 ## Passaggio successivo {#what-is-next}
 

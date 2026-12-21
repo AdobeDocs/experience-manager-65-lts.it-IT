@@ -31,10 +31,10 @@ role_v2:
     internal-label: User
   - id: f8a45b24-4be7-4f1b-909b-60d06b483a20
     internal-label: Leader
-source-git-commit: 2e690827bfa8f3d8227860de4efb802758ae0095
+source-git-commit: b26ead64f604d9ff783718de0f2103336d519d89
 workflow-type: tm+mt
 source-wordcount: '1155'
-ht-degree: 88%
+ht-degree: 86%
 ---
 # Configurare l’integrazione della traduzione {#configure-integration}
 
@@ -133,7 +133,7 @@ Il connettore è stato configurato nel servizio di traduzione.
 
 ## Associare la configurazione al contenuto {#associate}
 
-AEM è uno strumento flessibile e potente e supporta più servizi di traduzione simultanea tramite più connettori e configurazioni. L’impostazione di tale configurazione va oltre l’ambito di questo percorso. Tuttavia, questa flessibilità implica la necessità di specificare quali connettori e configurazione devono essere utilizzati per tradurre il contenuto associando questa configurazione al contenuto.
+AEM è uno strumento flessibile e potente e supporta più servizi di traduzione simultanea tramite più connettori e configurazioni. L’impostazione di tale configurazione va oltre l’ambito di questo percorso. Tuttavia, questa flessibilità significa che devi specificare quali connettori e configurazione devono essere utilizzati per tradurre il contenuto associando questa configurazione al contenuto.
 
 A questo scopo, accedi alla directory principale della lingua del contenuto. Per il nostro esempio:
 

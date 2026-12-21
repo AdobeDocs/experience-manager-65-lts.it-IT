@@ -33,10 +33,10 @@ role_v2:
     internal-label: Admin
   - id: ff6a42d2-313e-452e-93a6-792e4fad9ff8
     internal-label: Developer
-source-git-commit: 2e690827bfa8f3d8227860de4efb802758ae0095
+source-git-commit: b26ead64f604d9ff783718de0f2103336d519d89
 workflow-type: tm+mt
 source-wordcount: '1352'
-ht-degree: 93%
+ht-degree: 92%
 ---
 # Come accedere al contenuto tramite API di consegna di AEM {#access-your-content}
 
@@ -164,7 +164,7 @@ Il **Riferimento frammento**:
 * Fa riferimento a un altro frammento, a seconda di un modello per frammenti di contenuto specifici.
 * Consente di creare e quindi recuperare dati strutturati.
 
-  * Quando è definito come **multifeed**, è possibile fare riferimento a (recuperare) più frammenti secondari dal frammento principale.
+  * Se è definito come **multifield**, è possibile fare riferimento a (recuperare) più frammenti secondari dal frammento principale.
 
 ### Anteprima JSON {#json-preview}
 
