@@ -19,10 +19,10 @@ subfeature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: 2e690827bfa8f3d8227860de4efb802758ae0095
+source-git-commit: b26ead64f604d9ff783718de0f2103336d519d89
 workflow-type: tm+mt
 source-wordcount: '2348'
-ht-degree: 63%
+ht-degree: 62%
 ---
 # Modelli per frammenti di contenuto {#content-fragment-models}
 
@@ -76,7 +76,7 @@ Il modello per frammenti di contenuto definisce efficacemente la struttura dei f
 
    >[!NOTE]
    >
-   >Quando un campo è **obbligatorio**, l’**Etichetta** indicata nel riquadro a sinistra è contrassegnata da un asterisco (**&#42;**).
+   >Quando un campo è **obbligatorio**, l&#39;etichetta **Label** indicata nel riquadro di sinistra è contrassegnata da un asterisco (**&#42;**).
 
    ![proprietà](assets/cfm-models-03.png)
 
@@ -103,7 +103,7 @@ Il modello per frammenti di contenuto definisce efficacemente la struttura dei f
 
 1. **Per rimuovere un campo**
 
-   Seleziona il campo richiesto, quindi fai clic sull’icona del cestino. Viene richiesto di confermare l’azione.
+   Select il campo richiesto, quindi fai clic sull’icona del cestino. Viene richiesto di confermare l’azione.
 
    ![rimuovere](assets/cfm-models-06.png)
 
