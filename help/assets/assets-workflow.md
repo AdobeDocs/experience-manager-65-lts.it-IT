@@ -24,22 +24,22 @@ role_v2:
     internal-label: User
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
     internal-label: Admin
-source-git-commit: 2e690827bfa8f3d8227860de4efb802758ae0095
+source-git-commit: a448572f6529188ed476986cba793df2738a97b2
 workflow-type: tm+mt
-source-wordcount: '970'
-ht-degree: 2%
+source-wordcount: '952'
+ht-degree: 1%
 ---
 # Elaborare risorse digitali {#process-assets}
 
-[!DNL Adobe Experience Manager Assets] consente di lavorare sulle risorse digitali in molti modi per consentire una solida elaborazione delle risorse. Puoi utilizzare i metodi di elaborazione predefiniti o personalizzati per garantire il completamento completo dei processi aziendali, i controlli e la conformità, l’individuazione e la distribuzione e la sanità di base delle risorse digitali. Puoi eseguire le attività di gestione delle risorse ottenendo la scalabilità e la personalizzazione richieste.
+[!DNL Experience Manager] fornisce vari metodi per consentire un&#39;elaborazione affidabile delle risorse. È possibile utilizzare i metodi di elaborazione predefiniti o personalizzati per garantire il completamento completo dei processi aziendali, i controlli e la conformità, l&#39;individuazione e la distribuzione e la convalida di base delle risorse digitali. Puoi eseguire le attività di gestione delle risorse ottenendo la scalabilità e la personalizzazione richieste.
 
 ## Comprendere i flussi di lavoro {#understand-workflows}
 
-Per l&#39;elaborazione delle risorse, [!DNL Experience Manager] utilizza i flussi di lavoro. I flussi di lavoro consentono di automatizzare la logica o le attività di business. I passaggi granulari per eseguire attività specifiche sono forniti per impostazione predefinita e gli sviluppatori possono creare i propri passaggi personalizzati. Questi passaggi possono essere combinati in un ordine logico per creare flussi di lavoro. Ad esempio, un flusso di lavoro può applicare una filigrana alle immagini caricate in base a criteri specifici, come la cartella in cui vengono caricate, la risoluzione dell’immagine e così via. Un altro esempio è un flusso di lavoro configurato per applicare una filigrana e aggiungere contemporaneamente metadati, creare rappresentazioni, aggiungere tag intelligenti e pubblicare in un archivio dati.
+Per l&#39;elaborazione delle risorse, [!DNL Experience Manager] utilizza i flussi di lavoro. I flussi di lavoro consentono di automatizzare la logica o le attività di business. Il sistema fornisce passaggi granulari per eseguire attività specifiche per impostazione predefinita e gli sviluppatori possono creare passaggi personalizzati. Questi passaggi possono essere combinati in un ordine logico per creare flussi di lavoro. Ad esempio, un flusso di lavoro può applicare filigrane alle immagini caricate in base a criteri quali cartella, risoluzione e altri fattori. Un altro esempio è un flusso di lavoro configurato per applicare una filigrana e aggiungere contemporaneamente metadati, creare rappresentazioni, aggiungere tag intelligenti e pubblicare in un archivio dati.
 
 ## Flussi di lavoro predefiniti disponibili in [!DNL Experience Manager] {#default-workflows}
 
-Per impostazione predefinita, tutte le risorse caricate vengono elaborate utilizzando il flusso di lavoro [!UICONTROL Risorsa di aggiornamento DAM]. Il flusso di lavoro viene eseguito per ogni risorsa caricata ed esegue attività di base per la gestione delle risorse, come la generazione di rendering, il writeback dei metadati, l’estrazione della pagina, l’estrazione dei contenuti multimediali e la transcodifica.
+Per impostazione predefinita, tutte le risorse caricate vengono elaborate utilizzando il flusso di lavoro [!UICONTROL Aggiorna risorsa DAM]. Il flusso di lavoro viene eseguito per ciascuna risorsa caricata ed esegue attività di gestione di base, ad esempio la generazione di rappresentazioni, la scrittura di metadati e la transcodifica.
 
 Per visualizzare i vari modelli di workflow disponibili per impostazione predefinita, vedere **[!UICONTROL Strumenti > Flusso di lavoro > Modelli]** in [!DNL Experience Manager].
 
@@ -51,7 +51,7 @@ Per visualizzare i vari modelli di workflow disponibili per impostazione predefi
 
 L’applicazione dei flussi di lavoro alle risorse digitali è la stessa delle pagine del sito web. Per una guida completa su come creare e utilizzare i flussi di lavoro, vedi [avviare i flussi di lavoro](/help/sites-authoring/workflows-participating.md).
 
-Utilizza i flussi di lavoro nelle risorse digitali per attivare la risorsa o creare filigrane. Molti dei flussi di lavoro per le risorse vengono attivati automaticamente. Ad esempio, il flusso di lavoro che crea automaticamente una rappresentazione dopo la modifica di un’immagine viene automaticamente attivato.
+Utilizza i flussi di lavoro nelle risorse digitali per attivare la risorsa o creare filigrane. Molti dei flussi di lavoro per le risorse vengono abilitati automaticamente. Ad esempio, il flusso di lavoro che crea automaticamente una rappresentazione dopo la modifica di un’immagine viene abilitato automaticamente.
 
 >[!NOTE]
 >
@@ -64,7 +64,7 @@ TBD: Add animated GIF for these steps instead of all these screenshots.
 -->
 Per applicare un flusso di lavoro a una risorsa, effettua le seguenti operazioni:
 
-1. Passa alla posizione della risorsa per la quale vuoi avviare un flusso di lavoro, quindi fai clic sulla risorsa per aprire la pagina della risorsa. Seleziona **[!UICONTROL Timeline]** dal menu per visualizzare la timeline.
+1. Passa alla posizione della risorsa per la quale vuoi avviare un flusso di lavoro, quindi fai clic sulla risorsa per aprire la pagina della risorsa. Select **[!UICONTROL Timeline]** dal menu per visualizzare la timeline.
 
    ![timeline-1](assets/timeline.png)
 
@@ -78,13 +78,13 @@ Per applicare un flusso di lavoro a una risorsa, effettua le seguenti operazioni
 
    ![seleziona il flusso di lavoro, specifica un titolo e fai clic su avvia](assets/start-workflow.png)
 
-1. Fare clic su **[!UICONTROL Inizio]** e quindi su **[!UICONTROL Procedi]**. Ciascun passaggio del flusso di lavoro viene visualizzato nella timeline come un evento.
+1. Fare clic su **[!UICONTROL Inizio]** e quindi su **[!UICONTROL Procedi]**. Ogni passaggio del flusso di lavoro viene visualizzato nella timeline come un evento.
 
    ![chlimage_1-256](assets/chlimage_1-52.png)
 
 ## Applicare un flusso di lavoro a più risorse {#applying-a-workflow-to-multiple-assets}
 
-1. Dalla console [!DNL Assets], individua il percorso delle risorse per le quali vuoi avviare un flusso di lavoro e seleziona le risorse. Seleziona **[!UICONTROL Timeline]** dal menu per visualizzare la timeline.
+1. Dalla console [!DNL Assets], individua il percorso delle risorse per le quali vuoi avviare un flusso di lavoro e seleziona le risorse. Select **[!UICONTROL Timeline]** dal menu per visualizzare la timeline.
 
    ![schermata_shot_2019-03-06at123325pm](assets/chlimage_1-136.png)
 
@@ -98,7 +98,7 @@ Per applicare un flusso di lavoro a una risorsa, effettua le seguenti operazioni
 
 ## Applicare un flusso di lavoro a più cartelle {#applying-a-workflow-to-multiple-folders}
 
-La procedura per applicare un flusso di lavoro a più cartelle è simile alla procedura per applicare un flusso di lavoro a più risorse. Selezionare le cartelle nell&#39;interfaccia [!DNL Assets] ed eseguire i passaggi da 2 a 7 della procedura [applicare un flusso di lavoro a più risorse](/help/assets/assets-workflow.md#applying-a-workflow-to-multiple-assets).
+La procedura per applicare un flusso di lavoro a più cartelle è simile alla procedura per applicare un flusso di lavoro a più risorse. Select le cartelle nell&#39;interfaccia [!DNL Assets] ed eseguire i passaggi da 2 a 7 della procedura [applicare un flusso di lavoro a più risorse](/help/assets/assets-workflow.md#applying-a-workflow-to-multiple-assets).
 
 ## Applicare un flusso di lavoro a una raccolta {#applying-a-workflow-to-a-collection}
 
@@ -106,7 +106,7 @@ Vedi [applicare un flusso di lavoro a una raccolta](/help/assets/manage-collecti
 
 ## Avvia automaticamente un flusso di lavoro per elaborare le risorse in modo condizionale {#auto-execute-workflow-on-some-assets}
 
-Gli amministratori possono configurare il flusso di lavoro per eseguire ed elaborare automaticamente le risorse in base a condizioni predefinite. Questa funzionalità è utile, ad esempio, per gli utenti e gli addetti al marketing della linea di business per creare un flusso di lavoro personalizzato su cartelle specifiche. Dì che tutte le risorse del servizio fotografico di un&#39;agenzia possono essere filigranate oppure tutte le risorse caricate da un freelance possono essere elaborate per creare rappresentazioni specifiche.
+Gli amministratori possono configurare il flusso di lavoro per eseguire ed elaborare automaticamente le risorse in base a condizioni predefinite. Questa funzionalità è utile, ad esempio, per gli utenti line-of-business e gli esperti di marketing che desiderano creare flussi di lavoro personalizzati su cartelle specifiche. Ad esempio, è possibile aggiungere una filigrana a tutte le risorse del servizio fotografico di un’agenzia oppure tutte le risorse caricate da un fornitore indipendente possono essere elaborate per creare rappresentazioni specifiche.
 
 Per un modello di flusso di lavoro, gli utenti possono creare un modulo di avvio del flusso di lavoro che lo esegue. Un modulo di avvio dei flussi di lavoro monitora le modifiche nell’archivio dei contenuti ed esegue il flusso di lavoro quando vengono soddisfatte le condizioni predefinite. Gli amministratori possono fornire l’accesso agli addetti al marketing per creare i flussi di lavoro e configurare il modulo di avvio. Gli utenti possono modificare il flusso di lavoro predefinito di [!UICONTROL Risorsa di aggiornamento DAM] per aggiungere i passaggi aggiuntivi necessari per elaborare risorse specifiche. Il flusso di lavoro viene eseguito su tutte le nuove risorse caricate. Per limitare l’esecuzione dei passaggi aggiuntivi su risorse specifiche, utilizza uno dei seguenti approcci:
 
@@ -115,7 +115,7 @@ Per un modello di flusso di lavoro, gli utenti possono creare un modulo di avvio
 
 ## Best practice e limitazioni {#best-practices-limitations-tips}
 
-* Durante la progettazione dei flussi di lavoro, considera le tue esigenze per tutti i tipi di rendering. Se non prevedi la necessità di una rappresentazione in futuro, rimuovi il relativo passaggio di creazione dal flusso di lavoro. Non è possibile eliminare le rappresentazioni in blocco in un secondo momento. Le rappresentazioni indesiderate potrebbero occupare spazio di archiviazione dopo l&#39;utilizzo prolungato di [!DNL Experience Manager]. Per le singole risorse, puoi rimuovere manualmente le rappresentazioni dall’interfaccia utente. Per più risorse, puoi personalizzare [!DNL Experience Manager] per eliminare rappresentazioni specifiche oppure eliminare le risorse e caricarle nuovamente.
+* Durante la progettazione dei flussi di lavoro, considera le tue esigenze per tutti i tipi di rendering. Se non prevedi la necessità di una copia trasformata in futuro, rimuovi il relativo passaggio di creazione dal flusso di lavoro. Non è possibile eliminare le rappresentazioni in blocco in un secondo momento. Le copie trasformate indesiderate consumano spazio di archiviazione dopo l&#39;utilizzo prolungato di [!DNL Experience Manager]. Per le singole risorse, puoi rimuovere manualmente le rappresentazioni dall’interfaccia utente. Per più risorse, puoi personalizzare [!DNL Experience Manager] per eliminare rappresentazioni specifiche oppure eliminare le risorse e caricarle nuovamente.
 * Per impostazione predefinita, il flusso di lavoro [!UICONTROL Risorsa di aggiornamento DAM] include alcuni passaggi per creare miniature e rappresentazioni Web. Se vengono rimosse copie trasformate predefinite dal flusso di lavoro, l&#39;interfaccia utente di [!DNL Assets] non esegue il rendering correttamente.
 
 >[!MORELIKETHIS]
